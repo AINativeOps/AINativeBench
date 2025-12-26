@@ -33,14 +33,14 @@ Each benchmark lives in its own folder and is **self-contained** (its own `pypro
 
 | Benchmark | What it does | Implementations in this repo |
 |---|---|---|
-| **SQL Assistant** | Natural language to SQL with schema/tool access, compliance checking, and result interpretation | `SQL_assistant-MCP/`, `SQL_assistant-A2A/`, `SQL_assistant-A2A_mix/` |
-| **Intelligent Recruitment Platform** | Job analysis → candidate scoring/ranking → interview materials | `intelligent_recruitment_platform-MCP/`, `intelligent_recruitment_platform-A2A/`, `intelligent_recruitment_platform-A2A_mix/` |
-| **Landing Page Generator** | Product idea → brief → template selection → production-ready HTML + validation | `landing_page_generator-MCP/`, `landing_page_generator-A2A/`, `landing_page_generator-A2A_mix/` |
-| **Self Evaluation Loop Flow (Shakespeare X Post)** | Generate X posts with a self-evaluation / retry loop and tool-based validation | `self_evaluation_loop_flow-MCP/`, `self_evaluation_loop_flow-A2A/`, `self_evaluation_loop_flow-A2A_mix/` |
-| **Book Writing with Flows** | Outline planning → chapter writing → global review in a multi-agent pipeline | `write_a_book_with_flows-MCP/`, `write_a_book_with_flows-A2A/`, `write_a_book_with_flows-A2A_mix/` |
-| **Markdown Validator** | Detect Markdown syntax issues and provide fixes; supports scoring against ground truth | `markdown_validator/`, `markdown_validator-MCP/` |
-| **Game Builder** | Generate runnable Python games from structured requirements; includes code validation/fixing loop | `game_builder/`, `game_builder-MCP/` |
-| **Email Auto Responder Flow** | Gmail email triage + response drafting (requires Gmail OAuth credentials) | `email_auto_responder_flow/`, `email_auto_responder_flow-MCP/` |
+| **SQL Assistant** | Natural language to SQL with schema/tool access, compliance checking, and result interpretation | `SQLAssistant-MCP/`, `SQLAssistant-A2A/`, `SQLAssistant-A2A_mix/` |
+| **Intelligent Recruitment Platform** | Job analysis → candidate scoring/ranking → interview materials | `RecruitmentAssistant-MCP/`, `RecruitmentAssistant-A2A/`, `RecruitmentAssistant-A2A_mix/` |
+| **Landing Page Generator** | Product idea → brief → template selection → production-ready HTML + validation | `LandingPageGenerator-MCP/`, `LandingPageGenerator-A2A/`, `LandingPageGenerator-A2A_mix/` |
+| **Self Evaluation Loop Flow (Shakespeare X Post)** | Generate X posts with a self-evaluation / retry loop and tool-based validation | `SocialMediaManager-MCP/`, `SocialMediaManager-A2A/`, `SocialMediaManager-A2A_mix/` |
+| **Book Writing with Flows** | Outline planning → chapter writing → global review in a multi-agent pipeline | `BookWriter-MCP/`, `BookWriter-A2A/`, `BookWriter-A2A_mix/` |
+| **Markdown Validator** | Detect Markdown syntax issues and provide fixes; supports scoring against ground truth | `MarkdownValidator/`, `MarkdownValidator-MCP/` |
+| **Game Builder** | Generate runnable Python games from structured requirements; includes code validation/fixing loop | `GameBuilder/`, `GameBuilder-MCP/` |
+| **Email Auto Responder Flow** | Gmail email triage + response drafting (requires Gmail OAuth credentials) | `EmailResponder/`, `EmailResponder-MCP/` |
 
 Notes:
 
@@ -97,14 +97,14 @@ Top-level layout (simplified):
 
 ```
 AINativeBench/
-├── SQL_assistant-*/
-├── intelligent_recruitment_platform-*/
-├── landing_page_generator-*/
-├── self_evaluation_loop_flow-*/
-├── write_a_book_with_flows-*/
-├── markdown_validator*/
-├── game_builder*/
-└── email_auto_responder_flow*/
+├── SQLAssistant-*/
+├── RecruitmentAssistant-*/
+├── LandingPageGenerator-*/
+├── SocialMediaManager-*/
+├── BookWriter-*/
+├── MarkdownValidator*/
+├── GameBuilder*/
+└── EmailResponder*/
 ```
 
 Within each benchmark directory, common sub-structure includes:
@@ -135,7 +135,7 @@ AINativeBench is a **multi-project** repo: there is no single top-level installa
 
 ```bash
 # 1) Choose a benchmark
-cd SQL_assistant-A2A
+cd SQLAssistant-A2A
 
 # 2) Install dependencies
 uv sync
