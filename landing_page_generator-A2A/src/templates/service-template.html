@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{PAGE_TITLE}}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white">
+    <!-- Service Hero -->
+    <section class="bg-gradient-to-b from-white to-gray-50 py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+                {{SERVICE_NAME}}
+            </h1>
+            <p class="mt-6 text-xl text-gray-600 max-w-3xl mx-auto">
+                {{SERVICE_TAGLINE}}
+            </p>
+            <div class="mt-10">
+                <a href="#" class="rounded-md bg-indigo-600 px-8 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500">
+                    {{CONTACT_CTA}}
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">{{WHAT_WE_DO_TITLE}}</h2>
+                <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">{{WHAT_WE_DO_DESC}}</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📊</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">{{SERVICE_1_TITLE}}</h3>
+                    <p class="text-gray-600">{{SERVICE_1_DESC}}</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🎯</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">{{SERVICE_2_TITLE}}</h3>
+                    <p class="text-gray-600">{{SERVICE_2_DESC}}</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🚀</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">{{SERVICE_3_TITLE}}</h3>
+                    <p class="text-gray-600">{{SERVICE_3_DESC}}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">{{WHY_CHOOSE_TITLE}}</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h3 class="font-semibold text-gray-900 mb-2">{{BENEFIT_1_TITLE}}</h3>
+                    <p class="text-sm text-gray-600">{{BENEFIT_1_DESC}}</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h3 class="font-semibold text-gray-900 mb-2">{{BENEFIT_2_TITLE}}</h3>
+                    <p class="text-sm text-gray-600">{{BENEFIT_2_DESC}}</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h3 class="font-semibold text-gray-900 mb-2">{{BENEFIT_3_TITLE}}</h3>
+                    <p class="text-sm text-gray-600">{{BENEFIT_3_DESC}}</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <h3 class="font-semibold text-gray-900 mb-2">{{BENEFIT_4_TITLE}}</h3>
+                    <p class="text-sm text-gray-600">{{BENEFIT_4_DESC}}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="bg-indigo-600 py-16">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6">{{FINAL_CTA_TITLE}}</h2>
+            <a href="#" class="inline-block rounded-md bg-white px-8 py-3 text-sm font-semibold text-indigo-600 shadow-sm hover:bg-indigo-50">
+                {{FINAL_CTA_BUTTON}}
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <p class="text-gray-400">{{FOOTER_TEXT}}</p>
+        </div>
+    </footer>
+</body>
+</html>

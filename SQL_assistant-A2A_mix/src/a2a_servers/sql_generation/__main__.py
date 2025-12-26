@@ -1,0 +1,106 @@
+"""
+Layer 1: A2A Server Entry Point for SQL Generation Crew.
+
+This module initializes and starts the A2A HTTP server that wraps
+the SQL Generation Crew, making it accessible via JSONRPC protocol.
+"""
+
+import uvicorn
+from a2a.server.apps import A2AStarletteApplication
+from a2a.server.request_handlers import DefaultRequestHandler
+from a2a.server.tasks import InMemoryTaskStore
+from a2a.types import AgentCard, AgentCapabilities, AgentSkill
+from starlette.middleware.base import BaseHTTPMiddleware
+from opentelemetry import context as otel_context
+from opentelemetry.propagate import extract
+
+from .agent_executor import SQLGenerationExecutor
+
+
+class OpenTelemetryMiddleware(BaseHTTPMiddleware):
+    """Extract and set OpenTelemetry context from HTTP headers."""
+
+    async def dispatch(self, request, call_next):
+        # Extract trace context from HTTP headers (W3C Trace Context)
+        carrier = dict(request.headers)
+        extracted_context = extract(carrier)
+
+        # Attach the extracted context to the current request
+        token = otel_context.attach(extracted_context)
+
+        try:
+            # Process the request with the trace context
+            response = await call_next(request)
+            return response
+        finally:
+            # Detach context to avoid memory leaks
+            otel_context.detach(token)
+
+
+def main():
+    """
+    Initialize and start the SQL Generation A2A Server.
+
+    Server runs on http://localhost:10001/
+    """
+
+    # 1. Define agent capabilities
+    capabilities = AgentCapabilities(
+        streaming=False,
+        push_notifications=False,
+    )
+
+    # 2. Define agent skill
+    skill = AgentSkill(
+        id="sql_generation",
+        name="SQL Generation and Review",
+        description="Converts natural language queries into validated SQL queries",
+        tags=["sql", "generation", "review", "database"],
+        examples=[
+            "Show me all customers from New York",
+            "What are the top 5 products by sales?",
+            "Find employees hired in 2023",
+        ],
+    )
+
+    # 3. Create Agent Card (agent's business card)
+    agent_card = AgentCard(
+        name="SQL Generation Agent",
+        description="Expert SQL generation and review agent that converts natural language to SQL",
+        url="http://localhost:10001/",
+        version="1.0.0",
+        capabilities=capabilities,
+        skills=[skill],
+        default_input_modes=["text"],
+        default_output_modes=["text"],
+    )
+
+    # 4. Create request handler
+    request_handler = DefaultRequestHandler(
+        agent_executor=SQLGenerationExecutor(),
+        task_store=InMemoryTaskStore(),
+    )
+
+    # 5. Build A2A server application
+    server = A2AStarletteApplication(
+        agent_card=agent_card, http_handler=request_handler
+    )
+
+    app = server.build()
+
+    # 6. Add OpenTelemetry middleware for trace context propagation
+    app.add_middleware(OpenTelemetryMiddleware)
+
+    # 7. Start the server
+    print("=" * 60)
+    print("SQL Generation A2A Server")
+    print("=" * 60)
+    print(f"Server URL: {agent_card.url}")
+    print(f"Agent Card: {agent_card.url}.well-known/agent-card.json")
+    print("=" * 60)
+
+    uvicorn.run(app, host="localhost", port=10001)
+
+
+if __name__ == "__main__":
+    main()

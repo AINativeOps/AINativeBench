@@ -1,0 +1,330 @@
+{
+  "candidates": [
+    {
+      "name": "Waqas Zulfiqar",
+      "email": "waqaszulfiqar84@gmail.com",
+      "phone": "+92-333-6788771",
+      "location": "Islamabad, Pakistan",
+      "current_position": "Business Development Manager",
+      "current_company": "MRGT Training & IT Solution",
+      "experience_years": 14,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce (IT)",
+        "university": "Allama Iqbal Open University (AIOU) Islamabad, Pakistan"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Operations Management",
+        "Microsoft Office",
+        "Cisco CCNP",
+        "Cisco CCNA",
+        "Certified Ethical Hacker (CEH)",
+        "Linux Administration",
+        "Client Relations",
+        "Project Management",
+        "Sales Strategy",
+        "Market Research",
+        "Logistics Management",
+        "Risk Assessment",
+        "Proposal Development",
+        "Team Training"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Market Expansion and Client Acquisition",
+          "role": "Business Development Manager",
+          "duration": "4 years",
+          "technologies": [
+            "Microsoft Office",
+            "Cisco CCNP",
+            "Cisco CCNA",
+            "Linux Administration"
+          ],
+          "description": "Led business development initiatives at MRGT Training & IT Solution, focusing on expanding market reach and acquiring new clients. Conducted extensive market research to identify opportunities, developed and executed marketing strategies, and built long-term client relationships. Managed proposal development, negotiated contracts, and trained team members to enhance performance. Successfully increased client base and revenue by implementing targeted sales strategies and improving customer retention."
+        },
+        {
+          "project_name": "Operational Excellence and Project Deployment",
+          "role": "Sales and Operations Executive",
+          "duration": "1 year",
+          "technologies": [
+            "Microsoft Office",
+            "Risk Assessment Tools"
+          ],
+          "description": "At Dulsco Head Office, oversaw operational activities including client scheduling, employee welfare, and project deployment. Ensured smooth execution of projects with zero client complaints by maintaining high grooming standards and conducting pre-deployment briefings. Managed site inspections, risk assessments, and employee testing processes. Enhanced operational efficiency by maintaining accurate records and implementing process improvements."
+        },
+        {
+          "project_name": "Logistics and SOP Development",
+          "role": "Operations Manager",
+          "duration": "4.5 years",
+          "technologies": [
+            "Microsoft Office",
+            "Logistics Planning Tools"
+          ],
+          "description": "Managed daily operations and logistics at Sites Power Institute, designing and implementing Standard Operating Procedures for complex tasks. Developed strategies for operational structure, pricing, and competition. Negotiated financial solutions and optimized logistics processes for supply, transportation, and maintenance services. Demonstrated effective decision-making during challenging conditions, achieving cost savings and enhancing organizational reputation through innovative operational improvements."
+        }
+      ]
+    },
+    {
+      "name": "Samha Ahmed",
+      "email": "samhaahmed39@gmail.com",
+      "phone": "+92-332-4817353",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Rolustech",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Information Technology",
+        "university": "Punjab University College of Information Technology"
+      },
+      "technical_skills": [
+        "C++",
+        "Oracle",
+        "PHP",
+        "HTML5",
+        "CSS3",
+        "Java",
+        "JavaScript",
+        "jQuery",
+        "React",
+        "Python",
+        "MySQL",
+        "XML",
+        "Gradle",
+        "Firebase Database",
+        "Bootstrap"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Business Development and Client Solutions",
+          "role": "Business Development Executive",
+          "duration": "2.25 years",
+          "technologies": [
+            "React",
+            "JavaScript",
+            "MySQL",
+            "Firebase Database",
+            "PHP",
+            "Oracle"
+          ],
+          "description": "As a Business Development Executive at Rolustech, Samha managed client relationships, identified new business opportunities, and collaborated with technical teams to deliver tailored IT solutions. She facilitated project scoping, coordinated with developers, and ensured timely delivery of software products. Her role involved translating client requirements into actionable development plans, leveraging technologies such as React, MySQL, and Firebase to support project success."
+        },
+        {
+          "project_name": "IT Project Coordination and Delivery",
+          "role": "Associate Project Manager",
+          "duration": "0.25 years",
+          "technologies": [
+            "Java",
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "jQuery",
+            "Bootstrap"
+          ],
+          "description": "At TxLabz, Samha served as Associate Project Manager, overseeing small-scale IT projects from initiation to completion. She coordinated cross-functional teams, monitored project timelines, and ensured adherence to client specifications. Her responsibilities included managing communication between stakeholders, tracking deliverables, and supporting developers working with web and mobile technologies."
+        },
+        {
+          "project_name": "Client Acquisition and Relationship Management",
+          "role": "Business Development Executive",
+          "duration": "0.33 years",
+          "technologies": [
+            "PHP",
+            "Oracle",
+            "HTML",
+            "CSS"
+          ],
+          "description": "In her role at TxLabz, Samha focused on expanding the company's client base through targeted outreach and relationship building. She worked closely with the technical team to understand product capabilities and align them with client needs, contributing to successful project proposals and improved client satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Fahad Ahmed",
+      "email": "fahadahmed_49@yahoo.com",
+      "phone": "+92-323-8880780",
+      "location": "Lahore, Pakistan",
+      "current_position": "Head of Sales & Marketing",
+      "current_company": "IT Devices Online",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Marketing & Sales",
+        "university": "University of Engineering and Technology, Lahore"
+      },
+      "technical_skills": [
+        "MS Excel",
+        "MS Word",
+        "MS PowerPoint",
+        "Oracle",
+        "Peach Tree",
+        "Sage 50",
+        "Sales Strategy Development",
+        "Marketing Campaign Management",
+        "Lead Generation",
+        "Client Relationship Management",
+        "Procurement Management",
+        "Financial Statement Preparation",
+        "Internal Auditing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "IT Devices Online Sales and Marketing Expansion",
+          "role": "Head of Sales & Marketing",
+          "duration": "3.5 years",
+          "technologies": [
+            "MS Office",
+            "Oracle",
+            "Peach Tree",
+            "Sage 50"
+          ],
+          "description": "Led the sales and marketing department at IT Devices Online, developing and executing strategies to increase market share in the IT products sector. Managed lead generation initiatives, optimized promotional campaigns, and strengthened client relationships, resulting in measurable revenue growth. Oversaw team performance, coordinated with procurement for product availability, and implemented data-driven marketing approaches to enhance customer engagement."
+        },
+        {
+          "project_name": "Riaz Metals Marketing Strategy Development",
+          "role": "Sales and Marketing Manager",
+          "duration": "6 years",
+          "technologies": [
+            "MS Office",
+            "Oracle"
+          ],
+          "description": "Directed marketing and promotional activities for Riaz Metals, focusing on brand positioning and customer acquisition in the manufacturing sector. Designed and executed targeted campaigns, monitored market trends, and collaborated with cross-functional teams to align sales objectives with production capabilities. Achieved sustained growth in client base and improved brand visibility through strategic partnerships and effective promotional planning."
+        },
+        {
+          "project_name": "Black Stone IT Online Sales and Procurement Optimization",
+          "role": "Sales & Procurement Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Office",
+            "Oracle",
+            "Peach Tree"
+          ],
+          "description": "Managed online sales channels and procurement processes for IT products at Black Stone IT. Negotiated with suppliers to secure favorable terms, ensured timely product availability, and streamlined procurement workflows. Implemented marketing tactics to boost online sales performance, resulting in increased transaction volumes and improved customer satisfaction ratings."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Shoaib Ameen",
+      "email": "shoaibameen007@gmail.com",
+      "phone": "+92-334-3237007",
+      "location": "Lahore, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "Zameen.com",
+      "experience_years": 12,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Bahauddin Zakariya University, Multan"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Relationship Management",
+        "Business Development",
+        "Customer Relationship Management (CRM)",
+        "Sales Strategy",
+        "Financial Analysis",
+        "Market Research",
+        "Account Management",
+        "Revenue Tracking",
+        "Invoice Processing",
+        "Budget Administration",
+        "Tax Auditing",
+        "Report Preparation",
+        "Client Engagement",
+        "After-sales Support"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Customer Relationship and Sales Growth Initiative",
+          "role": "Project Manager",
+          "duration": "3 years",
+          "technologies": [
+            "CRM Tools",
+            "Sales Tracking Systems",
+            "Microsoft Excel"
+          ],
+          "description": "Led customer relationship management and sales growth initiatives at Zameen.com, focusing on building strong client relationships, promoting products and services, and maintaining accurate records of sales, revenue, and invoices. Coordinated after-sales support to ensure customer satisfaction and retention. Successfully improved client engagement metrics and contributed to revenue growth through strategic relationship management and service promotion."
+        },
+        {
+          "project_name": "Financial Growth and Market Expansion Strategy",
+          "role": "Relationship Manager",
+          "duration": "1 year",
+          "technologies": [
+            "Market Research Tools",
+            "CRM Systems",
+            "Microsoft Office Suite"
+          ],
+          "description": "Developed and executed a growth strategy at Askari Bank Ltd. aimed at increasing financial gains and enhancing customer satisfaction. Conducted market research to identify new opportunities, arranged meetings with prospective clients, and fostered long-term relationships. Achieved measurable improvements in client acquisition and retention through targeted market expansion efforts."
+        },
+        {
+          "project_name": "Banking Client Acquisition and Retention Program",
+          "role": "Relationship Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "CRM Tools",
+            "Sales Management Software",
+            "Microsoft Excel"
+          ],
+          "description": "Managed client acquisition and retention programs at Faysal Bank Ltd., including market research to identify customer needs, promotion of banking products and services, and provision of after-sales support. Strengthened customer relationships and increased product adoption rates, contributing to overall business growth and enhanced customer loyalty."
+        }
+      ]
+    },
+    {
+      "name": "Sadoon Zahid",
+      "email": "sadoonzahid@example.com",
+      "phone": "+92-312-484-3384",
+      "location": "USA",
+      "current_position": "Sales Manager",
+      "current_company": "Repstack",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Accounting",
+        "university": "Oxford Brookes University"
+      },
+      "technical_skills": [
+        "HubSpot Sales",
+        "Salesforce",
+        "Customer Objection Handling",
+        "Lead Generation",
+        "Sales Strategy",
+        "KPI Management",
+        "Client Relationship Management",
+        "Sales Training",
+        "Demo Scheduling",
+        "Performance Tracking"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Sales Team Leadership and KPI Management",
+          "role": "Sales Manager",
+          "duration": "2.8 years",
+          "technologies": [
+            "HubSpot Sales",
+            "Salesforce"
+          ],
+          "description": "Led sales operations for a USA-based client at Repstack, overseeing daily KPI achievement and mentoring new hires to improve performance. Implemented sales strategies leveraging HubSpot Sales and Salesforce to track leads, manage pipelines, and optimize conversion rates. Consistently exceeded sales targets, contributing to overall company revenue growth. Developed onboarding processes and training materials for new team members, resulting in faster ramp-up times and improved productivity."
+        },
+        {
+          "project_name": "High-Performance Sales Execution",
+          "role": "Account Executive",
+          "duration": "0.25 years",
+          "technologies": [
+            "HubSpot Sales",
+            "Salesforce"
+          ],
+          "description": "Achieved 327% of sales targets during probation at Keeptruckin by executing daily KPIs, scheduling product demos, and managing client relationships. Utilized HubSpot Sales and Salesforce to track opportunities, maintain customer data, and streamline communication. Demonstrated exceptional ability to close deals rapidly, contributing to team success and setting a benchmark for new hires."
+        },
+        {
+          "project_name": "Long-Term Sales Growth and Mentorship",
+          "role": "Senior Sales Executive",
+          "duration": "4.3 years",
+          "technologies": [
+            "HubSpot Sales",
+            "Salesforce"
+          ],
+          "description": "Drove sustained sales growth at Ibex Global (DGS) by consistently achieving over 200% of sales targets. Managed daily KPIs, nurtured client relationships, and mentored new hires to enhance team performance. Leveraged HubSpot Sales and Salesforce to monitor sales pipelines, forecast revenue, and identify growth opportunities. Played a key role in developing a high-performing sales culture, resulting in increased client retention and revenue expansion."
+        }
+      ]
+    }
+  ]
+}

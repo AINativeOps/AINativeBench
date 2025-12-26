@@ -1,0 +1,16 @@
+{
+  "name": "config_linter",
+  "description": "Policy‑as‑code linter for configs",
+  "category": "security_tools",
+  "idea": "Check YAML/Terraform against secure baselines. Auto‑fix common issues and open PRs. Waivers with expirations keep drift in check.",
+  "key_features": [
+    "policy packs",
+    "auto‑fix",
+    "pr comments",
+    "exceptions with ttl",
+    "custom rules",
+    "sarif output",
+    "pre‑commit",
+    "ci ready"
+  ]
+}

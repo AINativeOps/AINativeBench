@@ -1,0 +1,357 @@
+{
+  "candidates": [
+    {
+      "name": "Umer Saleem",
+      "email": "umersaleemzaman1308@gmail.com",
+      "phone": "+92-347-5130731",
+      "location": "Johar Town, Lahore, Pakistan",
+      "current_position": "Account Executive",
+      "current_company": "Keep Truckin",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University Of Central Punjab"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Salesforce",
+        "SalesLoft",
+        "Microsoft Office",
+        "Zendesk",
+        "Tawk.to",
+        "Sales Pipeline Management",
+        "Sales Development",
+        "Product Demonstrations",
+        "Cold Calling",
+        "Cold Emailing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Engagement and Sales Growth Initiative",
+          "role": "Account Executive",
+          "duration": "2.25 years",
+          "technologies": [
+            "Salesforce",
+            "SalesLoft",
+            "Microsoft Office",
+            "Zendesk",
+            "Tawk.to"
+          ],
+          "description": "As an Account Executive at Keep Truckin, Umer acted as a liaison between the development and business teams, ensuring seamless communication with clients. He conducted monthly MVP demonstrations, executed cold calling and emailing campaigns to acquire new clients, and maintained follow-ups to nurture future prospects. His efforts contributed to expanding the client base and improving customer satisfaction through proactive engagement and tailored product presentations."
+        },
+        {
+          "project_name": "Customer Support Optimization",
+          "role": "Senior Customer Support Specialist",
+          "duration": "0.5 years",
+          "technologies": [
+            "Zendesk",
+            "Microsoft Office"
+          ],
+          "description": "In his role at Hired Support, Umer focused on enhancing customer support operations by promptly responding to queries and documenting issues and resolutions. He improved written communication standards and ensured timely follow-up on customer concerns, leading to better resolution times and increased client satisfaction."
+        },
+        {
+          "project_name": "Business Development and Lead Management",
+          "role": "Business Development Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Sales Pipeline Management",
+            "Microsoft Office",
+            "Lead Generation Tools"
+          ],
+          "description": "At Viral Square, Umer was responsible for driving business growth through lead generation and client relationship management. He identified potential prospects, maintained healthy sales pipelines, and nurtured long-term relationships with clients. His strategic approach to business development helped increase the company's market reach and strengthen client retention."
+        }
+      ]
+    },
+    {
+      "name": "Iqra Shaheen",
+      "email": "iqrashaheen1309@gmail.com",
+      "phone": "+92-302-041-0952",
+      "location": "Lahore, Pakistan",
+      "current_position": "Product Specialist - Tech",
+      "current_company": "EMPG Labs",
+      "experience_years": 4,
+      "education": {
+        "degree": "Master's",
+        "major": "Corporate Strategy",
+        "university": "University of Management and Technology"
+      },
+      "technical_skills": [
+        "Cypress",
+        "Mocha",
+        "Chai Assertions",
+        "JavaScript",
+        "SQL Server",
+        "SQL Queries",
+        "Asana",
+        "Jira",
+        "Postman",
+        "SCRUM",
+        "Adobe XD",
+        "Google Analytics",
+        "Firebase",
+        "Data Studio",
+        "Metabase"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Digital Product Strategy and Management",
+          "role": "Product Specialist - Tech",
+          "duration": "1.3 years",
+          "technologies": [
+            "Adobe XD",
+            "Google Analytics",
+            "Firebase",
+            "Data Studio",
+            "SQL Server",
+            "SCRUM",
+            "Jira",
+            "Postman"
+          ],
+          "description": "Led the strategy, prototyping, and management of multiple digital products at EMPG Labs. Defined product roadmaps, prepared PRDs/specs, and prioritized features based on data analysis and pain point identification. Managed client relationships independently, bridging communication between engineering, marketing, sales, and customer support teams. Utilized Adobe XD for wireframing and prototyping, and analyzed data using Google Analytics, Firebase, Data Studio, and SQL Server. Supported QA testing for major and minor releases, ensuring smooth delivery of features."
+        },
+        {
+          "project_name": "Warehouse Operations Optimization",
+          "role": "Operations Lead",
+          "duration": "0.7 years",
+          "technologies": [
+            "Metabase",
+            "SQL Queries",
+            "SCRUM"
+          ],
+          "description": "Oversaw end-to-end inventory and warehouse operations at Airlift Technologies, ensuring alignment with strategic targets. Conducted app testing for store operators, provided technical support, and analyzed warehouse performance using Metabase. Implemented process improvements to enhance operational efficiency and accuracy, contributing to smoother workflows and improved performance metrics."
+        },
+        {
+          "project_name": "E-Commerce Platform Management",
+          "role": "E-Commerce Specialist/Project Manager",
+          "duration": "0.5 years",
+          "technologies": [
+            "SEO",
+            "Adobe XD",
+            "SQL Queries"
+          ],
+          "description": "Managed web operations for Vivid Ads Australia, including SEO, brand guideline enforcement, inventory allocation, and quality assurance testing. Directed resource allocation, vendor coordination, and profitability management. Provided technical guidance to design and dispatch teams, ensuring timely and high-quality deliverables while optimizing operational workflows."
+        }
+      ]
+    },
+    {
+      "name": "Zeshan Ashraf",
+      "email": "zeshanashraf829@gmail.com",
+      "phone": "+92-300-9671829",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sr. Software Engineer (Android)",
+      "current_company": "ArhamSoft",
+      "experience_years": 5,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "The University of Lahore"
+      },
+      "technical_skills": [
+        "Android Development",
+        "Java",
+        "Kotlin",
+        "MVC",
+        "MVVM",
+        "Clean Architecture",
+        "Android JetPack",
+        "Dependency Injection",
+        "Firebase",
+        "Google Maps",
+        "MapBox",
+        "Payment Gateways",
+        "ML Kit",
+        "TensorFlow",
+        "Retrofit",
+        "SQLite",
+        "ROOM",
+        "Socket.IO"
+      ],
+      "project_experience": [
+        {
+          "project_name": "CRM Applications Management for UK Client",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "2.5 years",
+          "technologies": [
+            "Android",
+            "Kotlin",
+            "Retrofit",
+            "MVVM",
+            "Multi Language Support",
+            "Firebase",
+            "Google Maps"
+          ],
+          "description": "Led the development, modification, and upgrading of multiple CRM-based Android applications for a UK-based client, ensuring seamless integration with business processes. Managed end-to-end application lifecycle, implemented multi-language support, and optimized performance across platforms. Delivered robust features such as dynamic data visualization, document scanning, and payment gateway integration, resulting in improved client operational efficiency and user satisfaction."
+        },
+        {
+          "project_name": "Custom Android Application Development for Multiple Clients",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "3.75 years",
+          "technologies": [
+            "Android",
+            "Java",
+            "Kotlin",
+            "MVC",
+            "MVVM",
+            "Retrofit",
+            "Firebase",
+            "Google Maps",
+            "MapBox",
+            "Payment Gateways"
+          ],
+          "description": "Designed and developed bespoke Android applications across diverse domains including e-commerce, banking, and education. Responsibilities included UI/UX design, API integration, payment processing, and real-time data handling. Successfully delivered projects like MYTM Corporate, Dubai Islamic Bank dummy app, and various government and corporate solutions, achieving high client satisfaction and recognition awards for quality and timely delivery."
+        },
+        {
+          "project_name": "Government and Corporate Mobile Solutions",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "3 years",
+          "technologies": [
+            "Android",
+            "Java",
+            "MVVM",
+            "SQLite",
+            "ML Kit",
+            "OpenCV",
+            "Google Maps",
+            "Firebase"
+          ],
+          "description": "Developed and deployed mobile solutions for government and corporate clients, including attendance management systems, complaint management systems, and waste management supervision tools. Integrated advanced features such as ML-based translation, image processing, offline data handling, and geolocation services. These applications streamlined operational workflows, improved reporting accuracy, and enhanced field data collection capabilities."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Umar Khalid",
+      "email": "0303umar@gmail.com",
+      "phone": "+92-303-4003301",
+      "location": "Bahawalnagar, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Innovage.io",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration (Marketing)",
+        "university": "Namal University, Mianwali"
+      },
+      "technical_skills": [
+        "MS Word",
+        "MS Excel",
+        "MS PowerPoint",
+        "MS Project",
+        "Project Management",
+        "Tableau",
+        "Sales Prospecting",
+        "Lead Generation",
+        "Cold Calling",
+        "Email Marketing",
+        "Market Research",
+        "SAP",
+        "HR Operations",
+        "Recruitment",
+        "Marketing Strategy"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Sales Lead Generation and Business Development",
+          "role": "Business Development Executive",
+          "duration": "1.5 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "MS PowerPoint",
+            "Tableau",
+            "Email Marketing Tools"
+          ],
+          "description": "Led business development initiatives at Innovage.io by identifying and qualifying new sales leads through networking and online research. Managed outreach via cold calls and emails to establish and maintain strong relationships with partners. Represented the company at conferences, meetings, and industry events, contributing to brand visibility and market expansion. Consistently met lead generation targets and supported the sales pipeline with high-quality prospects, resulting in measurable growth in client acquisition."
+        },
+        {
+          "project_name": "HR Recruitment and Operations Support",
+          "role": "HR Intern",
+          "duration": "0.25 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "SAP"
+          ],
+          "description": "Supported the HR department at GaoTek, Inc. by managing the end-to-end hiring process, including job postings, candidate screening, and coordination between applicants and hiring managers. Ensured smooth communication and timely updates to stakeholders. Contributed to improving recruitment workflows, enhancing candidate experience, and reducing time-to-hire for multiple open positions."
+        },
+        {
+          "project_name": "Marketing Strategy Development",
+          "role": "Sales & Marketing Intern",
+          "duration": "0.08 years",
+          "technologies": [
+            "MS PowerPoint",
+            "MS Excel",
+            "Market Research Tools"
+          ],
+          "description": "Collaborated with the marketing team at The Coca Cola Company to develop and refine marketing strategies for various products. Conducted market research, contributed creative ideas, and assisted in designing and implementing marketing plans. Supported promotional activities and campaign execution, helping to increase brand engagement and product awareness in targeted markets."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Shoaib Ameen",
+      "email": "shoaibameen007@gmail.com",
+      "phone": "+92-334-3237007",
+      "location": "Lahore, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "Zameen.com",
+      "experience_years": 12,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Bahauddin Zakariya University, Multan"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Client Relationship Management",
+        "Business Development",
+        "Sales Strategy",
+        "Market Research",
+        "Financial Analysis",
+        "Account Management",
+        "Budgeting",
+        "Auditing",
+        "Customer Service",
+        "Negotiation",
+        "CRM Tools",
+        "Data Analysis",
+        "Reporting",
+        "Invoice Processing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Customer Relationship and Sales Growth Initiative",
+          "role": "Project Manager",
+          "duration": "3 years",
+          "technologies": [
+            "CRM Tools",
+            "Data Analysis",
+            "Reporting"
+          ],
+          "description": "Led initiatives to build and maintain positive relationships with customers, promoting Zameen.com's products and services. Managed records of sales, revenue, and invoices, ensuring accurate tracking and reporting. Provided after-sales support to enhance customer satisfaction and retention. Successfully improved client engagement and contributed to measurable revenue growth through strategic account management and targeted service offerings."
+        },
+        {
+          "project_name": "Financial Growth and Market Expansion Strategy",
+          "role": "Relationship Manager",
+          "duration": "1 year",
+          "technologies": [
+            "Market Research",
+            "Financial Analysis",
+            "Negotiation"
+          ],
+          "description": "Developed and executed growth strategies for Askari Bank Ltd. with a focus on financial gain and customer satisfaction. Conducted market research to identify new opportunities and arranged business meetings with prospective clients. Enhanced the bank’s market presence by fostering strong client relationships and tailoring financial solutions to meet customer needs, resulting in increased client acquisition and retention."
+        },
+        {
+          "project_name": "Client Acquisition and Service Enhancement Program",
+          "role": "Relationship Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Client Relationship Management",
+            "Sales Strategy",
+            "Customer Service"
+          ],
+          "description": "Managed client relationships at Faysal Bank Ltd., conducting research to identify new markets and customer needs. Promoted the bank’s products and services while providing comprehensive after-sales support. Strengthened customer loyalty and expanded the client base through proactive engagement and personalized service, contributing to sustained business growth and improved customer satisfaction metrics."
+        }
+      ]
+    }
+  ]
+}

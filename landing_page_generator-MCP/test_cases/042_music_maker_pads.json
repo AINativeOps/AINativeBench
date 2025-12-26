@@ -1,0 +1,16 @@
+{
+  "name": "music_maker_pads",
+  "description": "Finger drum pads and loops",
+  "category": "music_audio",
+  "idea": "Make beats with pads and samples. FX and arranger help build songs. Share tracks with the community.",
+  "key_features": [
+    "drum pads",
+    "sample packs",
+    "fx rack",
+    "arranger",
+    "metronome",
+    "loop recorder",
+    "community",
+    "export wav"
+  ]
+}

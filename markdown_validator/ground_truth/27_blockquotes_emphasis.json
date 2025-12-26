@@ -1,0 +1,53 @@
+{
+  "issues": [
+    {
+      "line": 1,
+      "column": 1,
+      "description": "First line in file should be a top level heading",
+      "severity": "error",
+      "rule_id": "MD041",
+      "rule_name": "first-line-heading,first-line-h1"
+    },
+    {
+      "line": 4,
+      "column": 2,
+      "description": "Trailing spaces",
+      "severity": "error",
+      "rule_id": "MD009",
+      "rule_name": "no-trailing-spaces"
+    },
+    {
+      "line": 4,
+      "column": 2,
+      "description": "Multiple spaces after blockquote symbol",
+      "severity": "error",
+      "rule_id": "MD027",
+      "rule_name": "no-multiple-space-blockquote"
+    },
+    {
+      "line": 6,
+      "column": 2,
+      "description": "Trailing spaces",
+      "severity": "error",
+      "rule_id": "MD009",
+      "rule_name": "no-trailing-spaces"
+    },
+    {
+      "line": 6,
+      "column": 2,
+      "description": "Multiple spaces after blockquote symbol",
+      "severity": "error",
+      "rule_id": "MD027",
+      "rule_name": "no-multiple-space-blockquote"
+    },
+    {
+      "line": 8,
+      "column": 1,
+      "description": "Blank line inside blockquote",
+      "severity": "error",
+      "rule_id": "MD028",
+      "rule_name": "no-blanks-blockquote"
+    }
+  ],
+  "summary": "Found 6 issues: 1 first-line-heading,first-line-h1, 2 no-trailing-spaces, 2 no-multiple-space-blockquote, 1 no-blanks-blockquote."
+}

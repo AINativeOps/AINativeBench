@@ -1,0 +1,13 @@
+{
+  "issues": [
+    {
+      "line": 11,
+      "column": 1,
+      "description": "Horizontal rule style",
+      "severity": "error",
+      "rule_id": "MD035",
+      "rule_name": "hr-style"
+    }
+  ],
+  "summary": "Found 1 issue: hr-style violation."
+}

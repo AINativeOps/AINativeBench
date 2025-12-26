@@ -1,0 +1,16 @@
+{
+  "name": "smart_thermostat",
+  "description": "Learning thermostat cuts energy on autopilot",
+  "category": "tools_and_home_improvement",
+  "idea": "Learns schedules and suggests efficient setpoints. Supports geofencing and multi‑zone control. Energy reports show savings trends.",
+  "key_features": [
+    "learning schedules",
+    "geofencing",
+    "multi‑zone support",
+    "remote control",
+    "voice assistant",
+    "energy reports",
+    "eco mode",
+    "easy install"
+  ]
+}

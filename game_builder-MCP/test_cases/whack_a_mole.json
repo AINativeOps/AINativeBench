@@ -1,0 +1,4 @@
+{
+    "game_name": "Whack-a-Mole",
+    "description": "A reaction game with a 3x3 grid of holes. Moles randomly pop up from holes for 1-2 seconds before hiding. Click on a mole to 'whack' it and score 1 point. Moles appear more frequently as time progresses. Game lasts 60 seconds. Display current score and remaining time. Show final score and a 'Play Again' button when time runs out. High score is saved and displayed."
+}

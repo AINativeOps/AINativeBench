@@ -1,0 +1,16 @@
+{
+  "name": "privacy_policy_generator",
+  "description": "Generate privacy policies by region",
+  "category": "compliance_tools",
+  "idea": "Answer a questionnaire to draft tailored policies. Keep versions and diffs as laws evolve. Export snippets to web and apps.",
+  "key_features": [
+    "jurisdiction presets",
+    "questionnaire",
+    "versioning",
+    "diff viewer",
+    "export snippets",
+    "multi‑language",
+    "legal review mode",
+    "alerts"
+  ]
+}

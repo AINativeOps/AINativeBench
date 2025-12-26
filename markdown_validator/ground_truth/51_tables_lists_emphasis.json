@@ -1,0 +1,37 @@
+{
+  "issues": [
+    {
+      "line": 1,
+      "column": 1,
+      "description": "First line in file should be a top level heading",
+      "severity": "error",
+      "rule_id": "MD041",
+      "rule_name": "first-line-heading,first-line-h1"
+    },
+    {
+      "line": 5,
+      "column": 23,
+      "description": "Inline HTML",
+      "severity": "error",
+      "rule_id": "MD033",
+      "rule_name": "no-inline-html"
+    },
+    {
+      "line": 5,
+      "column": 33,
+      "description": "Inline HTML",
+      "severity": "error",
+      "rule_id": "MD033",
+      "rule_name": "no-inline-html"
+    },
+    {
+      "line": 6,
+      "column": 27,
+      "description": "Inline HTML",
+      "severity": "error",
+      "rule_id": "MD033",
+      "rule_name": "no-inline-html"
+    }
+  ],
+  "summary": "Found 4 issues: 1 first-line-heading,first-line-h1, 3 no-inline-html."
+}

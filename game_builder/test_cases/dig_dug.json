@@ -1,0 +1,4 @@
+{
+    "game_name": "Dig Dug",
+    "description": "A maze-digging game where player controls Dig Dug underground. Use arrow keys to move and dig through dirt. Two types of enemies chase the player: Pookas (red creatures) and Fygars (green dragons that breathe fire). Press spacebar to shoot a pump at enemies. Pump them 4 times to defeat them. Alternatively, drop rocks on enemies. Clear all enemies to complete the level. Player has 3 lives. Game over if caught by an enemy or hit by dragon fire."
+}

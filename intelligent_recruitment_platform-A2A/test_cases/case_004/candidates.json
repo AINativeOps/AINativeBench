@@ -1,0 +1,300 @@
+{
+  "candidates": [
+    {
+      "name": "Mohammad Arqam Naeem Sahgal",
+      "email": "arqamnaeemsaighol@gmail.com",
+      "phone": "+92-311-026-0910",
+      "location": "Lahore, Pakistan",
+      "current_position": "Executive-Virtual Account Management",
+      "current_company": "Foodpanda-Delivery Hero",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FAST - National University of Computer and Emerging Sciences"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Tableau",
+        "Python",
+        "C++",
+        "MATLAB",
+        "Arduino",
+        "Proteus",
+        "HTML",
+        "PLC programming",
+        "MS Office",
+        "Excel",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vendor Inventory KPI Management",
+          "role": "Executive-Virtual Account Management",
+          "duration": "2 years",
+          "technologies": [
+            "Excel",
+            "Tableau",
+            "Salesforce"
+          ],
+          "description": "Managed and expanded relationships with over 1000 long tail vendors per quarter as part of the APAC VKAM project. Oversaw all allotted inventory KPIs, utilizing Excel, Tableau, and Salesforce to track and improve operational metrics. Achieved significant improvements in vendor performance and inventory health through data-driven decision-making and proactive account management."
+        },
+        {
+          "project_name": "Asset Recovery Operations",
+          "role": "Associate-Collection & Recovery",
+          "duration": "0.5 years",
+          "technologies": [
+            "Excel",
+            "Operational Tracking Tools"
+          ],
+          "description": "Directed the safe recovery process of Foodpanda's assets from off-boarded inventory in Lahore. Maintained accurate tracking of recovered assets, coordinated with internal teams to ensure compliance with recovery protocols, and optimized recovery timelines, resulting in reduced asset loss and improved operational efficiency."
+        },
+        {
+          "project_name": "IoT-Based Water Tank Monitoring System",
+          "role": "Electrical Engineering Student",
+          "duration": "1 year",
+          "technologies": [
+            "Arduino",
+            "MATLAB",
+            "Proteus",
+            "PLC programming"
+          ],
+          "description": "Designed and developed an IoT-based water tank system as a final year project. Integrated sensors and microcontrollers to monitor water levels and automate control mechanisms. Utilized Arduino programming and simulation tools to ensure system reliability, contributing to efficient water usage and remote monitoring capabilities."
+        }
+      ]
+    },
+    {
+      "name": "Shahbaz Akmal",
+      "email": "Sb144368@gmail.com",
+      "phone": "+92-342-524-5234",
+      "location": "Lahore, Pakistan",
+      "current_position": "Senior Business Development Executive",
+      "current_company": "Aspire Analytica Software Company Private Limited",
+      "experience_years": 7,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "University of the Punjab"
+      },
+      "technical_skills": [
+        "MS Office",
+        "Windows Installation",
+        "Internet Browsers",
+        "Business Development",
+        "Marketing Strategy",
+        "Team Management",
+        "Customer Service",
+        "Administrative Management",
+        "Client Relationship Management",
+        "Operations Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Marketing Strategy and Team Leadership",
+          "role": "Marketing Assistant Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Office",
+            "Marketing Tools"
+          ],
+          "description": "As Marketing Assistant Manager at Orbit Marketing Consulting Company, Shahbaz oversaw the development and execution of marketing strategies across Lahore and Islamabad. He managed a team to ensure campaigns met client objectives, coordinated with stakeholders, and optimized marketing operations. His leadership contributed to improved client satisfaction and increased campaign effectiveness, resulting in measurable growth in client engagement."
+        },
+        {
+          "project_name": "Operational Management in Food Service",
+          "role": "Assistant Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Office",
+            "POS Systems"
+          ],
+          "description": "At Dominos in Hafizabad, Shahbaz assisted in managing daily operations in a high-volume food service environment. He supervised staff, ensured quality customer service, and maintained operational efficiency. His contributions helped streamline workflows, reduce service times, and enhance customer satisfaction scores, supporting the branch’s overall performance improvement."
+        },
+        {
+          "project_name": "Business Development and Client Engagement",
+          "role": "Business Development Executive",
+          "duration": "1 year",
+          "technologies": [
+            "MS Office",
+            "CRM Tools"
+          ],
+          "description": "During his tenure at Cyber Advance Solutions and Technologies, Shahbaz engaged in business development activities, including identifying new market opportunities, building client relationships, and negotiating contracts. He implemented strategies that expanded the company’s client base and improved revenue streams, demonstrating strong communication and negotiation skills."
+        }
+      ]
+    },
+    {
+      "name": "Syeda Attqa Batool",
+      "email": "attqa.sc@gmail.com",
+      "phone": "+92-321-6550451",
+      "location": "Pakistan",
+      "current_position": "AI Engineer",
+      "current_company": "Cedar Financial",
+      "experience_years": 2,
+      "education": {
+        "degree": "Master's",
+        "major": "Artificial Intelligence",
+        "university": "LUMS"
+      },
+      "technical_skills": [
+        "Python",
+        "Azure AI",
+        "Streamlit",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "C++",
+        "Java",
+        "Data Structures",
+        "Odoo ERP",
+        "SQL",
+        "OCR",
+        "Robotic Process Automation",
+        "Predictive Modeling"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Debt Collection Optimization and Chatbot Enhancement",
+          "role": "AI Engineer",
+          "duration": "0.5 years",
+          "technologies": [
+            "Python",
+            "Azure AI",
+            "Streamlit",
+            "OCR",
+            "LLM",
+            "RPA"
+          ],
+          "description": "Led the development of AI-driven solutions to optimize debt collection processes using Markov Decision Processes. Fine-tuned a large language model for Cedar’s chatbot to improve conversational accuracy and customer engagement. Implemented OCR systems with Azure AI to automate data extraction from documents, reducing manual processing time by over 40%. Conducted audits of existing RPA systems to identify inefficiencies and recommended improvements. Created interactive dashboards in Streamlit to visualize operational metrics and support data-driven decision-making."
+        },
+        {
+          "project_name": "Sales Forecasting and Chatbot Development for Steve Madden",
+          "role": "ML Engineer",
+          "duration": "0.5 years",
+          "technologies": [
+            "Python",
+            "Machine Learning",
+            "Natural Language Processing"
+          ],
+          "description": "Developed a sophisticated chatbot for Steve Madden to enhance customer interaction and support. Built predictive models to forecast sales trends for shoes and bags, enabling more accurate inventory planning and marketing strategies. Applied NLP techniques to improve chatbot understanding and response quality. Collaborated closely with stakeholders to align technical solutions with business objectives, resulting in improved customer engagement and operational efficiency."
+        },
+        {
+          "project_name": "Odoo ERP Customization and Workflow Automation",
+          "role": "Python Developer",
+          "duration": "1.8 years",
+          "technologies": [
+            "Python",
+            "Odoo ERP",
+            "SQL"
+          ],
+          "description": "Customized Odoo ERP modules to meet unique business requirements, enhancing system functionality and usability. Designed and implemented Python-based applications adhering to best coding practices. Managed and optimized databases for application support, including integration, querying, and troubleshooting. Developed automation tools to streamline workflows, reducing manual tasks by 30%. Maintained close communication with clients to gather requirements, provide updates, and incorporate feedback into iterative development cycles."
+        }
+      ]
+    },
+    {
+      "name": "Hassan Ishaq",
+      "email": "hassanch4686@outlook.com",
+      "phone": "+92-301-7706019",
+      "location": "ShujaAbad, Multan, Pakistan",
+      "current_position": "Sales Executive",
+      "current_company": "Coca Cola Beverages Company",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Economics",
+        "university": "Bahauddin Zakariya University Multan, Pakistan"
+      },
+      "technical_skills": [
+        "MS Office",
+        "Google Workspace",
+        "CRM",
+        "Salesforce",
+        "ERP Software",
+        "Distribution Sales",
+        "Client Relationship Management",
+        "Sales Operations",
+        "Digital Marketing",
+        "Finance"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Distribution Sales Operations Optimization",
+          "role": "Sales Executive",
+          "duration": "5 years",
+          "technologies": [
+            "MS Office",
+            "Google Workspace",
+            "CRM",
+            "Salesforce",
+            "ERP Software"
+          ],
+          "description": "Managed and optimized distribution sales operations for Coca Cola Beverages Company in the Multan region. Oversaw client relationship management, coordinated with distribution partners, and implemented sales strategies to increase market penetration. Utilized CRM and ERP systems to track sales performance, forecast demand, and streamline reporting processes. Achieved recognition through the Red Recognition Award for outstanding sales performance and operational efficiency, contributing to consistent revenue growth over a five-year period."
+        }
+      ]
+    },
+    {
+      "name": "Saad A. Mubarak",
+      "email": "saadali.frt@gmail.com",
+      "phone": "+92-323-421-7884",
+      "location": "Lahore, Pakistan",
+      "current_position": "BI & Digital Marketing Executive",
+      "current_company": "tossdown Technologies Pvt. Ltd.",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Marketing",
+        "university": "National College of Business Administration & Economics"
+      },
+      "technical_skills": [
+        "Market Research",
+        "Data Visualization",
+        "Marketing Automation",
+        "Lead Generation",
+        "Email Marketing",
+        "HubSpot",
+        "SendinBlue",
+        "MailChimp",
+        "Web Scraping",
+        "Search Engine Marketing",
+        "Social Media Marketing",
+        "Search Engine Optimization",
+        "Keyword Research"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Growth Team Data Visualization and Marketing Automation",
+          "role": "BI & Digital Marketing Executive",
+          "duration": "3 years",
+          "technologies": [
+            "HubSpot",
+            "MailChimp",
+            "SendinBlue",
+            "Web Scraping",
+            "Data Visualization"
+          ],
+          "description": "As part of the Growth Team at tossdown Technologies, Saad conducted extensive market research, implemented data scraping solutions, and developed interactive visualizations to support business intelligence initiatives. He managed email marketing campaigns and automated martech processes, resulting in improved lead generation and customer engagement. His work contributed to measurable increases in campaign open rates and conversion metrics."
+        },
+        {
+          "project_name": "SEO Lead Generation Campaigns",
+          "role": "Business Development Executive",
+          "duration": "1 year",
+          "technologies": [
+            "Email Marketing",
+            "SEO",
+            "Keyword Research",
+            "Lead Generation"
+          ],
+          "description": "At Matrix Tech LLC, Saad executed targeted email marketing campaigns to drive traffic and generate leads for SEO services. He performed keyword research to optimize content and outreach strategies, and engaged directly with potential clients to convert leads into business opportunities. His efforts led to a steady pipeline of qualified leads and enhanced online visibility for the company's services."
+        },
+        {
+          "project_name": "Property Data Processing and Quality Assurance",
+          "role": "Document Processing Executive",
+          "duration": "0.75 years",
+          "technologies": [
+            "Data Entry",
+            "Quality Assurance"
+          ],
+          "description": "While at Systems Limited, Saad worked in the Business Process Outsourcing department, compiling and processing property-related data with high accuracy. He performed quality checks to ensure data integrity and compliance with client specifications. His attention to detail reduced error rates and improved turnaround times for data processing projects."
+        }
+      ]
+    }
+  ]
+}

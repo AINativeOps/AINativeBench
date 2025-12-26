@@ -1,0 +1,13 @@
+{
+  "issues": [
+    {
+      "line": 22,
+      "column": 1,
+      "description": "Inconsistent Unordered List Start style",
+      "severity": "error",
+      "rule_id": "MD004",
+      "rule_name": "ul-style"
+    }
+  ],
+  "summary": "Found 1 issue: ul-style violation."
+}

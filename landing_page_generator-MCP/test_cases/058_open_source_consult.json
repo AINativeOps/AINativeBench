@@ -1,0 +1,16 @@
+{
+  "name": "open_source_consult",
+  "description": "Consulting page for OSS maintainers",
+  "category": "consulting_services",
+  "idea": "Book audits, support, and training for your stack. Case studies prove ROI and adoption outcomes. Lead form routes to the right maintainer.",
+  "key_features": [
+    "offerings list",
+    "case studies",
+    "booking links",
+    "lead routing",
+    "faq",
+    "testimonials",
+    "newsletter",
+    "contact"
+  ]
+}

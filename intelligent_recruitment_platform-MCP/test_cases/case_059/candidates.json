@@ -1,0 +1,357 @@
+{
+  "candidates": [
+    {
+      "name": "Haroon Sarfraz",
+      "email": "haroon.sarfraz@outlook.com",
+      "phone": "+92-225-082611",
+      "location": "Rawalpindi, Pakistan",
+      "current_position": "Manager Sales Coordination",
+      "current_company": "NLC Smart Solutions Pvt. Ltd.",
+      "experience_years": 16,
+      "education": {
+        "degree": "Master's",
+        "major": "Computer Science (Multimedia & Communications)",
+        "university": "Capital University of Science & Technology (formerly Mohammad Ali Jinnah University)"
+      },
+      "technical_skills": [
+        "Windows Server",
+        "SUSE Linux",
+        "Fedora",
+        "Red Hat Linux",
+        "SSIS",
+        "KNIME",
+        "Power BI",
+        "Tableau",
+        "Oracle Data Visualization",
+        "SharePoint",
+        "MS Visio",
+        "Trello",
+        "HubSpot",
+        "Agile",
+        "SCRUM"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vehicle Tracking Solutions Pre-Sales and Implementation",
+          "role": "Manager Sales Coordination",
+          "duration": "1.5 years",
+          "technologies": [
+            "Vehicle Tracking Systems",
+            "Solution Architecture",
+            "RFP/EOI Response",
+            "Business Analysis",
+            "MS Office 365",
+            "SharePoint"
+          ],
+          "description": "Led pre-sales activities and solution architecture for vehicle tracking and associated solutions at NLC Smart Solutions Pvt. Ltd. Managed client pain point identification, proof-of-concepts, and demos. Coordinated with technical teams, vendors, and management to develop strategy and execution roadmaps. Prepared technical design documentation and implementation strategies to ensure smooth service delivery. Successfully engaged multiple stakeholders to deliver tailored solutions that aligned with long-term business goals."
+        },
+        {
+          "project_name": "Enterprise Data Warehouse and Business Intelligence Implementation",
+          "role": "Sr. Project Manager / Pre-Sales Consultant",
+          "duration": "3 years",
+          "technologies": [
+            "Data Warehousing",
+            "Business Intelligence",
+            "Dashboards",
+            "Reports",
+            "SSIS",
+            "Oracle DV",
+            "Power BI",
+            "Tableau"
+          ],
+          "description": "Managed the implementation of an enterprise data warehouse and business intelligence solutions for POF Wah at Information Architects Pvt. Ltd. Oversaw dashboard and report development for higher management, led pre-sales activities, requirements management, and business analysis. Directed execution and team management tasks, ensuring successful project completion and handover. Delivered enhanced data analytics capabilities that improved decision-making processes and operational efficiency."
+        },
+        {
+          "project_name": "Auto Reconciliation Application Development",
+          "role": "Project Manager / Pre-Sales Consultant",
+          "duration": "4 years",
+          "technologies": [
+            "ETL",
+            "Database Management",
+            "SSIS",
+            "Custom Application Development",
+            "Business Rules Automation"
+          ],
+          "description": "Directed the development of an auto reconciliation application to automate the loading of bank flat files and Mobilink (EFics) files into a database, applying business rules before performing ETL and reconciliation processes. Led pre-sales, project planning, execution, team management, and change management tasks. Achieved significant efficiency gains by reducing manual reconciliation time and improving accuracy in financial data processing."
+        }
+      ]
+    },
+    {
+      "name": "Zeshan Ashraf",
+      "email": "zeshanashraf829@gmail.com",
+      "phone": "+92-300-9671829",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sr. Software Engineer (Android)",
+      "current_company": "ArhamSoft",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "The University of Lahore"
+      },
+      "technical_skills": [
+        "Android Development",
+        "Java",
+        "Kotlin",
+        "MVC",
+        "MVVM",
+        "Clean Architecture",
+        "Android Jetpack",
+        "Dependency Injection",
+        "Firebase",
+        "Google Maps",
+        "MapBox",
+        "Payment Gateways",
+        "ML Kit",
+        "TensorFlow",
+        "Retrofit",
+        "Socket.IO",
+        "SQLite",
+        "ROOM"
+      ],
+      "project_experience": [
+        {
+          "project_name": "CRM Applications Management for UK Client",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "2.5 years",
+          "technologies": [
+            "Android",
+            "Kotlin",
+            "Retrofit",
+            "MVVM",
+            "Multi Language",
+            "Graphs"
+          ],
+          "description": "Led the development, modification, and upgrading of multiple CRM-based Android applications for a UK-based client. Managed the full application lifecycle, ensuring high performance, scalability, and adherence to client requirements. Implemented multi-language support, dynamic UI components, and data visualization features. Collaborated closely with stakeholders to gather requirements, prioritize features, and deliver updates on schedule, resulting in improved user engagement and operational efficiency."
+        },
+        {
+          "project_name": "Custom Android Application Development",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "3.75 years",
+          "technologies": [
+            "Android",
+            "Java",
+            "MVC",
+            "MVVM",
+            "Firebase",
+            "Google Maps",
+            "MapBox",
+            "Payment Integration",
+            "Socket.IO"
+          ],
+          "description": "Designed and developed a variety of Android applications across domains such as e-commerce, banking, education, and utilities. Responsibilities included API integration, UI/UX design, payment gateway integration, and real-time data features. Delivered projects like MYTM, Dubai Islamic Bank app, and various government and corporate solutions. Ensured code quality through clean architecture and version control, achieving high client satisfaction and repeat business."
+        },
+        {
+          "project_name": "Attendance and Complaint Management Systems",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "3.75 years",
+          "technologies": [
+            "Android",
+            "Java",
+            "MVVM",
+            "SQLite",
+            "ML Kit",
+            "OpenCV"
+          ],
+          "description": "Developed and deployed Android-based systems for attendance tracking and complaint management, including Kangjie AMS and CMS. Integrated advanced features such as facial recognition, offline data storage, and multilingual support. Enhanced operational efficiency for clients by automating manual processes and improving data accuracy. Collaborated with cross-functional teams to ensure seamless integration with existing systems and compliance with organizational standards."
+        }
+      ]
+    },
+    {
+      "name": "Farah Zaidi",
+      "email": "frhzaidi@yahoo.com",
+      "phone": "+92-311-1458142",
+      "location": "Lahore, Pakistan",
+      "current_position": "Assistant Manager, Business Development",
+      "current_company": "Algo Pvt Ltd",
+      "experience_years": 9,
+      "education": {
+        "degree": "Master's",
+        "major": "Human Resources Management",
+        "university": "University Of Management and Technology – UMT"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Project Management",
+        "Lead Generation",
+        "Social Media Marketing",
+        "Branding and Identity",
+        "Client Relations",
+        "Revenue Generation",
+        "Event Planning",
+        "Negotiation",
+        "Sales Strategy",
+        "Market Research",
+        "CRM Management",
+        "Performance Improvement",
+        "Advertising Sales",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Global Client Acquisition and Sales Growth",
+          "role": "Assistant Manager, Business Development",
+          "duration": "0.75 years",
+          "technologies": [
+            "CRM",
+            "Email Outreach",
+            "Social Media Platforms",
+            "Microsoft Office"
+          ],
+          "description": "Led international business development initiatives by identifying customer needs, engaging prospects via multiple channels, and organizing meetings between sales teams and clients. Maintained rigorous follow-up to convert prospects into leads and achieve monthly and yearly sales targets. Managed CRM data, prepared detailed lead and opportunity reports for senior management, and consistently met KPIs for qualified leads and closures. Successfully expanded the company's global client base and contributed to revenue growth."
+        },
+        {
+          "project_name": "Advertising Sales and Client Relationship Management",
+          "role": "Sales Head TECHCO Magazine",
+          "duration": "0.6 years",
+          "technologies": [
+            "Microsoft Office",
+            "Sales Negotiation Tools"
+          ],
+          "description": "Directed advertising sales operations for TECHCO Magazine, identifying decision-makers in target organizations and presenting compelling value propositions supported by readership and viewership data. Negotiated pricing, closed deals, and ensured accurate recording of sales details. Built and maintained strong client relationships, resulting in increased advertising revenue and repeat business."
+        },
+        {
+          "project_name": "Market Strategy and Performance Improvement",
+          "role": "Senior Sales Manager (Inside Sales)",
+          "duration": "3.2 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Market Analysis Tools",
+            "CRM"
+          ],
+          "description": "Oversaw market analysis to identify trends and opportunities for clients, developing tailored strategies for companies of varying sizes to optimize resource allocation and profitability. Monitored and refined marketing, sales, and advertising strategies to ensure effectiveness. Implemented performance improvement plans, trained teams, and enhanced operational efficiency, contributing to sustained revenue growth and client satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Zain Ul Abideen",
+      "email": "zaini1@live.com",
+      "phone": "+92-310-0003060",
+      "location": "Lahore, Pakistan",
+      "current_position": "Senior Relationship Officer",
+      "current_company": "Abu Dhabi Commercial Bank",
+      "experience_years": 14,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Arts",
+        "university": "University of the Punjab"
+      },
+      "technical_skills": [
+        "Microsoft Office",
+        "Microsoft Word",
+        "Microsoft PowerPoint",
+        "Adobe Photoshop",
+        "Customer Relationship Management",
+        "Sales",
+        "Portfolio Management",
+        "Business Development",
+        "Banking Operations",
+        "KYC Compliance",
+        "Anti-Money Laundering",
+        "Cross-Selling",
+        "Data Entry",
+        "Account Management",
+        "Financial Advisory"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Banking Sales and Client Relationship Management",
+          "role": "Senior Relationship Officer",
+          "duration": "3.1 years",
+          "technologies": [
+            "Microsoft Office",
+            "CRM Tools",
+            "Banking Systems"
+          ],
+          "description": "Led client acquisition and relationship management initiatives at Abu Dhabi Commercial Bank, managing corporate and retail accounts while ensuring compliance with KYC and AML policies. Coordinated with internal teams to process cheques, open new accounts, and cross-sell banking products including loans, credit cards, and insurance. Delivered exceptional customer service, handled aftersales support, and booked test drives to increase showroom footfall. Generated fee-based revenue by promoting cash management, FX, and trade products. Maintained high client satisfaction through proactive engagement and strategic guidance."
+        },
+        {
+          "project_name": "Customer Relationship and Sales Development",
+          "role": "Customer Relationship Executive",
+          "duration": "2 years",
+          "technologies": [
+            "Microsoft Office",
+            "CRM Tools",
+            "Banking Systems"
+          ],
+          "description": "Managed customer relationships at Barclays in Dubai, focusing on promoting banking products and delivering high-quality service. Engaged with clients to understand their financial needs, provided tailored product recommendations, and ensured smooth onboarding processes. Worked closely with sales teams to meet acquisition targets and contributed to overall branch performance. Maintained compliance with banking regulations and internal policies while fostering long-term client loyalty."
+        },
+        {
+          "project_name": "Team Leadership in Banking Operations",
+          "role": "Assistant Team Leader",
+          "duration": "4 years",
+          "technologies": [
+            "Microsoft Office",
+            "CRM Tools",
+            "Banking Systems"
+          ],
+          "description": "Supervised a team at Mashreq Bank, ensuring efficient customer service delivery and operational excellence. Oversaw daily branch activities, guided team members in meeting sales and service targets, and resolved escalated customer issues. Implemented process improvements to enhance service quality and operational efficiency. Played a key role in training and mentoring staff, contributing to the professional development of team members and achieving high customer satisfaction scores."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Sameer",
+      "email": "muhammadsameer2244@gmail.com",
+      "phone": "+92-322-4116232",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sr. Marketing & Lead Generation Executive",
+      "current_company": "Virtual Force Inc.",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "Riphah International University"
+      },
+      "technical_skills": [
+        "Email Marketing",
+        "Lead Generation",
+        "Marketing Automation",
+        "Market Research",
+        "Data Entry",
+        "Sales",
+        "HubSpot",
+        "Salesforce",
+        "MailMerge",
+        "Excel",
+        "Data Analysis",
+        "Prospect Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Email Marketing Campaign Optimization",
+          "role": "Sr. Marketing & Lead Generation Executive",
+          "duration": "2.8 years",
+          "technologies": [
+            "Email Marketing",
+            "Marketing Automation",
+            "Market Research"
+          ],
+          "description": "Led the creation and execution of targeted email marketing campaigns to promote Virtual Force Inc.'s products and services. Developed and implemented personalization strategies to increase engagement rates, ensuring clear and consistent messaging to prospects. Monitored campaign performance, analyzed metrics, and optimized strategies to improve conversion rates. Collaborated with cross-functional teams to align marketing initiatives with business goals, resulting in measurable growth in lead generation and customer acquisition."
+        },
+        {
+          "project_name": "Lead Generation and CRM Integration",
+          "role": "Lead Generation Specialist",
+          "duration": "2.3 years",
+          "technologies": [
+            "HubSpot",
+            "Salesforce",
+            "MailMerge",
+            "Data Analysis"
+          ],
+          "description": "Managed end-to-end lead generation processes at Intagleo Systems Pvt Ltd, leveraging HubSpot, Salesforce, and MailMerge for targeted outreach. Collected and analyzed prospect data to identify high-value leads. Maintained accurate and up-to-date CRM records, ensuring seamless integration between marketing and sales teams. Improved lead qualification processes, contributing to increased sales pipeline efficiency and higher conversion rates."
+        },
+        {
+          "project_name": "Data Management and Validation System",
+          "role": "Data Entry Analyst",
+          "duration": "1.8 years",
+          "technologies": [
+            "Excel",
+            "Data Entry",
+            "Email Validation"
+          ],
+          "description": "Performed comprehensive data entry and management tasks at TkXel, including data finding, email validation, and record maintenance. Ensured high accuracy in data entry processes and implemented validation techniques to maintain data integrity. Supported administrative functions by organizing and filing source documents, contributing to improved operational efficiency and reliable data availability for business decision-making."
+        }
+      ]
+    }
+  ]
+}

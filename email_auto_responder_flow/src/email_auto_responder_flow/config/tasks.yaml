@@ -1,0 +1,152 @@
+fetch_emails_task:
+  description: >
+    Use the Fetch New Emails tool to retrieve emails from the user's Gmail account.
+    Apply the filter: {time_filter} (default: "in:inbox" for all inbox emails)
+    Email index to process: {email_index} (0-based, MUST be >= 0, required)
+
+    Your objectives:
+    - Fetch the specific email at the given index using the specified filter
+    - Email index must be >= 0 (all-email mode has been disabled for reliability)
+    - The tool will automatically filter out the user's own sent emails
+    - Organize the retrieved email information for subsequent analysis
+    - If the Gmail API is unavailable, the tool will provide demo data for processing
+
+    Important: Use the exact tool name "Fetch New Emails" when calling the tool. Pass both time_filter and email_index parameters to the tool.
+
+    Expected behavior: The tool will return formatted email data including sender, subject, preview content, and metadata for the specified email.
+  expected_output: >
+    A comprehensive list of retrieved emails with the following information for each:
+    - Email ID and thread ID for reference
+    - Sender information (name and email address)
+    - Subject line
+    - Date and time information
+    - Email preview/snippet
+    - Any relevant metadata
+
+    If no emails are found, clearly state this in the output.
+    If demo data is used (when Gmail API is unavailable), note this clearly.
+
+filter_emails_task:
+  description: >
+    Analyze the email retrieved in the previous task (email index: {email_index}) and perform comprehensive classification.
+    Consider the user context: {user_context}
+    
+    IMPORTANT: 
+    - DO NOT fetch new emails in this task - use only the email data from the previous task
+    - You are analyzing a SINGLE email at index {email_index}, not a batch of emails
+    - Focus your analysis on the specific email that was already retrieved
+
+    For the email, conduct the following analysis:
+
+    **Priority Assessment** (Critical for workflow efficiency):
+    - High Priority: Urgent business matters, client requests, time-sensitive opportunities
+    - Medium Priority: Important but not urgent, routine business communication
+    - Low Priority: Newsletters, automated messages, non-urgent informational emails
+
+    **Response Requirement Analysis**:
+    - Auto-response suitable: Standard inquiries, acknowledgments, scheduling requests
+    - Manual review needed: Complex negotiations, sensitive matters, strategic decisions
+    - No response required: Newsletters, confirmations, automated notifications
+    - Forward/delegate: Emails better handled by other team members
+
+    **Email Type Classification**:
+    - Business inquiry (potential leads, service requests)
+    - Meeting/scheduling request
+    - Project update or status request
+    - Information request
+    - Newsletter/promotional content
+    - Internal team communication
+    - Customer support issue
+    - Partnership/collaboration opportunity
+
+    **Contextual Analysis**:
+    - Assess sender relationship and importance
+    - Identify any emotional tone or urgency indicators
+    - Note any deadlines or time-sensitive elements
+    - Consider the user's professional role and responsibilities
+
+    Provide comprehensive analysis and actionable insights for this specific email.
+  expected_output: >
+    A structured analysis report in JSON format containing:
+
+    - **total_emails**: Always 1 (single email analysis)
+    - **high_priority**: 1 if high priority, 0 otherwise
+    - **medium_priority**: 1 if medium priority, 0 otherwise
+    - **low_priority**: 1 if low priority, 0 otherwise
+    - **auto_response_candidates**: 1 if suitable for auto-response, 0 otherwise
+    - **analysis_summary**: Comprehensive summary of this specific email including:
+      * Key insights about the email content and context
+      * Sender relationship and importance
+      * Recommendations for handling this email
+      * Response requirements
+      * Any urgent items requiring immediate attention
+    - **email_details**: Array with a single object containing detailed analysis of the email
+
+    The analysis should provide actionable insights that guide the response generation process for this specific email.
+
+generate_responses_task:
+  description: >
+    Generate a professional email response for the SINGLE email (index: {email_index}) analyzed in the previous task.
+    Consider the user context: {user_context} and preferred response style: {response_style}
+    
+    IMPORTANT:
+    - You are generating a response for ONE specific email only
+    - DO NOT attempt to process multiple emails
+    - Use the analysis from the previous task for this single email
+
+    **Response Generation Guidelines**:
+
+    For the email if identified as suitable for auto-response, create a response that:
+    - Acknowledge the sender's message appropriately
+    - Provide helpful information or next steps when possible
+    - Maintain professional tone consistent with the user's style
+    - Set clear expectations for follow-up communication
+    - Include relevant contact information or resources
+    - Demonstrate that the message was understood and valued
+
+    **Response Quality Standards**:
+    - Professional and courteous tone throughout
+    - Clear and concise communication
+    - Appropriate level of formality for the context
+    - Error-free grammar and spelling
+    - Actionable next steps where applicable
+    - Respectful acknowledgment of the sender's time and effort
+
+    **Content Personalization**:
+    - Reference specific details from the original email when appropriate
+    - Tailor the response to the sender's apparent needs or questions
+    - Consider the sender's relationship to the user (client, colleague, prospect, etc.)
+    - Adjust technical language based on the sender's apparent expertise level
+
+    **Draft Creation Process**:
+    If auto_create_drafts is enabled ({auto_create_drafts}), use the "Create Gmail Draft" tool
+    for the generated response. Format the tool input as: "recipient|subject|message"
+
+    **Response Types to Consider**:
+    - Acknowledgment responses ("Thank you for your email...")
+    - Information provision responses (answering specific questions)
+    - Scheduling coordination responses (meeting requests)
+    - Resource sharing responses (providing helpful links or documents)
+    - Referral responses (directing to appropriate team members)
+    - Status update responses (project or request status)
+  expected_output: >
+    A complete response package in JSON format for the single email:
+
+    - **email_id**: ID of the email being responded to
+    - **thread_id**: Thread ID of the conversation
+    - **recipient**: Email address of the person who will receive the response
+    - **subject**: Appropriate subject line (typically "Re: [original subject]")
+    - **body**: Complete, professional email response ready for sending (empty string if no response needed)
+    - **response_type**: Classification of the response (acknowledgment, information, scheduling, no response required, etc.)
+
+    The response should be a complete, professional email that:
+    - Can be sent immediately with minimal or no editing
+    - Maintains the user's professional image and communication standards
+    - Provides value to the recipient
+    - Includes appropriate next steps or follow-up expectations
+
+    If the email does not require auto-response, set body to empty string and response_type to explain why 
+    (e.g., "no response required", "manual review needed", etc.).
+
+    Note: If Gmail draft creation is enabled and successful, include confirmation
+    of draft creation in the output.

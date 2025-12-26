@@ -1,0 +1,4 @@
+{
+    "game_name": "Pong",
+    "description": "A classic two-player paddle game. Two paddles on opposite sides of the screen, a ball bounces between them. Players use arrow keys (or W/S keys for player 2) to move paddles up and down. When the ball passes a paddle, the opponent scores a point. First player to reach 10 points wins. Ball speed increases slightly after each hit."
+}

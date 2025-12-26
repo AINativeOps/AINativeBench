@@ -1,0 +1,4 @@
+{
+    "game_name": "Breakout",
+    "description": "A brick-breaking game with a paddle at the bottom and colorful bricks at the top. Player moves the paddle left and right with arrow keys to bounce a ball upward. When the ball hits a brick, the brick disappears and the player scores points. If the ball falls past the paddle, player loses a life. Game has 3 lives. Clear all bricks to advance to the next level with faster ball speed."
+}

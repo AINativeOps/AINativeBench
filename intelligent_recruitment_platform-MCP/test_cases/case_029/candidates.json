@@ -1,0 +1,312 @@
+{
+  "candidates": [
+    {
+      "name": "Muhammad Shoaib Ameen",
+      "email": "shoaibameen007@gmail.com",
+      "phone": "+92-334-3237007",
+      "location": "Lahore, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "Zameen.com",
+      "experience_years": 12,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Bahauddin Zakariya University, Multan"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Client Relationship Management",
+        "Business Development",
+        "Market Research",
+        "Sales Strategy",
+        "Financial Analysis",
+        "Account Management",
+        "Budgeting",
+        "Auditing",
+        "Invoice Processing",
+        "Customer Satisfaction",
+        "After-sales Support",
+        "Revenue Tracking",
+        "Negotiation",
+        "Team Collaboration"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Customer Relationship and Sales Growth Initiative",
+          "role": "Project Manager",
+          "duration": "3.8 years",
+          "technologies": [
+            "CRM Systems",
+            "Sales Reporting Tools",
+            "Microsoft Excel"
+          ],
+          "description": "Led customer relationship management initiatives at Zameen.com, fostering positive client relationships and promoting company products and services. Maintained detailed records of sales, revenue, and invoices, and implemented after-sales support processes to enhance customer satisfaction. Coordinated cross-functional teams to achieve sales targets, resulting in measurable business growth and improved client retention rates."
+        },
+        {
+          "project_name": "Banking Client Acquisition and Market Expansion",
+          "role": "Relationship Manager",
+          "duration": "3 years",
+          "technologies": [
+            "CRM Software",
+            "Market Analysis Tools",
+            "Microsoft Office Suite"
+          ],
+          "description": "Managed client relationships and developed growth strategies at Faysal Bank Ltd. and Askari Bank Ltd., focusing on financial gain and customer satisfaction. Conducted market research to identify new opportunities, arranged meetings with prospective clients, and promoted banking products and services. Enhanced client base and contributed to revenue growth through targeted relationship management and strategic market expansion."
+        },
+        {
+          "project_name": "Financial Accounts Management and Auditing",
+          "role": "Accounts Officer",
+          "duration": "3.9 years",
+          "technologies": [
+            "Accounting Software",
+            "Microsoft Excel",
+            "Tax Compliance Tools"
+          ],
+          "description": "Handled accounts payable and receivable, maintained accurate financial records, and ensured compliance with tax regulations at Sorcim Technologies and Cibro Agencies. Administered departmental budgets, performed audits, and prepared reports for regulatory authorities. Improved financial accuracy and operational efficiency by streamlining accounting processes and implementing rigorous audit procedures."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Umar Khalid",
+      "email": "0303umar@gmail.com",
+      "phone": "+92-303-4003301",
+      "location": "Bahawalnagar, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Innovage.io",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration (Marketing)",
+        "university": "Namal University, Mianwali"
+      },
+      "technical_skills": [
+        "MS Word",
+        "MS Excel",
+        "MS PowerPoint",
+        "MS Project Management",
+        "Tableau",
+        "SAP",
+        "Lead Generation",
+        "Cold Calling",
+        "Email Marketing",
+        "Market Research"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Sales Lead Generation and Partner Engagement",
+          "role": "Business Development Executive",
+          "duration": "2 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Tableau",
+            "Email Marketing",
+            "Cold Calling"
+          ],
+          "description": "At Innovage.io, Muhammad Umar Khalid spearheaded initiatives to identify and qualify new sales leads through networking and online research. He managed follow-ups, provided clear and relevant information to prospects, and executed cold calls and targeted email campaigns to build and maintain strong relationships with partners. He represented the company at conferences, meetings, and industry events, contributing to brand visibility and business growth. His efforts resulted in expanded partner networks and increased sales opportunities."
+        },
+        {
+          "project_name": "HR Recruitment Process Optimization",
+          "role": "HR Intern",
+          "duration": "0.25 years",
+          "technologies": [
+            "MS Word",
+            "MS Excel",
+            "SAP"
+          ],
+          "description": "During his internship at GaoTek, Muhammad Umar Khalid administered the end-to-end hiring process for multiple company profiles. He managed job postings, screened candidates, and facilitated communication between applicants and relevant departments. His structured approach improved candidate tracking and streamlined recruitment workflows, ensuring timely and effective hiring decisions."
+        },
+        {
+          "project_name": "Marketing Strategy Development for Beverage Products",
+          "role": "Sales & Marketing Intern",
+          "duration": "0.1 years",
+          "technologies": [
+            "MS PowerPoint",
+            "MS Excel"
+          ],
+          "description": "At The Coca Cola Company, Muhammad Umar Khalid contributed ideas, research, and information to aid in the development of marketing strategies. He assisted in detailing, designing, and implementing marketing plans for various products, enhancing promotional effectiveness and aligning campaigns with market trends. His input supported the team in executing targeted marketing initiatives."
+        }
+      ]
+    },
+    {
+      "name": "Izma Bint-e-Atif",
+      "email": "izma.b.atif@gmail.com",
+      "phone": "+92-331-0483113",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Nextbridge Pvt. Ltd.",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FASTNUCES"
+      },
+      "technical_skills": [
+        "Circuit Designing",
+        "Balsamiq",
+        "Matlab",
+        "AutoCAD",
+        "SketchUp",
+        "Visual Studio",
+        "C++",
+        "C",
+        "Assembly Language",
+        "Object-Oriented Programming",
+        "SQL",
+        "PLC"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Market Analysis and Workflow Optimization",
+          "role": "Business Development Executive",
+          "duration": "2.5 years",
+          "technologies": [
+            "Balsamiq",
+            "SQL",
+            "Visual Studio"
+          ],
+          "description": "Led market analysis initiatives to evaluate product lines and overall business profitability. Assisted in planning and executing integration and process testing, including fault logging. Developed project concepts and maintained optimal workflow, improving efficiency and stakeholder satisfaction. Collaborated with cross-functional teams to ensure smooth project execution in an agile environment."
+        },
+        {
+          "project_name": "Client Requirements Analysis and Solution Design",
+          "role": "Junior Business Analyst",
+          "duration": "2 years",
+          "technologies": [
+            "Balsamiq",
+            "SQL",
+            "Visual Studio",
+            "C++"
+          ],
+          "description": "Analyzed and prioritized client requirements, translating them into detailed project briefs aligned with the software development life cycle. Worked directly with clients to understand business problems and proposed solutions, presenting findings to stakeholders. Produced detailed business analyses outlining problems, opportunities, and solutions, resulting in improved project delivery and client satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Sameer",
+      "email": "muhammadsameer2244@gmail.com",
+      "phone": "+92-322-411-6232",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sr. Marketing & Lead Generation Executive",
+      "current_company": "Virtual Force Inc.",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "Riphah International University"
+      },
+      "technical_skills": [
+        "Email Marketing",
+        "Lead Generation",
+        "Marketing Automation",
+        "Market Research",
+        "Data Entry",
+        "Data Validation",
+        "Email Validation",
+        "Hubspot",
+        "Salesforce",
+        "MailMerge",
+        "Microsoft Excel"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Personalized Email Marketing Campaigns",
+          "role": "Sr. Marketing & Lead Generation Executive",
+          "duration": "2.7 years",
+          "technologies": [
+            "Email Marketing",
+            "Hubspot",
+            "Salesforce",
+            "MailMerge",
+            "Excel"
+          ],
+          "description": "Led the creation and execution of targeted email marketing campaigns to promote products and services for Virtual Force Inc. Developed personalization strategies to increase engagement and conversion rates, ensuring clear and effective messaging to prospects. Managed campaign tracking, analyzed performance metrics, and optimized workflows using Hubspot and Salesforce. Achieved measurable improvements in lead quality and campaign ROI through data-driven adjustments."
+        },
+        {
+          "project_name": "Lead Data Collection and Validation System",
+          "role": "Lead Generation Specialist",
+          "duration": "2.3 years",
+          "technologies": [
+            "Email Marketing",
+            "Data Entry",
+            "Data Validation",
+            "Excel"
+          ],
+          "description": "Implemented and maintained a comprehensive lead data collection and validation process at Intagleo Systems. Conducted targeted email marketing and data sourcing activities, ensuring accuracy and completeness of lead information. Utilized Excel for data sorting, proofing, and updating records. Maintained detailed logs of completed work, resulting in improved database integrity and enhanced marketing outreach efficiency."
+        },
+        {
+          "project_name": "Data Entry and Email Validation Workflow",
+          "role": "Data Entry Analyst",
+          "duration": "1.8 years",
+          "technologies": [
+            "Data Entry",
+            "Email Validation",
+            "Excel"
+          ],
+          "description": "Executed data finding techniques and performed email validation for TkXel to maintain high-quality contact databases. Managed administrative duties including data filing and record maintenance. Entered and updated large volumes of data into Excel spreadsheets with high accuracy. Contributed to improved operational efficiency by streamlining data entry workflows and reducing validation errors."
+        }
+      ]
+    },
+    {
+      "name": "Sadoon Zahid",
+      "email": "sadoonzahid@example.com",
+      "phone": "+92-312-484-3384",
+      "location": "USA",
+      "current_position": "Sales Manager",
+      "current_company": "Repstack",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Accounting",
+        "university": "Oxford Brookes University"
+      },
+      "technical_skills": [
+        "HubSpot Sales",
+        "Salesforce",
+        "Customer Objection Handling",
+        "Sales Strategy",
+        "Lead Generation",
+        "CRM Management",
+        "KPI Tracking",
+        "Demo Scheduling",
+        "Mentoring",
+        "Sales Training",
+        "Pipeline Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Sales Team Leadership and KPI Management",
+          "role": "Sales Manager",
+          "duration": "2.8 years",
+          "technologies": [
+            "HubSpot Sales",
+            "Salesforce",
+            "CRM Management"
+          ],
+          "description": "Led the sales team for a USA-based client, consistently meeting and exceeding daily KPIs. Mentored new hires to quickly integrate into the team and achieve performance targets. Utilized HubSpot Sales and Salesforce to manage pipelines, track leads, and optimize conversion rates. Implemented structured sales processes that improved team efficiency and contributed to sustained revenue growth."
+        },
+        {
+          "project_name": "High-Performance Sales Execution",
+          "role": "Account Executive",
+          "duration": "0.25 years",
+          "technologies": [
+            "HubSpot Sales",
+            "Salesforce",
+            "Demo Scheduling"
+          ],
+          "description": "Achieved 327% sales attainment during probationary period by effectively managing leads, scheduling product demos, and closing deals. Leveraged CRM tools to maintain accurate sales records and ensure timely follow-ups. Demonstrated exceptional ability to exceed targets within a short timeframe, contributing to overall team success."
+        },
+        {
+          "project_name": "Long-Term Sales Growth and Mentorship",
+          "role": "Senior Sales Executive",
+          "duration": "4.3 years",
+          "technologies": [
+            "Salesforce",
+            "Customer Objection Handling",
+            "KPI Tracking"
+          ],
+          "description": "Consistently attained over 200% sales targets throughout tenure. Managed daily KPIs, nurtured client relationships, and provided mentorship to junior sales staff. Applied advanced customer objection handling techniques to improve closing rates. Played a key role in sustaining high team performance and driving revenue growth over multiple years."
+        }
+      ]
+    }
+  ]
+}

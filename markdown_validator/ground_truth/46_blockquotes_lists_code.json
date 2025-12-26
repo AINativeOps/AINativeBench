@@ -1,0 +1,4 @@
+{
+  "issues": [],
+  "summary": "Error during validation: BadPluginError encountered while scanning '/Users/wzr/crewAI-examples/Selected/markdown_validator/test_cases/46_blockquotes_lists_code.md':\n(20,4): Plugin id 'MD007' had a critical failure during the 'next_token' action."
+}

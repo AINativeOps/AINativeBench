@@ -1,0 +1,309 @@
+{
+  "candidates": [
+    {
+      "name": "Muhammad Shoaib Ameen",
+      "email": "shoaibameen007@gmail.com",
+      "phone": "+92-334-3237007",
+      "location": "Lahore, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "Zameen.com",
+      "experience_years": 12,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Bahauddin Zakariya University, Multan"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Client Relationship Management",
+        "Business Development",
+        "Sales Strategy",
+        "Market Research",
+        "Financial Analysis",
+        "Account Management",
+        "Budgeting",
+        "Auditing",
+        "Customer Service",
+        "Negotiation",
+        "CRM Tools",
+        "Data Analysis",
+        "Reporting",
+        "Invoice Processing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Customer Relationship Enhancement and Sales Growth",
+          "role": "Project Manager",
+          "duration": "3.25 years",
+          "technologies": [
+            "CRM Tools",
+            "Data Analysis",
+            "Reporting"
+          ],
+          "description": "Led initiatives to strengthen customer relationships and promote Zameen.com's products and services. Maintained comprehensive records of sales, revenue, and invoices while ensuring high-quality after-sales support. Implemented strategies that improved client retention and contributed to measurable revenue growth. Coordinated with cross-functional teams to align project deliverables with business objectives, resulting in enhanced customer satisfaction and streamlined operational processes."
+        },
+        {
+          "project_name": "Financial Growth Strategy Development",
+          "role": "Relationship Manager",
+          "duration": "0.83 years",
+          "technologies": [
+            "Market Research",
+            "Sales Strategy",
+            "Customer Service"
+          ],
+          "description": "Developed and executed growth strategies at Askari Bank Ltd. with a focus on financial gain and customer satisfaction. Conducted detailed market research to identify new opportunities and arranged meetings with prospective clients to expand the customer base. Successfully increased client acquisition rates and improved service delivery through targeted relationship management efforts."
+        },
+        {
+          "project_name": "Market Expansion and Client Acquisition",
+          "role": "Relationship Manager",
+          "duration": "2.42 years",
+          "technologies": [
+            "Market Research",
+            "Business Development",
+            "CRM Tools"
+          ],
+          "description": "At Faysal Bank Ltd., identified new markets and customer needs through comprehensive research. Promoted banking products and services, providing consistent after-sales support to ensure customer satisfaction. Achieved significant growth in client portfolio and contributed to revenue increases by implementing effective business development strategies and maintaining strong client relationships."
+        }
+      ]
+    },
+    {
+      "name": "Moazzam Javaid",
+      "email": "moazzamjavaid0@gmail.com",
+      "phone": "+92-335-4849557",
+      "location": "Lahore, Punjab, Pakistan",
+      "current_position": "Assistant Manager Key Accounts",
+      "current_company": "foodpanda",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Accounting and Finance",
+        "university": "National University of Computer and Emerging Sciences"
+      },
+      "technical_skills": [
+        "Key Account Management",
+        "Business Development",
+        "Ecommerce",
+        "Project Management",
+        "Sales Strategy",
+        "Vendor Management",
+        "Data Analysis",
+        "Portfolio Management",
+        "Revenue Growth Planning",
+        "Client Relationship Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "High-Value Portfolio Revenue Growth",
+          "role": "Assistant Manager Key Accounts",
+          "duration": "3.6 years",
+          "technologies": [
+            "Key Account Management",
+            "Vendor KPIs",
+            "Revenue Analysis"
+          ],
+          "description": "Managed a high-value portfolio generating approximately 80 million GMV, representing 40% of the city's total revenue. Oversaw vendor compliance with KPIs, implemented strategic account plans, and optimized partner performance. Delivered sustained revenue growth through targeted initiatives, relationship building, and operational improvements, contributing significantly to organizational targets."
+        },
+        {
+          "project_name": "Delivery Model Shift & Renegotiation Initiative",
+          "role": "Special Project Lead",
+          "duration": "1.1 years",
+          "technologies": [
+            "Project Management",
+            "Process Optimization",
+            "Stakeholder Negotiation"
+          ],
+          "description": "Led critical transformation projects including a delivery model shift and a comprehensive renegotiation initiative. Coordinated cross-functional teams to redesign operational workflows, improve delivery efficiency, and renegotiate partner agreements to align with new business strategies. Achieved measurable improvements in operational performance and partner satisfaction."
+        },
+        {
+          "project_name": "Restaurant Acquisition and Retention Program",
+          "role": "Associate Business Development",
+          "duration": "1.8 years",
+          "technologies": [
+            "Business Development",
+            "Marketing Strategy",
+            "Client Acquisition"
+          ],
+          "description": "Developed and executed strategies to acquire new restaurant partners while retaining existing ones. Guided marketing campaigns to boost partner visibility and sales, resulting in significant portfolio expansion. Strengthened relationships with partners through consistent communication and support, driving mutual business growth."
+        }
+      ]
+    },
+    {
+      "name": "Shoaib Salman",
+      "email": "shoaibsalman.network@gmail.com",
+      "phone": "+92-320-9495779",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sales & Marketing",
+      "current_company": "Amco Paint Industries",
+      "experience_years": 1,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "University of Central Punjab"
+      },
+      "technical_skills": [
+        "Marketing Management",
+        "Social Media Marketing",
+        "Social Media Strategy",
+        "Business Development",
+        "Client Relationship Management",
+        "Content Scheduling",
+        "Competitive Analysis",
+        "Brand Management",
+        "Market Research",
+        "Digital Marketing",
+        "Campaign Planning"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Relationship and Brand Image Enhancement",
+          "role": "Sales & Marketing",
+          "duration": "2 months",
+          "technologies": [
+            "Marketing Management",
+            "Client Relationship Management",
+            "Brand Management"
+          ],
+          "description": "Managed client relationships and enhanced the company's brand image to meet marketing objectives at Amco Paint Industries. Developed and executed marketing strategies that aligned with corporate goals, resulting in improved customer satisfaction and increased brand visibility. Coordinated with internal teams to ensure consistent messaging across channels."
+        },
+        {
+          "project_name": "Social Media Strategy Development for Fashion Brand",
+          "role": "Social Media Strategist",
+          "duration": "3 months",
+          "technologies": [
+            "Social Media Marketing",
+            "Content Scheduling",
+            "Digital Marketing"
+          ],
+          "description": "Designed and implemented a comprehensive social media strategy for Bourbon Clothing to align with business objectives. Managed content scheduling and posting across multiple platforms, increasing audience engagement and brand awareness. Monitored performance metrics to refine strategy and improve campaign effectiveness."
+        },
+        {
+          "project_name": "Business Development and Competitive Market Analysis",
+          "role": "Junior Business Developer",
+          "duration": "2 months",
+          "technologies": [
+            "Business Development",
+            "Competitive Analysis",
+            "Market Research"
+          ],
+          "description": "Maintained strong client relationships and conducted competitive analysis of marketing offerings at Karvan-e-News Agency. Provided actionable insights to improve service offerings and market positioning. Supported the development of business strategies that attracted new clients and strengthened existing partnerships."
+        }
+      ]
+    },
+    {
+      "name": "Mohammad Arqam Naeem Sahgal",
+      "email": "arqamnaeemsaighol@gmail.com",
+      "phone": "+92-311-026-0910",
+      "location": "Lahore, Pakistan",
+      "current_position": "Executive-Virtual Account Management",
+      "current_company": "Foodpanda-Delivery Hero",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FAST - National University of Computer and Emerging Sciences (NUCES)"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Tableau",
+        "Python",
+        "C++",
+        "MATLAB",
+        "Arduino",
+        "Proteus",
+        "HTML",
+        "PLC programming",
+        "MS Office",
+        "Excel",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vendor Relationship and Inventory KPI Management",
+          "role": "Executive-Virtual Account Management",
+          "duration": "2 years",
+          "technologies": [
+            "Salesforce",
+            "Tableau",
+            "Excel"
+          ],
+          "description": "Managed and expanded relationships with over 1000 long-tail vendors per quarter as part of the APAC VKAM project. Oversaw inventory KPIs using Salesforce, Tableau, and Excel, ensuring vendor performance met operational standards. Provided technical support to vendors, streamlined data processes, and contributed to measurable improvements in inventory management efficiency."
+        },
+        {
+          "project_name": "Asset Recovery Operations",
+          "role": "Associate-Collection & Recovery",
+          "duration": "0.5 years",
+          "technologies": [
+            "Excel",
+            "Inventory Management Tools"
+          ],
+          "description": "Directed the safe recovery of assets from off-boarded inventory in Lahore for Foodpanda. Coordinated recovery operations, maintained accurate asset tracking, and ensured compliance with company protocols. Enhanced operational efficiency by implementing structured recovery procedures and accurate reporting."
+        },
+        {
+          "project_name": "IoT-Based Water Tank System Development",
+          "role": "Electrical Engineering Student",
+          "duration": "1 year",
+          "technologies": [
+            "Arduino",
+            "MATLAB",
+            "Proteus",
+            "PLC programming"
+          ],
+          "description": "Designed and developed AQUA TRUCE, an IoT-based water tank system as a final year project. Integrated sensors and control systems to monitor and manage water levels efficiently. Applied programming and hardware interfacing skills to create a functional prototype, demonstrating practical application of IoT in utility management."
+        }
+      ]
+    },
+    {
+      "name": "Izma Bint-e-Atif",
+      "email": "izma.b.atif@gmail.com",
+      "phone": "+92-331-0483113",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Nextbridge Pvt. Ltd.",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FASTNUCES"
+      },
+      "technical_skills": [
+        "Circuit Designing",
+        "Balsamiq",
+        "Matlab",
+        "AutoCAD",
+        "SketchUp",
+        "Visual Studio",
+        "C++",
+        "C",
+        "Assembly Language",
+        "Object-Oriented Programming",
+        "SQL",
+        "PLC"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Market Analysis and Workflow Optimization",
+          "role": "Business Development Executive",
+          "duration": "2.5 years",
+          "technologies": [
+            "Balsamiq",
+            "SQL",
+            "Visual Studio"
+          ],
+          "description": "Led market analyses for product lines and overall business profitability, assisting in planning and executing integration and process testing. Managed fault logging and collaborated with cross-functional teams to develop project concepts and maintain optimal workflow. Delivered actionable insights that improved operational efficiency and supported strategic business decisions."
+        },
+        {
+          "project_name": "Client Requirements Analysis and Solution Design",
+          "role": "Junior Business Analyst",
+          "duration": "2 years",
+          "technologies": [
+            "Balsamiq",
+            "SQL",
+            "Visual Studio",
+            "OOP"
+          ],
+          "description": "Analyzed and prioritized client requirements, translating them into detailed project briefs aligned with the software development life cycle. Collaborated directly with clients to understand business problems, proposed solutions, and presented findings to stakeholders. Produced comprehensive business analyses outlining problems, opportunities, and solutions, resulting in improved project delivery and client satisfaction."
+        }
+      ]
+    }
+  ]
+}

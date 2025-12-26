@@ -1,0 +1,16 @@
+{
+  "name": "meeting_notes_gpt",
+  "description": "AI meeting notes and action items",
+  "category": "saas_productivity",
+  "idea": "Records calls, summarizes decisions, and owners. Templates align sales, support, and hiring. Exports to CRM and ticketing tools.",
+  "key_features": [
+    "call recording",
+    "topic summaries",
+    "speaker diarization",
+    "templates",
+    "crm export",
+    "ticket sync",
+    "privacy controls",
+    "search"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "feature_flag_cli",
+  "description": "Cross‑language feature flag toolkit",
+  "category": "feature_management",
+  "idea": "Toggle experiments across services with audit trails. SDKs ensure cached decisions at runtime. Rules target users by traits and plans.",
+  "key_features": [
+    "sdk clients",
+    "auditable changes",
+    "targeting rules",
+    "offline cache",
+    "rollouts",
+    "experiments",
+    "web console",
+    "sso"
+  ]
+}

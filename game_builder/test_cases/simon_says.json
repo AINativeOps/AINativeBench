@@ -1,0 +1,4 @@
+{
+    "game_name": "Simon Says",
+    "description": "A memory game with 4 colored buttons (red, blue, green, yellow). Game shows a sequence by lighting up buttons with sounds. Player must repeat the sequence by clicking buttons in the same order. Each round adds one more step to the sequence. If player clicks the wrong button, game over. Display current round number and high score. Speed of sequence playback increases every 5 rounds. 'Start Game' button to begin."
+}

@@ -1,0 +1,16 @@
+{
+  "name": "smart_home_camera",
+  "description": "1080p indoor camera with motion alerts",
+  "category": "electronics",
+  "idea": "Wi‑Fi camera livestreams securely to your phone with instant motion alerts. AI filters pets and people to reduce false notifications. Works with routines for lights and siren automation.",
+  "key_features": [
+    "1080p video",
+    "ai motion detection",
+    "two‑way audio",
+    "night vision",
+    "privacy shutter",
+    "cloud/local storage",
+    "voice assistant support",
+    "activity zones"
+  ]
+}

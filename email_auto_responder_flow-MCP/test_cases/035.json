@@ -1,0 +1,8 @@
+{
+  "id": "email_035_34eefae9",
+  "threadId": "thread_34eefae94ba7",
+  "sender": "support@university.edu",
+  "subject": "Seeking Advice on Installing Resin Webserver Tarball in RPM Build",
+  "date": "2024-10-04 11:05:00",
+  "snippet": "I'm building an rpm for the resin webserver and want to install the entire tarball, but it includes subdirectories. Is there a proper way to handle this?"
+}

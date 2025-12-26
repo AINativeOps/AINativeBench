@@ -1,0 +1,16 @@
+{
+  "name": "budget_tracker_plus",
+  "description": "Expense tracker with bank sync",
+  "category": "finance",
+  "idea": "Imports transactions and auto‑categorizes spend. Budgets and alerts keep you on track. Reports reveal trends in cash flow.",
+  "key_features": [
+    "bank sync",
+    "auto categories",
+    "budgets",
+    "alerts",
+    "multi‑currency",
+    "recurring bills",
+    "export",
+    "biometrics"
+  ]
+}

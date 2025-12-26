@@ -1,0 +1,47 @@
+evaluate_candidates:
+  description: >
+    Conduct comprehensive evaluation of all {job_title} position candidates based on the job analysis results and provided candidate pool.
+    Generate a complete assessment report with scoring, ranking, and recommendations.
+
+    INPUT DATA PROVIDED TO YOU:
+    - job_title: {job_title}
+    - company_name: {company_name}
+    - job_analysis_result: {job_analysis_result}
+    - candidates_pool: {candidates_pool} ← THIS CONTAINS THE FULL LIST OF CANDIDATES WITH ALL THEIR INFORMATION
+
+    The candidates_pool variable contains a list of candidate dictionaries. Each candidate has: name, email, phone, location, 
+    current_position, current_company, experience_years, education, technical_skills, and project_experience.
+
+    Evaluation process (use tools effectively):
+    1. Review ALL candidates in the candidates_pool list provided above
+    2. For each candidate, consider using candidate_profile_analyzer tool to:
+       - Extract structured information (name, email, skills, experience)
+       - Get detailed insights for better evaluation
+    3. After analyzing candidates, use candidate_evaluator_pro tool (required) to:
+       - Score all candidates (Technical 40pts + Experience 30pts + Cultural Fit 30pts)
+       - Automatically rank them by total score
+       - Generate tier classifications (A/B/C/D)
+       - Get top 3 recommendations
+    4. Create comprehensive evaluation report integrating tool outputs with your analysis
+
+    Important notes:
+    - The candidate data is already provided in candidates_pool - YOU HAVE ACCESS TO IT
+    - Do NOT say you don't have access to the data - it's in the candidates_pool variable above
+    - Do not conduct web searches for candidates
+    - Ensure consistent evaluation criteria across all candidates
+    - Provide clear, actionable insights for hiring decisions
+
+  expected_output: >
+    Comprehensive candidate evaluation report in markdown format containing:
+    1. Executive summary with top candidate recommendations
+    2. Individual candidate assessments with:
+       - Name, current position, and key qualifications
+       - Technical skills score (out of 40)
+       - Experience relevance score (out of 30)
+       - Cultural fit score (out of 30)
+       - Overall score (out of 100)
+       - Detailed strengths and weaknesses analysis
+       - Position fit assessment and match score
+    3. Final candidate ranking table
+    4. Interview priority recommendations
+    5. Summary insights and hiring recommendations

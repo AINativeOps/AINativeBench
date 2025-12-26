@@ -1,0 +1,35 @@
+{
+  "job_title": "Junior Electrical Engineer - Solar Energy Systems",
+  "company_name": "Innovative Power Solutions Inc.",
+  "industry": "Renewable Energy / Solar Power",
+  "description": "Innovative Power Solutions Inc. is a forward-thinking renewable energy company specializing in the design, development, and implementation of cutting-edge solar power solutions for residential, commercial, and industrial clients. Our mission is to deliver sustainable, efficient, and cost-effective energy systems that help reduce carbon footprints and promote a cleaner future.\n\nAs a Junior Electrical Engineer, you will assist in the design and optimization of solar photovoltaic systems, working closely with senior engineers to ensure high-quality, compliant, and efficient designs. You will contribute to feasibility studies, performance modeling, and energy efficiency analyses using tools such as HelioScope and MATLAB. Your work will directly support project delivery from concept through commissioning.\n\nYou will be part of a collaborative engineering team that values innovation, continuous learning, and technical excellence. Your contributions will help shape the success of solar projects that have a tangible environmental and economic impact for our clients and communities.",
+  "technical_requirements": [
+    "Proficiency with HelioScope for solar PV system design",
+    "MATLAB for data analysis and modeling",
+    "Understanding of electrical circuit design and analysis",
+    "Familiarity with AutoCAD or similar CAD software",
+    "Knowledge of PV system components and specifications",
+    "Experience with energy efficiency analysis methodologies",
+    "Basic knowledge of NEC (National Electrical Code) compliance",
+    "Microsoft Excel for data management and reporting"
+  ],
+  "experience_requirements": [
+    "0-2 years of experience in electrical engineering or renewable energy projects",
+    "Strong analytical and problem-solving skills",
+    "Ability to work collaboratively in a team environment",
+    "Good written and verbal communication skills",
+    "Attention to detail in technical documentation",
+    "Eagerness to learn new tools and industry best practices"
+  ],
+  "key_skills": "HelioScope, MATLAB, AutoCAD, Energy Efficiency Analysis, Electrical Circuit Design, NEC Compliance",
+  "experience_level": "Junior",
+  "salary_range": "$55,000-70,000 USD",
+  "location": "Denver, CO",
+  "team_size": 8,
+  "growth_opportunities": [
+    "Mentorship from senior engineers",
+    "Professional development and certification support",
+    "Opportunities to lead small-scale design projects",
+    "Exposure to full project lifecycle from design to commissioning"
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "candidates": [
+    {
+      "name": "Umer Saleem",
+      "email": "umersaleemzaman1308@gmail.com",
+      "phone": "+92-347-5130731",
+      "location": "Johar Town, Lahore, Pakistan",
+      "current_position": "Account Executive",
+      "current_company": "Keep Truckin",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University Of Central Punjab"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Salesforce",
+        "SalesLoft",
+        "Microsoft Office",
+        "Zendesk",
+        "Tawk.to",
+        "Sales Pipeline Management",
+        "Sales Development",
+        "Product Demonstrations",
+        "Cold Calling",
+        "Cold Emailing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Engagement and Sales Expansion",
+          "role": "Account Executive",
+          "duration": "2.25 years",
+          "technologies": [
+            "Salesforce",
+            "SalesLoft",
+            "Microsoft Office",
+            "Zendesk",
+            "Tawk.to"
+          ],
+          "description": "Led client engagement initiatives by acting as a liaison between development and business teams, ensuring smooth communication and project alignment. Conducted monthly MVP demonstrations to clients, showcasing product updates and gathering feedback for continuous improvement. Implemented targeted cold calling and cold emailing campaigns to acquire new clients and nurture relationships with prospects. Maintained a healthy sales pipeline, resulting in consistent revenue growth and improved client satisfaction."
+        },
+        {
+          "project_name": "Business Development and Lead Generation",
+          "role": "Business Development Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Sales Pipeline Management",
+            "Microsoft Office"
+          ],
+          "description": "Managed business development activities by identifying and pursuing new sales opportunities, generating leads, and maintaining strong relationships with prospects. Coordinated with internal teams to align client needs with company offerings, ensuring timely follow-ups and effective communication. Successfully expanded the client base and contributed to revenue growth through strategic outreach and relationship management."
+        },
+        {
+          "project_name": "Customer Support Process Optimization",
+          "role": "Senior Customer Support Specialist",
+          "duration": "0.5 years",
+          "technologies": [
+            "Zendesk",
+            "Microsoft Office"
+          ],
+          "description": "Provided high-quality customer support by promptly responding to queries and resolving issues efficiently. Documented customer issues and resolutions to improve knowledge sharing and streamline support processes. Enhanced written communication skills to deliver clear and concise responses, contributing to improved customer satisfaction and support team performance."
+        }
+      ]
+    },
+    {
+      "name": "Shoaib Salman",
+      "email": "shoaibsalman.network@gmail.com",
+      "phone": "+92-320-9495779",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sales & Marketing",
+      "current_company": "Amco Paint Industries",
+      "experience_years": 1,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "University of Central Punjab"
+      },
+      "technical_skills": [
+        "Marketing Management",
+        "Social Media Marketing",
+        "Social Media Strategy",
+        "Business Development",
+        "Client Relationship Management",
+        "Content Scheduling",
+        "Competitive Analysis",
+        "Brand Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Relationship and Brand Image Enhancement",
+          "role": "Sales & Marketing",
+          "duration": "0.25 years",
+          "technologies": [
+            "Marketing Management",
+            "Brand Management"
+          ],
+          "description": "At Amco Paint Industries, Shoaib managed client relationships and enhanced the company's brand image to meet marketing objectives. He coordinated marketing activities, ensured consistent brand messaging, and worked closely with clients to understand their needs, resulting in improved customer satisfaction and increased brand visibility."
+        },
+        {
+          "project_name": "Social Media Strategy Development for Fashion Brand",
+          "role": "Social Media Strategist",
+          "duration": "0.25 years",
+          "technologies": [
+            "Social Media Marketing",
+            "Content Scheduling",
+            "Social Media Strategy"
+          ],
+          "description": "At Bourbon Clothing, Shoaib designed and implemented a comprehensive social media strategy aligned with business goals. He managed content scheduling and posting across multiple platforms, optimized engagement through targeted campaigns, and supported brand growth by increasing follower interaction and online presence."
+        },
+        {
+          "project_name": "Business Development and Competitive Analysis",
+          "role": "Junior Business Developer",
+          "duration": "0.25 years",
+          "technologies": [
+            "Business Development",
+            "Competitive Analysis",
+            "Client Relationship Management"
+          ],
+          "description": "At Karvan-e-News Agency, Shoaib maintained strong client relationships and conducted competitive analysis on marketing offerings. His insights helped refine service propositions, identify market opportunities, and strengthen the agency’s position in a competitive media landscape."
+        }
+      ]
+    },
+    {
+      "name": "Sultan Mouzam Chughtai",
+      "email": "sultanmouzam@yahoo.com",
+      "phone": "+92-307-4234065",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sales Manager",
+      "current_company": "Star Sterling",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University of Central Punjab"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Pipe Drive",
+        "Monday.com",
+        "Bitrix24",
+        "Pipelinepro",
+        "Propforce",
+        "Connecteams",
+        "RingCentral",
+        "Zendesk",
+        "Google Docs"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Real Estate Sales Growth and Team Development",
+          "role": "Sales Manager",
+          "duration": "2.1 years",
+          "technologies": [
+            "Salesforce",
+            "Pipe Drive",
+            "Monday.com",
+            "Bitrix24",
+            "Pipelinepro"
+          ],
+          "description": "Led the sales department at Star Sterling, fostering strong relationships with estate agents to drive continuous business growth. Monitored and optimized sales plans to meet key objectives, resulting in sustained revenue increases. Built and managed a high-performing team, implementing CRM tools and structured workflows to enhance productivity and client engagement. Successfully aligned sales strategies with market trends, ensuring consistent achievement of business goals."
+        },
+        {
+          "project_name": "High-Value Property Sales and CRM Management",
+          "role": "Assistant Manager Business Sales",
+          "duration": "1.7 years",
+          "technologies": [
+            "Propforce",
+            "Connecteams",
+            "RingCentral"
+          ],
+          "description": "Managed high-value property sales at Zameen.com, consistently achieving 96% of monthly targets. Closed deals worth 110 million PKR and generated 13 million PKR in revenue. Oversaw daily operations of the Propforce CRM, ensuring accurate data management and streamlined sales processes. Promoted from Business Development Associate to Assistant Manager within six months due to outstanding performance and leadership in driving sales growth."
+        },
+        {
+          "project_name": "International Customer Support for Uber Eats",
+          "role": "Customer Service Representative",
+          "duration": "0.9 years",
+          "technologies": [
+            "Zendesk",
+            "Google Docs"
+          ],
+          "description": "Provided customer support for Uber Eats across the EMEA region, handling an average of 60 calls and tickets per day. Utilized Zendesk to manage help desk operations, ensuring timely resolution of customer inquiries. Maintained high service quality and contributed to process improvements that enhanced customer satisfaction. Demonstrated strong communication skills and efficiency in managing high-volume support requests."
+        }
+      ]
+    },
+    {
+      "name": "Hashaam Jamal",
+      "email": "hashaam.butt24@gmail.com",
+      "phone": "+92-302-5464456",
+      "location": "Lahore, Pakistan",
+      "current_position": "Area Sales Manager",
+      "current_company": "Healthwire PVT LTD",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration (Sales and Marketing)",
+        "university": "Superior University Lahore"
+      },
+      "technical_skills": [
+        "Sales Management",
+        "Market Development",
+        "Team Leadership",
+        "Territory Management",
+        "Client Relationship Management",
+        "Strategic Planning",
+        "Performance Tracking",
+        "Merchandising",
+        "Negotiation",
+        "Business Development"
+      ],
+      "project_experience": [
+        {
+          "project_name": "National Sales Expansion and Market Share Growth",
+          "role": "Area Sales Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Sales Management",
+            "Market Development",
+            "Team Leadership",
+            "Strategic Planning"
+          ],
+          "description": "Led sales operations for Healthwire PVT LTD across multiple regions, developing and executing strategies that significantly increased market share. Managed and motivated sales teams to exceed targets, achieving recognition as Top Performance Sales Team Lead in 2021. Implemented structured performance tracking and market analysis to identify growth opportunities, resulting in consistent revenue growth and enhanced customer acquisition."
+        },
+        {
+          "project_name": "Regional Sales Development in Karachi",
+          "role": "Area Sales Manager",
+          "duration": "0.6 years",
+          "technologies": [
+            "Sales Management",
+            "Team Leadership",
+            "Client Relationship Management"
+          ],
+          "description": "Oversaw sales activities in the Karachi region, contributing to team performance and revenue growth. Coordinated with cross-functional teams to ensure alignment with corporate sales strategies. Strengthened client relationships and identified new business opportunities, resulting in improved regional sales performance."
+        },
+        {
+          "project_name": "Territory Sales Growth and Client Account Management",
+          "role": "Territory Sales Manager",
+          "duration": "1.6 years",
+          "technologies": [
+            "Territory Management",
+            "Client Relationship Management",
+            "Business Development"
+          ],
+          "description": "Managed sales operations for Oliver Skin Science in the Gujranwala territory, leading initiatives to expand market presence and strengthen client accounts. Developed targeted sales strategies tailored to local market conditions, resulting in increased product adoption and customer loyalty. Recognized as Best Sales Person in 2020 for exceptional performance and contribution to company growth."
+        }
+      ]
+    },
+    {
+      "name": "Umer Qayyum",
+      "email": "umerqayyum86@hotmail.com",
+      "phone": "+92-302-2003202",
+      "location": "Wah Cantt, Pakistan",
+      "current_position": "Senior Area Sales Manager",
+      "current_company": "Dalda Foods Limited",
+      "experience_years": 17,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Arts",
+        "university": "University of Peshawar"
+      },
+      "technical_skills": [
+        "Sales Management",
+        "Team Leadership",
+        "Strategic Planning",
+        "Forecasting",
+        "Distribution Management",
+        "Key Account Management",
+        "Business Development",
+        "Territory Management",
+        "Selling Concepts",
+        "Suggestive Selling",
+        "Go To Market Planning",
+        "Numeric Distribution",
+        "Weighted Distribution"
+      ],
+      "project_experience": [
+        {
+          "project_name": "National Sales Growth and Distribution Expansion",
+          "role": "Senior Area Sales Manager",
+          "duration": "8.1 years",
+          "technologies": [
+            "Sales Forecasting",
+            "Numeric Distribution",
+            "Weighted Distribution",
+            "Team Training"
+          ],
+          "description": "Led month-on-month planning and forecasting for CFO and Dairy business units at Dalda Foods Limited. Oversaw both numeric and weighted distribution strategies to drive business growth across multiple regions. Provided on-the-job training to Territory Sales Officers, Executives, and distribution sales teams, enhancing their performance and productivity. Successfully expanded market coverage and improved sales efficiency through targeted planning and execution."
+        },
+        {
+          "project_name": "Regional Sales Operations Management - Peshawar Region",
+          "role": "Area Sales Manager",
+          "duration": "3.6 years",
+          "technologies": [
+            "Sales Operations",
+            "Team Management",
+            "Distribution Management"
+          ],
+          "description": "Managed sales operations across Peshawar and Kohat regions, focusing on team performance, distributor relationships, and sales growth. Implemented strategic sales plans to increase market share and revenue. Coordinated with distribution partners to ensure product availability and optimized supply chain efficiency, resulting in consistent sales growth over the tenure."
+        },
+        {
+          "project_name": "Territory Sales and Distributor Management - Nowshera",
+          "role": "Territory Sales Manager",
+          "duration": "6.3 years",
+          "technologies": [
+            "Distributor Management",
+            "Key Account Management",
+            "Sales Strategy"
+          ],
+          "description": "Directed sales operations and distributor management for Engro Foods Limited in Nowshera and surrounding areas. Developed and maintained strong relationships with key accounts, ensuring consistent product availability and customer satisfaction. Implemented sales strategies that improved territory performance, achieving sustained revenue growth and strengthening the company's market position."
+        }
+      ]
+    }
+  ]
+}

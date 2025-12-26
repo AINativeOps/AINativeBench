@@ -1,0 +1,42 @@
+[project]
+name = "game-builder-crew"
+version = "0.1.0"
+description = "Simple AI-powered game builder using CrewAI"
+authors = [
+    {name = "Your Name", email = "you@example.com"}
+]
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "setuptools>=65.0.0",
+    "wheel",
+    "crewai[tools]>=0.80.0",
+
+    "python-dotenv>=1.0.0",
+ 
+    "flask>=3.0.0",
+    "streamlit>=1.28.0",
+    "requests>=2.31.0",
+    "langchain-openai",
+    "pygame",
+    
+    # Langfuse tracing
+    "langfuse>=2.0.0",
+    "openinference-instrumentation-crewai",
+    "openinference-instrumentation-litellm",
+    
+    # MCP dependencies
+    "crewai-tools[mcp]>=0.12.0",
+    "mcp>=1.14.0",
+    "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+game-builder = "game_builder_crew.main:run"
+mcp_server = "game_builder_crew.tools.mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []

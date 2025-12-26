@@ -1,0 +1,36 @@
+[project]
+name = "markdown_validator"
+version = "0.1.0"
+description = "markdown_validator using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]>=0.130.0,<1.0.0",
+    "markdown>=3.8",
+    "pymarkdownlnt>=0.9.30",
+    "python-dotenv>=1.1.0",
+    "python-multipart>=0.0.20",
+    "streamlit>=1.45.1",
+    "crewai-tools[mcp]",
+    "mcp>=1.14.0",
+    "uvicorn>=0.30.0",
+    "langfuse>=2.0.0",
+    "openinference-instrumentation-crewai",
+    "openinference-instrumentation-litellm",
+    "openlit"
+]
+
+[project.scripts]
+markdown_validator = "markdown_validator.main:run"
+run_crew = "markdown_validator.main:run"
+train = "markdown_validator.main:train"
+replay = "markdown_validator.main:replay"
+test = "markdown_validator.main:test"
+mcp_server = "markdown_validator.tools.mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

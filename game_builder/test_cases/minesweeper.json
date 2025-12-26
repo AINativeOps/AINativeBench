@@ -1,0 +1,4 @@
+{
+    "game_name": "Minesweeper",
+    "description": "A puzzle game with a grid of covered squares (10x10 grid with 10 mines). Left-click to reveal a square. If it's a mine, game over. If not, it shows the number of adjacent mines (0-8) or is blank if no adjacent mines. Right-click to place a flag on suspected mines. Goal is to reveal all non-mine squares. Player wins when all safe squares are revealed. Display timer and remaining mine count (total mines - flags placed)."
+}

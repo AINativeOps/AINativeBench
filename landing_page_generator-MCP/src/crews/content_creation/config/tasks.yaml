@@ -1,0 +1,33 @@
+generate_complete_landing_page_task:
+  description: >
+    Create production-ready HTML by studying the template and replacing content.
+    
+    ⚡ REQUIRED TOOLS (in order):
+    
+    📖 STEP 1: read_file_content('{template_path}')
+    Study template's HTML structure, TailwindCSS classes, and layout patterns.
+    
+    ✍️ STEP 2: write_file_with_content('{output_path}', your_html)
+    Generate new HTML with real content.
+    
+    🎯 REQUIREMENTS:
+    STRUCTURE: Copy exact HTML structure, keep ALL TailwindCSS classes unchanged
+    CONTENT: Replace all placeholders with real marketing copy (zero placeholders)
+    QUALITY: Professional tone, complete <!DOCTYPE html> to </html>
+    
+    💡 CONTENT GUIDE:
+    - Headline: Benefit-driven, bold (5-8 words)
+    - Features: 3-4 specific features with descriptions
+    - Pricing: Realistic ($199, $49/mo, etc.)
+    - CTAs: Action-oriented ("Buy Now", "Get Started")
+    - Footer: "© 2025 [Brand]. All rights reserved."
+    
+    📂 PATHS:
+    Template: {template_path}
+    Output: {output_path}
+    
+    📋 PRODUCT INFO:
+    {expanded_idea}
+    
+  expected_output: >
+    Confirmation from write_file_with_content() showing successful file creation. HTML must be production-ready with zero placeholders, preserving all styling.

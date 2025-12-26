@@ -1,0 +1,16 @@
+{
+  "name": "city_pass_ios",
+  "description": "Digital city pass with QR tickets",
+  "category": "ios_travel",
+  "idea": "Bundle attractions and transit in one pass. Dynamic pricing and time slots reduce lines. Offline QR works in tunnels.",
+  "key_features": [
+    "qr tickets",
+    "dynamic pricing",
+    "time slots",
+    "offline scan",
+    "maps",
+    "support chat",
+    "family packs",
+    "refund rules"
+  ]
+}

@@ -1,0 +1,24 @@
+choose_template_task:
+  description: >
+    Select the best HTML template for this product/service.
+    
+    ⚡ REQUIRED TOOL: learn_landing_page_options()
+    MUST call this tool first to understand all 5 available templates.
+    
+    📝 TEMPLATE MATCHING GUIDE:
+    🛍️ product-template.html → Physical products (electronics, gadgets, appliances)
+    🚀 hero-template.html → Digital services (SaaS, web apps, platforms)
+    💼 service-template.html → Professional services (consulting, agencies)
+    🎨 portfolio-template.html → Creative showcases (portfolios, galleries)
+    📞 contact-template.html → Lead generation (booking, inquiries)
+    
+    ⚡ OUTPUT RULES:
+    1. Call learn_landing_page_options() first
+    2. Choose based on PRIMARY purpose
+    3. Return ONLY filename (e.g., "product-template.html")
+    4. No explanation, just the filename
+    
+    PRODUCT IDEA: {idea}
+    
+  expected_output: >
+    Template filename only (e.g., "product-template.html"). Must demonstrate informed choice based on tool output.

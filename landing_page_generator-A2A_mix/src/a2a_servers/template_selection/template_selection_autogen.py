@@ -1,0 +1,413 @@
+"""Template Selection - AutoGen Implementation"""
+
+import logging
+import os
+import re
+import json
+from pathlib import Path
+from typing import Optional
+
+import yaml
+from dotenv import load_dotenv
+from autogen_agentchat.agents import AssistantAgent
+from autogen_agentchat.messages import TextMessage
+from autogen_ext.models.openai import OpenAIChatCompletionClient
+from autogen_ext.models.openai._openai_client import ModelInfo
+from autogen_ext.tools.mcp import mcp_server_tools, SseServerParams
+from openai.types.chat.chat_completion_message_tool_call import (
+    ChatCompletionMessageToolCall,
+    Function,
+)
+from opentelemetry import trace
+from opentelemetry.trace import Status, StatusCode
+
+load_dotenv()
+logger = logging.getLogger(__name__)
+
+
+class ToolCallFormatFixerClient:
+    """Wrapper: fix non-standard tool call formats and trace LLM calls"""
+
+    def __init__(self, base_client):
+        self._client = base_client
+        self._original_create = self._client._client.chat.completions.create
+        # Replace with wrapped async method
+        self._client._client.chat.completions.create = (
+            lambda *args, **kwargs: self._wrapped_create(*args, **kwargs)
+        )
+        logger.info("[ToolCallFormatFixer] Initialized with tracing support")
+
+    async def _wrapped_create(self, *args, **kwargs):
+        """Wrap OpenAI create() to add tracing and format fixes"""
+        tracer = trace.get_tracer(__name__)
+
+        # Extract parameters
+        messages = kwargs.get("messages", [])
+        model_name = kwargs.get("model", "unknown")
+        temperature = kwargs.get("temperature")
+
+        # Build OpenInference-style attributes
+        span_attributes = {
+            "openinference.span.kind": "LLM",
+            "llm.model_name": model_name,
+            "llm.provider": "openai",
+            "input.mime_type": "application/json",
+        }
+
+        # Add input messages
+        if messages:
+            span_attributes["input.value"] = json.dumps({"messages": messages})
+            for idx, msg in enumerate(messages):
+                role = msg.get("role", "unknown")
+                content = msg.get("content", "")
+                span_attributes[f"llm.input_messages.{idx}.message.role"] = role
+                span_attributes[f"llm.input_messages.{idx}.message.content"] = str(
+                    content
+                )[:500]
+
+        # Add invocation parameters
+        invocation_params = {
+            "model": model_name,
+            "stream": kwargs.get("stream", False),
+        }
+        if temperature is not None:
+            invocation_params["temperature"] = temperature
+        span_attributes["llm.invocation_parameters"] = json.dumps(invocation_params)
+
+        # Create span
+        with tracer.start_as_current_span(
+            "completion", kind=trace.SpanKind.CLIENT, attributes=span_attributes
+        ) as span:
+            try:
+                # Call original method
+                response = await self._original_create(*args, **kwargs)
+
+                # Record token usage (OpenInference format)
+                if hasattr(response, "usage") and response.usage:
+                    usage = response.usage
+                    span.set_attribute("llm.token_count.prompt", usage.prompt_tokens)
+                    span.set_attribute(
+                        "llm.token_count.completion", usage.completion_tokens
+                    )
+                    span.set_attribute("llm.token_count.total", usage.total_tokens)
+
+                    # Add detailed token info (e.g., cache, reasoning tokens)
+                    if (
+                        hasattr(usage, "prompt_tokens_details")
+                        and usage.prompt_tokens_details
+                    ):
+                        details = usage.prompt_tokens_details
+                        if hasattr(details, "cached_tokens"):
+                            span.set_attribute(
+                                "llm.token_count.prompt_details.cache_read",
+                                details.cached_tokens,
+                            )
+
+                    if (
+                        hasattr(usage, "completion_tokens_details")
+                        and usage.completion_tokens_details
+                    ):
+                        details = usage.completion_tokens_details
+                        if hasattr(details, "reasoning_tokens"):
+                            span.set_attribute(
+                                "llm.token_count.completion_details.reasoning",
+                                details.reasoning_tokens,
+                            )
+
+                # Record output messages
+                if hasattr(response, "choices") and response.choices:
+                    choice = response.choices[0]
+                    msg = choice.message
+
+                    if hasattr(msg, "content") and msg.content:
+                        span.set_attribute("output.value", str(msg.content)[:500])
+                        span.set_attribute(
+                            "llm.output_messages.0.message.role", msg.role
+                        )
+                        span.set_attribute(
+                            "llm.output_messages.0.message.content",
+                            str(msg.content)[:500],
+                        )
+
+                    # Tool call format fix
+                    if (
+                        hasattr(msg, "content")
+                        and msg.content
+                        and isinstance(msg.content, str)
+                    ):
+                        if not msg.tool_calls:
+                            tool_calls = self._parse_tool_calls(msg.content)
+                            if tool_calls:
+                                logger.info(
+                                    f"✅ Fixed {len(tool_calls)} tool calls from non-standard format"
+                                )
+                                msg.tool_calls = tool_calls
+                                span.set_attribute("autogen.format_fixed", True)
+                                span.set_attribute(
+                                    "autogen.tool_calls_count", len(tool_calls)
+                                )
+                                span.set_attribute(
+                                    "autogen.tool_names",
+                                    [tc.function.name for tc in tool_calls],
+                                )
+
+                span.set_status(Status(StatusCode.OK))
+                return response
+
+            except Exception as e:
+                span.set_status(Status(StatusCode.ERROR, str(e)))
+                span.record_exception(e)
+                logger.error(f"[ToolCallFormatFixer] LLM call failed: {e}")
+                raise
+
+    def _parse_tool_calls(self, content: str):
+        """Parse tool calls from JSON content.
+
+        Supported formats:
+        1. Single-line JSON: {"name": "tool_name", "arguments": {...}}
+        2. Multi-line JSON (newline separated)
+        3. Function names with the \"functions.\" prefix
+        """
+        tool_calls = []
+        try:
+            # Split by lines (supports multiple tool calls)
+            lines = [line.strip() for line in content.split("\n") if line.strip()]
+
+            for line in lines:
+                try:
+                    # Parse JSON
+                    data = json.loads(line)
+
+                    # Check required fields
+                    if "name" in data and "arguments" in data:
+                        # Remove the "functions." prefix
+                        tool_name = data["name"].replace("functions.", "")
+
+                        # Ensure arguments is a string
+                        args = data["arguments"]
+                        if isinstance(args, dict):
+                            args = json.dumps(args)
+
+                        # Build standard tool_call object
+                        tool_calls.append(
+                            ChatCompletionMessageToolCall(
+                                id=f"call_{len(tool_calls)}",  # generate unique ID
+                                type="function",
+                                function=Function(name=tool_name, arguments=args),
+                            )
+                        )
+                        logger.debug(f"[ToolCallFormatFixer] Parsed tool: {tool_name}")
+
+                except (json.JSONDecodeError, KeyError) as e:
+                    # Ignore unparseable lines
+                    logger.debug(f"[ToolCallFormatFixer] Failed to parse line: {e}")
+                    continue
+
+        except Exception as e:
+            logger.debug(f"[ToolCallFormatFixer] Parse tool calls failed: {e}")
+
+        # Return None if no tool calls were parsed
+        return tool_calls if tool_calls else None
+
+    def __getattr__(self, name):
+        """Delegate all other attributes and methods to the base client"""
+        return getattr(self._client, name)
+
+
+class TemplateSelectionAutogen:
+    """Template Selection implementation using AutoGen framework"""
+
+    def __init__(self):
+        """Initialize the Template Selection AutoGen system"""
+
+        # Load YAML configurations manually
+        config_dir = Path(__file__).parent / "config"
+        with open(config_dir / "agents.yaml", "r") as f:
+            self.agents_config = yaml.safe_load(f)
+        with open(config_dir / "tasks.yaml", "r") as f:
+            self.tasks_config = yaml.safe_load(f)
+
+        # Extract max_iter for AutoGen max_tool_iterations mapping
+        # According to MULTI_FRAMEWORK_RETRY_GUIDE.md, AutoGen uses max_tool_iterations
+        agent_config = self.agents_config["senior_react_engineer"]
+        self.max_iter = agent_config.get(
+            "max_iter", 6
+        )  # Default matches config/agents.yaml
+        logger.info(
+            f"Agent max_iter configured: {self.max_iter} (will map to max_tool_iterations)"
+        )
+
+        # Process model name: remove "openai/" prefix if present
+        model_name = os.environ.get("MODEL_NAME", "gpt-4")
+        if "/" in model_name:
+            actual_model_name = model_name.split("/", 1)[1]
+        else:
+            actual_model_name = model_name
+
+        # Provide model_info unconditionally (simplest solution for compatibility)
+        model_info = ModelInfo(
+            vision=False,
+            function_calling=True,
+            json_output=True,
+            structured_output=False,
+            family="unknown",
+        )
+
+        # Initialize OpenAI client with processed model name and model_info
+        base_client = OpenAIChatCompletionClient(
+            model=actual_model_name,
+            api_key=os.environ.get("OPENAI_API_KEY"),
+            base_url=os.environ.get("OPENAI_API_BASE"),
+            temperature=float(os.environ.get("TEMPERATURE", 0.7)),
+            model_info=model_info,
+        )
+
+        # Wrap as format-fixing + tracing client
+        self.model_client = ToolCallFormatFixerClient(base_client)
+
+        # MCP server configuration
+        self.mcp_server_url = os.environ.get(
+            "MCP_SERVER_URL", "http://127.0.0.1:8150/sse"
+        )
+
+        # Agent will be created lazily
+        self._engineer_agent: Optional[AssistantAgent] = None
+
+        logger.info("TemplateSelectionAutogen initialized")
+
+    async def _create_engineer_agent(self) -> AssistantAgent:
+        """Create the Senior React Engineer agent with template selection tools"""
+        agent_config = self.agents_config["senior_react_engineer"]
+
+        # Construct system message from YAML config
+        system_message = f"""{agent_config['role']}
+
+Goal: {agent_config['goal']}
+
+Backstory: {agent_config['backstory']}"""
+
+        # Load tools from MCP server
+        tools = await self._create_template_tools()
+
+        # Map max_iter to AutoGen's max_tool_iterations (native parameter)
+        # Reference: MULTI_FRAMEWORK_RETRY_GUIDE.md Section 3.3
+        # Create AssistantAgent
+        agent = AssistantAgent(
+            name="senior_react_engineer",
+            model_client=self.model_client,
+            tools=tools,
+            system_message=system_message,
+            description=agent_config["role"],
+            max_tool_iterations=self.max_iter,  # AutoGen native retry parameter
+        )
+
+        logger.info(
+            f"Senior React Engineer agent created with max_tool_iterations={self.max_iter}"
+        )
+        return agent
+
+    async def _create_template_tools(self) -> list:
+        """Load template selection tools from MCP server"""
+        try:
+            # Create SSE server parameters
+            server_params = SseServerParams(
+                url=self.mcp_server_url,
+                timeout=30,
+                sse_read_timeout=300,
+            )
+
+            # Async fetch all tools
+            logger.info(f"Loading tools from MCP server: {self.mcp_server_url}")
+            all_tools = await mcp_server_tools(server_params)
+
+            # Filter allowed tools
+            allowed_tools = [
+                "learn_landing_page_options",
+            ]
+
+            filtered_tools = [tool for tool in all_tools if tool.name in allowed_tools]
+
+            logger.info(
+                f"Loaded {len(filtered_tools)} template tools: {[t.name for t in filtered_tools]}"
+            )
+            return filtered_tools
+
+        except Exception as e:
+            logger.error(f"Error loading MCP tools: {e}")
+            return []
+
+    async def kickoff(self, idea: str) -> str:
+        """
+        Execute template selection task
+
+        Args:
+            idea: The expanded idea to select template for
+
+        Returns:
+            Template filename (e.g., "product-template.html")
+        """
+        # Create agent if not created
+        if self._engineer_agent is None:
+            self._engineer_agent = await self._create_engineer_agent()
+
+        # Format task description
+        task_config = self.tasks_config["choose_template_task"]
+        task_description = task_config["description"].format(idea=idea)
+
+        logger.info("Executing template selection task")
+
+        # Run agent on task
+        result = await self._engineer_agent.run(task=task_description)
+
+        # Extract template name from result
+        template_name = self._extract_template_name(result)
+
+        logger.info(f"Template selected: {template_name}")
+        return template_name
+
+    def _extract_template_name(self, result) -> str:
+        """
+        Extract template filename from agent result
+
+        Args:
+            result: Agent run result containing messages
+
+        Returns:
+            Template filename string
+        """
+        # Iterate through messages in reverse to find template name
+        for msg in reversed(result.messages):
+            if isinstance(msg, TextMessage):
+                content = msg.content.strip()
+
+                # Method 1: Direct match for template filename pattern
+                template_pattern = r"(product-template\.html|hero-template\.html|service-template\.html|portfolio-template\.html|contact-template\.html)"
+                match = re.search(template_pattern, content, re.IGNORECASE)
+                if match:
+                    template_name = match.group(1)
+                    # Ensure lowercase
+                    return template_name.lower()
+
+                # Method 2: Try to find any .html file mention
+                html_match = re.search(r"(\w+-template\.html)", content, re.IGNORECASE)
+                if html_match:
+                    return html_match.group(1).lower()
+
+                # Method 3: If content is just the filename
+                if content.endswith("-template.html"):
+                    return content.lower()
+
+        # Fallback: Default to hero template
+        logger.warning(
+            "Could not extract template name from result, defaulting to hero-template.html"
+        )
+        return "hero-template.html"
+
+    async def stop(self) -> None:
+        """Clean up resources"""
+        try:
+            if self.model_client:
+                # Close model client if needed
+                pass
+        except Exception as e:
+            logger.warning(f"Error during cleanup: {e}")

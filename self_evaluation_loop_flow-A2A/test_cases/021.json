@@ -1,0 +1,4 @@
+{
+  "topic": "Deep Learning, Inference Optimization, PyTorch",
+  "description": "DeepSpeed-MII - MII makes low-latency and high-throughput inference possible, powered by DeepSpeed. - Latest News  DeepSpeed-FastGen: High-throughput Text Generation for LLMs via MII and DeepSpeed-Inference  Stable Diffusion Image Generation under 1 second w. DeepSpeed MII  Announcing DeepSpeed Model Implementations for Inference  Contents DeepSpeed-MII Key Technologies How does MII work? Supported Models Getting Started DeepSpeed Model Implementations for Inference  Introducing MII, an open-sou + topics: deep-learning, inference, pytorch"
+}

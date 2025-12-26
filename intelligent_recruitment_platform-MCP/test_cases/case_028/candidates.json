@@ -1,0 +1,300 @@
+{
+  "candidates": [
+    {
+      "name": "Usama Ali",
+      "email": "usamaa017@gmail.com",
+      "phone": "+92-304-1281062",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Arhamsoft Pvt Ltd",
+      "experience_years": 5,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Information Technology",
+        "university": "BZU Multan"
+      },
+      "technical_skills": [
+        "Windows",
+        "Android",
+        "MS Office",
+        "Web Design",
+        "Web Development",
+        "Database Management",
+        "Networking",
+        "Email Communication",
+        "Internet Research",
+        "Amazon FBA Management",
+        "Product Research",
+        "Presentation Skills"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Business Development and Client Acquisition",
+          "role": "Business Development Executive",
+          "duration": "2.5 years",
+          "technologies": [
+            "MS Office",
+            "Internet Research",
+            "Email Communication",
+            "Web Development"
+          ],
+          "description": "Led business development initiatives at Arhamsoft Pvt Ltd, focusing on client acquisition, relationship management, and market expansion. Utilized web development knowledge and strong communication skills to engage potential clients, prepare proposals, and negotiate contracts. Conducted market research to identify new opportunities, resulting in increased client base and revenue growth. Collaborated with technical teams to align solutions with client needs, ensuring high customer satisfaction."
+        },
+        {
+          "project_name": "Sales and Customer Relationship Management",
+          "role": "Sales Executive",
+          "duration": "1 year",
+          "technologies": [
+            "MS Office",
+            "Email Communication",
+            "Internet Research"
+          ],
+          "description": "Managed sales operations at Mindbridge Pvt, handling customer inquiries, presenting product offerings, and closing deals. Applied effective communication and negotiation techniques to build strong client relationships. Maintained accurate sales records, analyzed market trends, and contributed to achieving monthly sales targets. Enhanced customer satisfaction through prompt issue resolution and personalized service."
+        },
+        {
+          "project_name": "Amazon Product Research and FBA Management",
+          "role": "Amazon Product Research and Manager FBA",
+          "duration": "1 year",
+          "technologies": [
+            "Amazon FBA",
+            "Product Research Tools",
+            "MS Office",
+            "Internet Research"
+          ],
+          "description": "Oversaw product research and FBA operations at Techtiks Multan. Identified profitable products through market analysis and keyword research, optimizing listings for better visibility and sales. Managed inventory, coordinated with suppliers, and ensured timely fulfillment through Amazon's FBA system. Implemented strategies that improved product rankings and boosted sales performance, contributing to overall business growth."
+        }
+      ]
+    },
+    {
+      "name": "Waqas Zulfiqar",
+      "email": "waqaszulfiqar84@gmail.com",
+      "phone": "+92-333-6788771",
+      "location": "Islamabad, Pakistan",
+      "current_position": "Business Development Manager",
+      "current_company": "MRGT Training & IT Solution",
+      "experience_years": 14,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce (IT)",
+        "university": "Allama Iqbal Open University (AIOU) Islamabad, Pakistan"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Operations Management",
+        "Microsoft Office",
+        "Cisco Certified Network Professional (CCNP)",
+        "Cisco Certified Network Associate (CCNA)",
+        "Certified Ethical Hacker (CEH)",
+        "Linux Administration",
+        "Client Relationship Management",
+        "Project Management",
+        "Sales Strategy",
+        "Market Research",
+        "Proposal Development",
+        "Logistics Management",
+        "Risk Assessment",
+        "Process Improvement"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Market Expansion and Client Acquisition Initiative",
+          "role": "Business Development Manager",
+          "duration": "4 years",
+          "technologies": [
+            "Microsoft Office",
+            "CCNP",
+            "CCNA",
+            "CEH"
+          ],
+          "description": "Led strategic business development efforts at MRGT Training & IT Solution, focusing on identifying and securing new market opportunities while enhancing relationships with existing clients. Developed and executed marketing initiatives, attended industry events, and created tailored proposals to meet client needs. Trained and mentored team members to achieve growth targets, resulting in increased sales revenue and expanded client base. Utilized forecasting tools to optimize sales strategies and improve product profitability."
+        },
+        {
+          "project_name": "Operational Excellence and Client Service Enhancement",
+          "role": "Operations Manager",
+          "duration": "4.5 years",
+          "technologies": [
+            "Microsoft Office",
+            "Logistics Management Tools"
+          ],
+          "description": "Managed daily operations and logistics for Sites Power Institute, designing and implementing Standard Operating Procedures to improve efficiency. Developed strategic objectives for operational structure, pricing, and competition. Negotiated financial solutions and ensured smooth execution of projects under challenging conditions. Enhanced logistical support across supply, transportation, and maintenance services, achieving cost savings through expense monitoring and process improvements."
+        },
+        {
+          "project_name": "Sales and Operations Coordination for Government Services",
+          "role": "Sales & Operations Executive",
+          "duration": "5 years",
+          "technologies": [
+            "Microsoft Office",
+            "MIS Reporting Tools"
+          ],
+          "description": "Coordinated sales and operational activities at NADRA Regional Head Office Islamabad, serving as the main point of contact for clients and internal teams. Managed communications, logistics, and documentation for meetings and projects. Oversaw office procedures, financial aspects, and supervised project work to ensure timely delivery. Prepared MIS reports to monitor and improve service quality, contributing to enhanced operational performance and client satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Umer Saleem",
+      "email": "umersaleemzaman1308@gmail.com",
+      "phone": "+92-347-5130731",
+      "location": "Johar Town, Lahore, Pakistan",
+      "current_position": "Account Executive",
+      "current_company": "Keep Truckin",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University Of Central Punjab"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Salesforce",
+        "SalesLoft",
+        "Microsoft Office",
+        "Zendesk",
+        "Tawk.to",
+        "Sales Pipeline Management",
+        "Sales Development",
+        "Product Demonstrations",
+        "Cold Calling",
+        "Cold Emailing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Engagement and Sales Pipeline Expansion",
+          "role": "Account Executive",
+          "duration": "2.2 years",
+          "technologies": [
+            "Salesforce",
+            "SalesLoft",
+            "Microsoft Office",
+            "Zendesk",
+            "Tawk.to"
+          ],
+          "description": "Led client engagement initiatives by acting as a liaison between development and business teams, ensuring clear communication and timely delivery of MVP demonstrations. Managed and expanded the sales pipeline through targeted cold calling and cold emailing campaigns, resulting in increased client acquisition and retention. Coordinated follow-ups with prospects to maintain healthy business relationships and drive revenue growth."
+        },
+        {
+          "project_name": "Business Development and Lead Generation",
+          "role": "Business Development Officer",
+          "duration": "0.8 years",
+          "technologies": [
+            "Sales Pipeline Management",
+            "Lead Generation Tools",
+            "Microsoft Office"
+          ],
+          "description": "Developed and executed business development strategies to generate new leads and maintain relationships with existing prospects. Utilized sales pipeline management techniques to track and nurture leads, improving conversion rates. Collaborated with cross-functional teams to align client needs with product offerings, contributing to sustained business growth."
+        },
+        {
+          "project_name": "Customer Support Process Optimization",
+          "role": "Senior Customer Support Specialist",
+          "duration": "0.5 years",
+          "technologies": [
+            "Zendesk",
+            "Microsoft Office"
+          ],
+          "description": "Provided prompt and effective responses to customer queries, fostering strong written communication skills. Documented issues and resolutions to improve support processes and knowledge sharing. Contributed to enhanced customer satisfaction by streamlining support workflows and ensuring timely issue resolution."
+        }
+      ]
+    },
+    {
+      "name": "Abdul Rehman Hasham",
+      "email": "22010059@lums.edu.pk",
+      "phone": "+92-332-665-4407",
+      "location": "Pakistan",
+      "current_position": "Business Development Manager",
+      "current_company": "UNICOM CORPORATION",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "Lahore University of Management Sciences"
+      },
+      "technical_skills": [
+        "Excel",
+        "Power BI",
+        "IBM SPSS",
+        "Tableau",
+        "MS Project",
+        "Financial Management",
+        "Capital Budgeting",
+        "Vendor Management",
+        "Data Analysis",
+        "Project Management",
+        "Sales Strategy",
+        "Contract Negotiation",
+        "Supply Chain Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Operations Bottleneck Analysis and Improvement",
+          "role": "Summer Intern",
+          "duration": "0.25 years",
+          "technologies": [
+            "Excel",
+            "Power BI"
+          ],
+          "description": "As a Summer Intern at Coca Cola (CCI), critically analyzed 404 days of operational data using Excel and Power BI. Conducted breakdown analysis to identify bottlenecks causing delays of 32,150 minutes. Developed and proposed a comprehensive improvement plan that targeted operational inefficiencies, resulting in a projected 21% improvement in process performance. Delivered actionable insights to management, enhancing decision-making and operational flow."
+        },
+        {
+          "project_name": "B2B Sales Growth and Customer Service Enhancement",
+          "role": "Business Development Manager",
+          "duration": "1.25 years",
+          "technologies": [
+            "Excel",
+            "Power BI",
+            "Tableau"
+          ],
+          "description": "At UNICOM CORPORATION, collaborated with cross-functional teams to enhance customer service experience by 12%. Leveraged existing relationships to secure new projects worth 32 million PKR. Managed account relationships, contract negotiations, sales, pricing, billing, and logistics. Utilized data analysis tools to create dashboards and track progress. Led strategic planning, proposal processes, and bid preparation, contributing to sustained business growth and improved client satisfaction."
+        },
+        {
+          "project_name": "World Bank Project Execution and Procurement Management",
+          "role": "Assistant Manager Commercial",
+          "duration": "1.25 years",
+          "technologies": [
+            "MS Project",
+            "Excel"
+          ],
+          "description": "At TBEA CO., LTD, executed a World Bank project by arranging resources locally and internationally, coordinating with the China head office. Negotiated contracts with Hitachi-ABB power grid, SERGI France, and Megger UK worth USD 212k for equipment procurement and service delivery. Maintained supplier relationships and secured optimal pricing. Collaborated with the Finance department on budgeting for new projects and participated in bidding activities for ADB, WB, and KE projects, ensuring favorable contract terms."
+        }
+      ]
+    },
+    {
+      "name": "Usama Khalid",
+      "email": "maxfury3003@gmail.com",
+      "phone": "+92-306-4993003",
+      "location": "Chishtian, Pakistan",
+      "current_position": "Not Currently Employed",
+      "current_company": "N/A",
+      "experience_years": 0,
+      "education": {
+        "degree": "Master's",
+        "major": "Information Security",
+        "university": "The Islamia University of Bahawalpur"
+      },
+      "technical_skills": [
+        "Bootstrap",
+        "HTML5",
+        "SQL Server",
+        "C++",
+        "CSS3",
+        "Python",
+        "Information Security",
+        "Database Management",
+        "Web Development",
+        "Programming"
+      ],
+      "project_experience": [
+        {
+          "project_name": "General Work Experience",
+          "role": "Not Currently Employed",
+          "duration": "0 years",
+          "technologies": [
+            "Bootstrap",
+            "HTML5",
+            "SQL Server",
+            "C++",
+            "CSS3"
+          ],
+          "description": "Professional experience at N/A."
+        }
+      ]
+    }
+  ]
+}

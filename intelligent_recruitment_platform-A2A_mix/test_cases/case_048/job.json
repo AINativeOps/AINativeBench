@@ -1,0 +1,35 @@
+{
+  "job_title": "Senior Project Manager - Data Solutions",
+  "company_name": "TechVentures Inc.",
+  "industry": "Information Technology / Data Solutions",
+  "description": "TechVentures Inc. is a leading provider of innovative data-driven solutions, helping enterprises harness the power of technology to achieve strategic goals. We specialize in delivering high-quality projects that integrate advanced analytics, robust infrastructure, and scalable architectures.\n\nAs a Senior Project Manager - Data Solutions, you will lead complex, high-impact data initiatives from inception to delivery, ensuring alignment with client objectives and quality standards. You will be responsible for implementing and maintaining quality management systems, coordinating with solutions architects, and driving pre-sales consulting activities to shape winning proposals and technical strategies.\n\nYou will work closely with cross-functional teams including data engineers, architects, and business analysts to deliver solutions that exceed expectations. Your leadership will be pivotal in guiding project teams, fostering collaboration, and ensuring timely delivery of mission-critical projects that directly influence business growth and client satisfaction.",
+  "technical_requirements": [
+    "Project management tools such as Jira, Trello, or MS Project",
+    "Quality management frameworks (ISO 9001, Six Sigma)",
+    "Data architecture and modeling tools (ER/Studio, Lucidchart)",
+    "Cloud platforms (AWS, Azure, or Google Cloud)",
+    "SQL and relational database management systems",
+    "Business intelligence tools (Tableau, Power BI)",
+    "Agile and Scrum methodologies",
+    "Pre-sales proposal and RFP response tools"
+  ],
+  "experience_requirements": [
+    "8+ years of project management experience in IT or data-focused projects",
+    "Proven leadership and team management skills",
+    "Experience implementing quality management systems",
+    "Strong client-facing communication and presentation abilities",
+    "Background in solutions architecture or technical consulting",
+    "Track record of successful delivery of complex, multi-stakeholder projects"
+  ],
+  "key_skills": "Project Management, Quality Management, Cloud Platforms, Data Architecture, Agile, Pre-Sales Consulting",
+  "experience_level": "Senior",
+  "salary_range": "$130,000-155,000 USD",
+  "location": "Remote / New York, NY",
+  "team_size": 10,
+  "growth_opportunities": [
+    "Lead enterprise-scale data transformation projects",
+    "Expand into strategic account management roles",
+    "Mentor and develop junior project managers",
+    "Influence company-wide quality and delivery standards"
+  ]
+}

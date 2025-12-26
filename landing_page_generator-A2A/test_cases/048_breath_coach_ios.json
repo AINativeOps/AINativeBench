@@ -1,0 +1,16 @@
+{
+  "name": "breath_coach_ios",
+  "description": "Breathwork and HRV mini‑sessions",
+  "category": "ios_health",
+  "idea": "Short sessions to reset between meetings. HRV trend nudges suggest the next exercise. Works with Watch data.",
+  "key_features": [
+    "hrv trends",
+    "short sessions",
+    "watch integration",
+    "reminders",
+    "streaks",
+    "offline audio",
+    "insights",
+    "focus timer"
+  ]
+}

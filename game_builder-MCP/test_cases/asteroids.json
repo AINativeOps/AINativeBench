@@ -1,0 +1,4 @@
+{
+    "game_name": "Asteroids",
+    "description": "A space shooter where the player controls a triangular spaceship. Use arrow keys to rotate left/right and thrust forward. Press spacebar to shoot bullets. Large asteroids float around the screen. When shot, large asteroids break into 2 medium asteroids, medium break into 2 small asteroids, small asteroids are destroyed. Each asteroid destroyed awards points. Player has 3 lives. If hit by an asteroid, lose a life and respawn. Clear all asteroids to advance to next level."
+}

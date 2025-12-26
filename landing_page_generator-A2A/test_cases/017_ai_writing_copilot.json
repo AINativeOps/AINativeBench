@@ -1,0 +1,16 @@
+{
+  "name": "ai_writing_copilot",
+  "description": "AI writing assistant for marketing teams",
+  "category": "saas_productivity",
+  "idea": "Drafts on‑brand copy from briefs and style guides. Real‑time suggestions improve tone, clarity, and SEO. Team workspace tracks versions and approvals.",
+  "key_features": [
+    "tone suggestions",
+    "seo optimization",
+    "brand guardrails",
+    "collaboration",
+    "version history",
+    "multichannel export",
+    "templates",
+    "analytics"
+  ]
+}

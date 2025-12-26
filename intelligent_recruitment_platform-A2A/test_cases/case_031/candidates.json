@@ -1,0 +1,341 @@
+{
+  "candidates": [
+    {
+      "name": "Hasan Rehman",
+      "email": "hasanrehman@yahoo.com",
+      "phone": "+92-334-0298469",
+      "location": "Karachi, Pakistan",
+      "current_position": "Data Scientist II",
+      "current_company": "Afiniti",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical and Electronics Engineering",
+        "university": "National University of Sciences and Technology"
+      },
+      "technical_skills": [
+        "Python",
+        "R",
+        "SQL",
+        "C++",
+        "Ladder Logic (PLC)",
+        "Greenplum",
+        "RStudio",
+        "Git",
+        "MATLAB",
+        "RS Logix 500",
+        "Arduino",
+        "Seaborn",
+        "Matplotlib",
+        "Scikit-learn",
+        "Feature Engineering"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Telecommunications Sales Optimization via Contact Center Pairing",
+          "role": "Data Scientist II",
+          "duration": "2.75 years",
+          "technologies": [
+            "Python",
+            "R",
+            "SQL",
+            "NumPy",
+            "pandas",
+            "Scikit-learn",
+            "Seaborn",
+            "Matplotlib",
+            "Greenplum"
+          ],
+          "description": "Led the development and deployment of statistical models to optimize contact center pairing for leading Korean telecommunications companies, resulting in incremental monthly sales. Responsibilities included exploratory data analysis, feature engineering, and model training using Python, R, and SQL. Implemented feature selection techniques such as random forests and lasso, automated CRM table creation with SQL scripts, and ensured data integrity from client sources. Developed visualizations with seaborn and matplotlib to communicate insights, and deployed monitoring tools to detect data drift. Successfully contributed to the launch of three new accounts, expanding Afiniti’s client portfolio."
+        },
+        {
+          "project_name": "Kiosk Hardware R&D and Firmware Testing",
+          "role": "Customer Support Engineer",
+          "duration": "0.5 years",
+          "technologies": [
+            "Firmware Testing",
+            "Hardware Troubleshooting",
+            "PCB Analysis",
+            "Bulk Cash Acceptors",
+            "Passport Scanners"
+          ],
+          "description": "Conducted research and troubleshooting for various kiosk hardware components including bulk cash acceptors, passport scanners, and electronic PCBs. Tested firmware updates and rolled out patches to online devices following software team updates. Ensured operational reliability of kiosk systems through rigorous testing and hardware diagnostics."
+        },
+        {
+          "project_name": "PLC Automation in Fertilizer Plant",
+          "role": "Instruments Intern",
+          "duration": "0.1 years",
+          "technologies": [
+            "PLC Programming",
+            "Ladder Logic",
+            "Measurement Technologies"
+          ],
+          "description": "Studied and documented measurement technologies used in a fertilizer plant. Developed and implemented PLC programs to automate basic processes, improving operational efficiency. Gained hands-on experience with industrial automation systems and control logic."
+        }
+      ]
+    },
+    {
+      "name": "Arslan Ali Malik",
+      "email": "Arslanaly10@yahoo.com",
+      "phone": "+92-320-5643343",
+      "location": "Pakistan",
+      "current_position": "Senior Business Development Manager",
+      "current_company": "WOW Health Pvt Limited",
+      "experience_years": 9,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "University of Haripur"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Sales Management",
+        "Sales Pipeline Management",
+        "Business Analysis",
+        "Process Management",
+        "Client Relationship Management",
+        "Negotiation",
+        "Team Leadership",
+        "Revenue Growth Strategies",
+        "Change Management",
+        "Performance Assessment",
+        "Data Management",
+        "Strategic Planning"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Strategic Business Growth and Client Relationship Expansion",
+          "role": "Senior Business Development Manager",
+          "duration": "2.25 years",
+          "technologies": [
+            "Business Development",
+            "Client Relationship Management",
+            "Revenue Growth Strategies",
+            "Process Management"
+          ],
+          "description": "Led the integration of roles, responsibilities, and processes for the business team and data management organization at WOW Health Pvt Limited. Successfully identified and pursued high-value business opportunities, resulting in increased company revenue and improved profitability. Established and maintained strong relationships with clients and industry partners, driving sustained growth. Implemented strategic initiatives that enhanced operational efficiency and supported long-term business objectives."
+        },
+        {
+          "project_name": "Branch Sales Optimization and Team Development",
+          "role": "Senior Branch Manager",
+          "duration": "0.6 years",
+          "technologies": [
+            "Sales Management",
+            "Team Leadership",
+            "Performance Assessment",
+            "Revenue Growth Strategies"
+          ],
+          "description": "Managed branch operations at AdamJee Life Assurance, implementing incentive programs that boosted sales and customer loyalty. Developed new revenue streams and recruited high-performing staff to strengthen branch capabilities. Conducted performance assessments and created targeted improvement plans, resulting in measurable increases in productivity and customer satisfaction."
+        },
+        {
+          "project_name": "Team Training and Risk Mitigation in Insurance Services",
+          "role": "Assistant Branch Manager",
+          "duration": "2 years",
+          "technologies": [
+            "Team Leadership",
+            "Performance Metrics",
+            "Risk Management",
+            "Business Analysis"
+          ],
+          "description": "Directed training and guidance for team members at Pak Qatar Family Takaful to ensure high productivity and adherence to performance metrics. Collaborated closely with staff to identify and mitigate business risks, enhancing operational stability. Developed and implemented strategies that improved service delivery and client satisfaction, contributing to sustained business growth."
+        }
+      ]
+    },
+    {
+      "name": "Fahad Ahmed",
+      "email": "fahadahmed_49@yahoo.com",
+      "phone": "+92-323-8880780",
+      "location": "Lahore, Pakistan",
+      "current_position": "Head of Sales & Marketing",
+      "current_company": "IT Devices Online",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Marketing & Sales",
+        "university": "University of Engineering and Technology, Lahore"
+      },
+      "technical_skills": [
+        "MS Excel",
+        "MS Word",
+        "MS PowerPoint",
+        "Oracle",
+        "Peach Tree",
+        "Sage 50",
+        "Sales Strategy",
+        "Marketing Campaigns",
+        "Lead Generation",
+        "Client Relationship Management",
+        "Procurement",
+        "Financial Reporting",
+        "Internal Auditing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "IT Devices Online Sales Growth Initiative",
+          "role": "Head of Sales & Marketing",
+          "duration": "3.1 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Oracle",
+            "Peach Tree",
+            "Sage 50"
+          ],
+          "description": "Led the sales and marketing division at IT Devices Online, developing and executing strategies to increase market share in the IT products sector. Managed lead generation campaigns, optimized client relationship processes, and coordinated cross-functional teams to deliver targeted marketing initiatives. Achieved measurable growth in customer acquisition and retention, contributing to sustained revenue increases over three years."
+        },
+        {
+          "project_name": "Riaz Metals Marketing Expansion",
+          "role": "Sales and Marketing Manager",
+          "duration": "6 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Marketing Campaign Tools"
+          ],
+          "description": "Directed marketing and promotional activities for Riaz Metals, focusing on expanding brand presence in the manufacturing sector. Designed and implemented marketing strategies that improved product visibility and customer engagement. Managed promotional budgets, coordinated events, and collaborated with sales teams to drive consistent growth in sales figures."
+        },
+        {
+          "project_name": "Black Stone IT Online Sales & Procurement Optimization",
+          "role": "Sales & Procurement Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Excel",
+            "Oracle",
+            "Peach Tree",
+            "Sage 50"
+          ],
+          "description": "Oversaw online sales operations and procurement processes for IT products at Black Stone IT. Streamlined procurement workflows, negotiated supplier contracts, and implemented inventory management improvements. Enhanced online sales channels, resulting in increased transaction volumes and improved customer satisfaction metrics."
+        }
+      ]
+    },
+    {
+      "name": "Sheraz Imtiaz",
+      "email": "sherazb35@gmail.com",
+      "phone": "+92-321-4501033",
+      "location": "Lahore, Pakistan",
+      "current_position": "Marketing Officer",
+      "current_company": "Asian Calibration Services Pvt Ltd.",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Management",
+        "university": "National College Of Business Administration & Economics"
+      },
+      "technical_skills": [
+        "Social Media Marketing",
+        "QuickBooks",
+        "Bizz Trax",
+        "Client Relationship Management",
+        "Financial Coordination",
+        "Marketing Campaign Management",
+        "Data Entry",
+        "Accounts Reconciliation",
+        "Sales Strategy Development",
+        "Event Organization"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Acquisition and Marketing Campaigns",
+          "role": "Marketing Officer",
+          "duration": "2.25 years",
+          "technologies": [
+            "Social Media Marketing",
+            "Client Relationship Management"
+          ],
+          "description": "Led client acquisition initiatives through targeted social media campaigns and direct meetings, successfully increasing client base and brand visibility. Managed inquiries and proposals, ensuring timely responses and tailored solutions. Developed and executed marketing strategies that improved engagement rates and conversion metrics, contributing to overall business growth."
+        },
+        {
+          "project_name": "Solar Financing Coordination",
+          "role": "Bank Finance Coordinator",
+          "duration": "1 year",
+          "technologies": [
+            "Financial Coordination",
+            "Client Relationship Management"
+          ],
+          "description": "Coordinated solar financing cases by gathering client information, preparing comprehensive case files for banks, and facilitating smooth interactions between clients and bankers. Streamlined documentation processes, reducing approval times and enhancing client satisfaction. Supported financial decision-making with accurate and timely data."
+        },
+        {
+          "project_name": "Accounts Management and Reconciliation",
+          "role": "Account Executive",
+          "duration": "0.5 years",
+          "technologies": [
+            "QuickBooks",
+            "Bizz Trax",
+            "Accounts Reconciliation"
+          ],
+          "description": "Managed company accounts by maintaining accurate records in QuickBooks and Bizz Trax, processing petty cash bills, receipts, and expense vouchers. Conducted regular reconciliation of payable and receivable accounts, ensuring financial accuracy and compliance. Improved reporting efficiency by implementing structured data entry processes."
+        }
+      ]
+    },
+    {
+      "name": "Syeda Attqa Batool",
+      "email": "attqa.sc@gmail.com",
+      "phone": "+92-321-6550451",
+      "location": "Pakistan",
+      "current_position": "AI Engineer",
+      "current_company": "Cedar Financial",
+      "experience_years": 2,
+      "education": {
+        "degree": "Master's",
+        "major": "Artificial Intelligence",
+        "university": "LUMS"
+      },
+      "technical_skills": [
+        "Python",
+        "Azure AI",
+        "Streamlit",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "C++",
+        "Java",
+        "Data Structures",
+        "Odoo ERP",
+        "SQL",
+        "OCR",
+        "Robotic Process Automation",
+        "Predictive Modeling"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Debt Collection Optimization and Chatbot Enhancement",
+          "role": "AI Engineer",
+          "duration": "0.5 years",
+          "technologies": [
+            "Python",
+            "Azure AI",
+            "Streamlit",
+            "OCR",
+            "LLM",
+            "RPA"
+          ],
+          "description": "Led the development of AI-driven solutions to optimize debt collection processes using Markov Decision Processes. Fine-tuned a large language model for Cedar's chatbot to improve customer interaction quality. Directed OCR projects leveraging Azure AI to automate data extraction workflows. Conducted audits of existing RPA systems to identify inefficiencies and recommend improvements. Built interactive dashboards in Streamlit to visualize operational metrics and enhance decision-making."
+        },
+        {
+          "project_name": "E-commerce Chatbot and Sales Forecasting",
+          "role": "ML Engineer",
+          "duration": "0.5 years",
+          "technologies": [
+            "Python",
+            "Machine Learning",
+            "Natural Language Processing",
+            "Predictive Modeling"
+          ],
+          "description": "Developed a sophisticated chatbot for Steve Madden to improve customer engagement and support. Designed and implemented predictive models to forecast sales of shoes and bags, enabling better inventory and marketing strategies. Applied NLP techniques to enhance chatbot understanding and response accuracy. Collaborated with cross-functional teams to integrate solutions seamlessly into existing systems."
+        },
+        {
+          "project_name": "ERP Customization and Workflow Automation",
+          "role": "Python Developer",
+          "duration": "1.8 years",
+          "technologies": [
+            "Python",
+            "Odoo ERP",
+            "SQL",
+            "Automation Tools"
+          ],
+          "description": "Customized Odoo ERP modules to meet specific business requirements, improving operational efficiency. Developed Python-based applications adhering to best practices for performance and maintainability. Managed and optimized databases, ensuring smooth integration and troubleshooting. Created automation tools that reduced manual workload and streamlined workflows. Engaged with clients to gather requirements, provide progress updates, and incorporate feedback into deliverables."
+        }
+      ]
+    }
+  ]
+}

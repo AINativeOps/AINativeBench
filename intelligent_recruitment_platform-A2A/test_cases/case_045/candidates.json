@@ -1,0 +1,306 @@
+{
+  "candidates": [
+    {
+      "name": "Raza Ali",
+      "email": "razaa694@gmail.com",
+      "phone": "+92-332-8707574",
+      "location": "Bahmani Wala Khurd, Kasur, Pakistan",
+      "current_position": "Accountant",
+      "current_company": "Continental Biscuits",
+      "experience_years": 4,
+      "education": {
+        "degree": "Master's",
+        "major": "Physical Education",
+        "university": "University of Sargodha"
+      },
+      "technical_skills": [
+        "Financial Accounting",
+        "Business Development",
+        "Client Relationship Management",
+        "Customer Service",
+        "Banking Operations",
+        "Data Entry",
+        "Microsoft Excel",
+        "Microsoft Word",
+        "Typing (40 WPM)",
+        "Computer Literacy"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Acquisition and Relationship Management",
+          "role": "Business Development Officer",
+          "duration": "2 years",
+          "technologies": [
+            "Banking CRM Systems",
+            "Microsoft Excel",
+            "Microsoft Word"
+          ],
+          "description": "As a Business Development Officer at Allied Bank, Raza Ali led initiatives to acquire new clients and strengthen relationships with existing customers. He developed and implemented strategies to expand the bank’s customer base, coordinated with internal teams to deliver tailored financial solutions, and maintained detailed records of client interactions. His efforts contributed to increased customer retention and growth in deposits, demonstrating strong interpersonal and organizational skills."
+        },
+        {
+          "project_name": "Customer Service and Financial Solutions Delivery",
+          "role": "Relationship Manager",
+          "duration": "1 year",
+          "technologies": [
+            "Banking CRM Systems",
+            "Microsoft Excel",
+            "Microsoft Word"
+          ],
+          "description": "In his role as Relationship Manager at JS Bank, Raza Ali provided personalized financial advice and services to clients, ensuring high levels of customer satisfaction. He managed client portfolios, addressed inquiries promptly, and facilitated transactions efficiently. His proactive approach resulted in improved client engagement and loyalty, while supporting the bank’s sales and service targets."
+        },
+        {
+          "project_name": "Financial Records Management",
+          "role": "Accountant",
+          "duration": "1 year",
+          "technologies": [
+            "Microsoft Excel",
+            "Accounting Software"
+          ],
+          "description": "As an Accountant at Continental Biscuits, Raza Ali was responsible for maintaining accurate financial records, processing transactions, and preparing reports for management. He ensured compliance with accounting standards and company policies, reconciled accounts, and supported audits. His meticulous attention to detail and timely reporting contributed to streamlined financial operations and informed decision-making."
+        }
+      ]
+    },
+    {
+      "name": "Izma Bint-e-Atif",
+      "email": "izma.b.atif@gmail.com",
+      "phone": "+92-331-0483113",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Nextbridge Pvt. Ltd.",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FASTNUCES"
+      },
+      "technical_skills": [
+        "Circuit Designing",
+        "Balsamiq",
+        "Matlab",
+        "AutoCAD",
+        "SketchUp",
+        "Visual Studio",
+        "C++",
+        "C",
+        "Assembly Language",
+        "Object-Oriented Programming",
+        "SQL",
+        "PLC"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Market Analysis and Workflow Optimization",
+          "role": "Business Development Executive",
+          "duration": "2.5 years",
+          "technologies": [
+            "Balsamiq",
+            "SQL",
+            "Matlab",
+            "AutoCAD"
+          ],
+          "description": "Led comprehensive market analyses for multiple product lines, assessing profitability and identifying growth opportunities. Assisted in planning and executing integration and process testing, raising and tracking fault logs to ensure quality deliverables. Developed project concepts and optimized workflows, resulting in improved operational efficiency and enhanced client satisfaction."
+        },
+        {
+          "project_name": "Client Requirements Analysis and Solution Design",
+          "role": "Junior Business Analyst",
+          "duration": "2 years",
+          "technologies": [
+            "Balsamiq",
+            "Visual Studio",
+            "C++",
+            "SQL"
+          ],
+          "description": "Collaborated directly with clients to gather and prioritize requirements, translating them into detailed project briefs aligned with the software development life cycle. Conducted process analysis, identified business problems, and proposed actionable solutions. Produced comprehensive artefacts for internal and client review, leading to improved project clarity and successful stakeholder sign-off."
+        }
+      ]
+    },
+    {
+      "name": "Umer Saleem",
+      "email": "umersaleemzaman1308@gmail.com",
+      "phone": "+92-347-5130731",
+      "location": "Johar Town, Lahore, Pakistan",
+      "current_position": "Account Executive",
+      "current_company": "Keep Truckin",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University Of Central Punjab"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Salesforce",
+        "SalesLoft",
+        "Microsoft Office",
+        "Zendesk",
+        "Tawk.to",
+        "Sales Pipeline Management",
+        "Sales Development",
+        "Product Demonstrations",
+        "Cold Calling",
+        "Cold Emailing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Liaison and MVP Demonstrations",
+          "role": "Account Executive",
+          "duration": "2.3 years",
+          "technologies": [
+            "Salesforce",
+            "SalesLoft",
+            "Microsoft Office",
+            "Zendesk"
+          ],
+          "description": "Served as a key liaison between the development and business teams, ensuring clear communication and client satisfaction. Conducted monthly MVP demonstrations to clients, showcasing product progress and gathering feedback. Managed lead generation through cold calling and cold emailing, successfully expanding the client base and maintaining strong follow-up processes to secure future prospects."
+        },
+        {
+          "project_name": "Business Development and Client Management",
+          "role": "Business Development Officer",
+          "duration": "0.8 years",
+          "technologies": [
+            "Sales Pipeline Management",
+            "Lead Generation",
+            "Microsoft Office"
+          ],
+          "description": "Led business development initiatives by identifying and engaging potential clients, generating new leads, and nurturing relationships with prospects. Maintained a healthy pipeline of opportunities and collaborated with internal teams to align offerings with client needs, resulting in increased sales opportunities and improved client retention."
+        },
+        {
+          "project_name": "Customer Support and Issue Resolution",
+          "role": "Senior Customer Support Specialist",
+          "duration": "0.5 years",
+          "technologies": [
+            "Zendesk",
+            "Microsoft Office",
+            "Tawk.to"
+          ],
+          "description": "Provided prompt and effective responses to customer queries, fostering strong written communication skills. Documented issues and resolutions to improve support processes and knowledge sharing. Contributed to enhanced customer satisfaction through timely problem resolution and proactive engagement."
+        }
+      ]
+    },
+    {
+      "name": "Mohammad Arqam Naeem Sahgal",
+      "email": "arqamnaeemsaighol@gmail.com",
+      "phone": "+92-311-026-0910",
+      "location": "Lahore, Pakistan",
+      "current_position": "Executive-Virtual Account Management",
+      "current_company": "Foodpanda-Delivery Hero",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FAST - National University of Computer and Emerging Sciences"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Tableau",
+        "Python",
+        "C++",
+        "MATLAB",
+        "Arduino",
+        "Proteus",
+        "HTML",
+        "PLC programming",
+        "MS Office",
+        "Excel",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vendor Inventory Management and KPI Optimization",
+          "role": "Executive-Virtual Account Management",
+          "duration": "2 years",
+          "technologies": [
+            "Salesforce",
+            "Tableau",
+            "Excel"
+          ],
+          "description": "Led the APAC VKAM project to manage and expand relationships with over 1000 long-tail vendors per quarter. Oversaw inventory KPIs, ensuring operational efficiency and improved vendor performance through data-driven insights. Utilized Salesforce, Tableau, and Excel to track metrics, identify trends, and implement process improvements that enhanced inventory health and reduced operational bottlenecks."
+        },
+        {
+          "project_name": "Asset Recovery Process Management",
+          "role": "Associate-Collection & Recovery",
+          "duration": "0.5 years",
+          "technologies": [
+            "Excel",
+            "Operational Reporting Tools"
+          ],
+          "description": "Managed the safe recovery process of assets from off-boarded inventory in Lahore. Coordinated with cross-functional teams to ensure timely and secure asset retrieval, maintaining accurate records and reports. Implemented process controls that reduced asset loss and improved recovery timelines."
+        },
+        {
+          "project_name": "IoT-Based Water Tank System Development",
+          "role": "Electrical Engineering Student",
+          "duration": "1 year",
+          "technologies": [
+            "Arduino",
+            "Proteus",
+            "PLC programming",
+            "MATLAB"
+          ],
+          "description": "Designed and developed AQUA TRUCE, an IoT-based water tank system as a final year project. Integrated sensors and control systems to monitor and manage water levels efficiently. Applied PLC programming and simulation tools to optimize system performance, resulting in a functional prototype demonstrating smart water management capabilities."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Umar Khalid",
+      "email": "0303umar@gmail.com",
+      "phone": "+92-303-400-3301",
+      "location": "Bahawalnagar, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Innovage.io",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration (Marketing)",
+        "university": "Namal University, Mianwali"
+      },
+      "technical_skills": [
+        "MS Word",
+        "MS Excel",
+        "MS PowerPoint",
+        "MS Project Management",
+        "Tableau",
+        "SAP",
+        "Lead Generation",
+        "Cold Calling",
+        "Email Marketing",
+        "Market Research"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Sales Lead Generation and Partner Engagement",
+          "role": "Business Development Executive",
+          "duration": "2 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Tableau",
+            "Email Marketing",
+            "Cold Calling"
+          ],
+          "description": "At Innovage.io, Muhammad Umar Khalid spearheaded the identification and qualification of new sales leads through networking and online research. He managed follow-ups with prospects, delivering clear and relevant information to drive conversions. Umar conducted cold calls and email campaigns to establish and maintain strong relationships with partners. He represented the company at conferences, meetings, and industry events, contributing to brand visibility and business growth. His efforts resulted in a consistent pipeline of qualified leads and strengthened partnerships, directly impacting revenue growth."
+        },
+        {
+          "project_name": "HR Recruitment and Onboarding Process Optimization",
+          "role": "HR Intern",
+          "duration": "0.25 years",
+          "technologies": [
+            "MS Word",
+            "MS Excel",
+            "SAP"
+          ],
+          "description": "During his internship at GaoTek, Inc., Umar managed end-to-end recruitment processes for various company profiles. His responsibilities included job postings, candidate screening, and communication with applicants and hiring departments. He streamlined administrative tasks, ensuring timely updates and efficient coordination between stakeholders. Umar's contributions improved the hiring workflow and enhanced candidate experience, supporting the HR department in meeting staffing needs effectively."
+        },
+        {
+          "project_name": "Marketing Strategy Development for Beverage Products",
+          "role": "Sales & Marketing Intern",
+          "duration": "0.1 years",
+          "technologies": [
+            "MS PowerPoint",
+            "MS Excel"
+          ],
+          "description": "At The Coca Cola Company, Umar assisted in developing marketing strategies by contributing research, ideas, and detailed plans for product promotion. He participated in designing and implementing marketing campaigns tailored to specific products and services. His work supported the marketing team in executing targeted initiatives, enhancing brand presence, and engaging customers through well-structured promotional activities."
+        }
+      ]
+    }
+  ]
+}

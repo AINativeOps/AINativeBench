@@ -1,0 +1,209 @@
+"""Book Reviewer Agent Executor - Layer 2: A2A Protocol Bridge
+
+This module translates between A2A RequestContext and CrewAI format.
+"""
+
+import json
+import logging
+import os
+from typing import Any
+
+from a2a.server.agent_execution import AgentExecutor, RequestContext
+from langfuse import Langfuse
+from openinference.instrumentation.crewai import CrewAIInstrumentor
+from openinference.instrumentation.litellm import LiteLLMInstrumentor
+from opentelemetry import trace
+from opentelemetry import context as otel_context
+from a2a.server.events import EventQueue
+from a2a.types import (
+    InvalidParamsError,
+    Part,
+    TextPart,
+    UnsupportedOperationError,
+)
+from a2a.utils import (
+    completed_task,
+    new_artifact,
+)
+from a2a.utils.errors import ServerError
+
+from .agent import BookReviewerAgent
+
+logger = logging.getLogger(__name__)
+
+# Initialize Langfuse client
+try:
+    langfuse = Langfuse(
+        secret_key=os.environ.get("LANGFUSE_SECRET_KEY"),
+        public_key=os.environ.get("LANGFUSE_PUBLIC_KEY"),
+        host=os.environ.get("LANGFUSE_HOST", "http://localhost:3000"),
+    )
+    # Enable auto-instrumentation for CrewAI and LiteLLM
+    # This allows tracing of tool calls and LLM interactions
+    CrewAIInstrumentor().instrument(skip_dep_check=True)
+    LiteLLMInstrumentor().instrument()
+    logger.info("[Langfuse] Book Reviewer Executor client initialized with instrumentation")
+except Exception as e:
+    logger.warning(f"[Langfuse] Failed to initialize: {e}")
+    langfuse = None
+
+
+class BookReviewerExecutor(AgentExecutor):
+    """Executor for Book Reviewer agent."""
+    
+    def __init__(self) -> None:
+        self.agent = BookReviewerAgent()
+        logger.info("BookReviewerExecutor initialized")
+    
+    async def execute(
+        self,
+        context: RequestContext,
+        event_queue: EventQueue,
+    ) -> None:
+        """Execute the book review task.
+        
+        This method is called by the A2A server when a task is received.
+        
+        Args:
+            context: Contains the incoming message and session information
+            event_queue: Queue for sending events back to the client
+        """
+        logger.info(f"Received review request: task_id={context.task_id}, context_id={context.context_id}")
+        
+        # Step 1: Validate the request
+        error = self._validate_request(context)
+        if error:
+            logger.error(f"Request validation failed: {error}")
+            raise ServerError(error=InvalidParamsError(message=error))
+        
+        # Step 2: Extract request data from the A2A message
+        try:
+            request_data = self._extract_request_data(context)
+            logger.info(f"Processing review for: {request_data.get('title', '')[:50]}...")
+        except Exception as e:
+            logger.error(f"Error extracting request data: {e}")
+            raise ServerError(
+                error=InvalidParamsError(message=f"Invalid request data format: {e}")
+            )
+        
+        # Step 3: Invoke the Book Reviewer agent with tracing
+        # OpenTelemetry context is already set by middleware
+        try:
+            if langfuse:
+                with langfuse.start_as_current_span(name="book_reviewer_server_execution") as span:
+                    try:
+                        span.update(
+                            metadata={
+                                "task_id": context.task_id,
+                                "context_id": context.context_id,
+                                "title": request_data.get("title", "")[:100]
+                            }
+                        )
+                        result = await self.agent.invoke(request_data, context.context_id)
+                        span.update(
+                            metadata={
+                                "review_length": len(result.get("review", "")),
+                                "completed": True
+                            }
+                        )
+                        logger.info(f"[Langfuse] Book review traced")
+                    except Exception as span_error:
+                        span.update(
+                            metadata={
+                                "completed": False,
+                                "error": str(span_error),
+                                "error_type": type(span_error).__name__,
+                            }
+                        )
+                        raise
+            else:
+                result = await self.agent.invoke(request_data, context.context_id)
+                logger.info(f"Book review completed")
+        except Exception as e:
+            logger.error(f"Error invoking book reviewer agent: {e}", exc_info=True)
+            raise ServerError(
+                error=ValueError(f"Error reviewing book: {e}")
+            ) from e
+        finally:
+            # Flush Langfuse to ensure data is sent
+            if langfuse:
+                try:
+                    langfuse.flush()
+                    logger.debug("[Langfuse] Trace data flushed")
+                except Exception as flush_error:
+                    logger.warning(f"[Langfuse] Failed to flush: {flush_error}")
+        
+        # Step 4: Convert result to A2A format
+        # Serialize review to JSON
+        review_json = json.dumps(result, indent=2, ensure_ascii=False)
+        
+        parts = [Part(root=TextPart(text=review_json))]
+        
+        # Step 5: Send completion event with artifact
+        await event_queue.enqueue_event(
+            completed_task(
+                context.task_id,
+                context.context_id,
+                artifacts=[new_artifact(parts, f'review_{context.task_id}')],
+                history=[context.message],
+            )
+        )
+        logger.info(f"Review result sent for task {context.task_id}")
+    
+    async def cancel(
+        self, 
+        context: RequestContext, 
+        event_queue: EventQueue
+    ) -> None:
+        """Handle task cancellation.
+        
+        CrewAI doesn't support cancellation, so we raise an error.
+        """
+        logger.warning(f"Cancellation requested for task {context.task_id}, but not supported")
+        raise ServerError(error=UnsupportedOperationError())
+    
+    def _validate_request(self, context: RequestContext) -> str | None:
+        """Validate the incoming request.
+        
+        Args:
+            context: The request context to validate
+        
+        Returns:
+            Error message if invalid, None if valid
+        """
+        # Check if input is empty
+        user_input = context.get_user_input()
+        if not user_input or not user_input.strip():
+            return "Empty input received"
+        
+        return None
+    
+    def _extract_request_data(self, context: RequestContext) -> dict[str, Any]:
+        """Extract request data from the request context.
+        
+        Expected format:
+        {
+            "topic": "Book topic",
+            "goal": "Book goal",
+            "title": "Book title",
+            "book_outline": [...],
+            "chapter_count": N
+        }
+        
+        Args:
+            context: The request context
+        
+        Returns:
+            Dictionary with request data
+        
+        Raises:
+            ValueError: If data format is invalid
+        """
+        user_input = context.get_user_input().strip()
+        
+        # Try to parse as JSON
+        try:
+            data = json.loads(user_input)
+            return data
+        except json.JSONDecodeError as e:
+            raise ValueError(f"Invalid JSON format: {e}")

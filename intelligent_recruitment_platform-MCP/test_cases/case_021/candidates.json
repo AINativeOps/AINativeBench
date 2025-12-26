@@ -1,0 +1,300 @@
+{
+  "candidates": [
+    {
+      "name": "Hassan Ishaq",
+      "email": "hassanch4686@outlook.com",
+      "phone": "+92-301-7706019",
+      "location": "ShujaAbad, Multan, Pakistan",
+      "current_position": "Sales Executive",
+      "current_company": "Coca Cola Beverages Company",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Economics",
+        "university": "Bahauddin Zakariya University Multan, Pakistan"
+      },
+      "technical_skills": [
+        "MS Office",
+        "G Suite",
+        "CRM",
+        "Salesforce",
+        "ERP Software",
+        "Distribution Sales",
+        "Client Relationship Management",
+        "Sales Operations",
+        "Digital Marketing",
+        "Finance"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Distribution Sales Operations Optimization",
+          "role": "Sales Executive",
+          "duration": "5 years",
+          "technologies": [
+            "MS Office",
+            "G Suite",
+            "CRM",
+            "Salesforce",
+            "ERP Software"
+          ],
+          "description": "Managed and optimized distribution sales operations for Coca Cola Beverages Company across the Multan region. Responsibilities included overseeing client relationships, coordinating with distribution partners, and ensuring sales targets were met consistently. Implemented CRM and ERP tools to streamline sales tracking and reporting, resulting in improved operational efficiency and increased client satisfaction. Achieved recognition through the Red Recognition Award for outstanding performance in sales and distribution management."
+        }
+      ]
+    },
+    {
+      "name": "Arslan Ali Malik",
+      "email": "Arslanaly10@yahoo.com",
+      "phone": "+92-320-564-3343",
+      "location": "Pakistan",
+      "current_position": "Senior Business Development Manager",
+      "current_company": "WOW Health Pvt Limited",
+      "experience_years": 9,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "University of Haripur"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Sales Management",
+        "Sales Pipeline Management",
+        "Business Analysis",
+        "Process Management",
+        "Client Relationship Management",
+        "Negotiation",
+        "Team Leadership",
+        "Change Management",
+        "Revenue Growth Strategies",
+        "Performance Assessment",
+        "Data Management",
+        "Strategic Planning",
+        "Customer Loyalty Programs"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Strategic Business Growth and Client Relationship Expansion",
+          "role": "Senior Business Development Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Business Development",
+            "Sales Pipeline Management",
+            "Client Relationship Management",
+            "Strategic Planning"
+          ],
+          "description": "Led the integration of roles, responsibilities, and processes for the business team and data management organization at WOW Health Pvt Limited. Identified and pursued high-value business opportunities, resulting in increased company revenue and improved profit margins. Established and maintained strong relationships with clients and industry partners, driving sustainable growth. Implemented strategies that enhanced operational efficiency and supported long-term business objectives."
+        },
+        {
+          "project_name": "Branch Performance Optimization and Revenue Stream Development",
+          "role": "Senior Branch Manager",
+          "duration": "0.6 years",
+          "technologies": [
+            "Sales Management",
+            "Team Leadership",
+            "Customer Loyalty Programs",
+            "Performance Assessment"
+          ],
+          "description": "Managed branch operations for AdamJee Life Assurance, boosting sales and customer loyalty through targeted incentive programs. Developed new revenue streams and recruited high-performing staff to strengthen branch capabilities. Assessed employee performance and implemented improvement plans, resulting in measurable increases in productivity and customer satisfaction."
+        },
+        {
+          "project_name": "Team Training and Risk Mitigation in Financial Services",
+          "role": "Assistant Branch Manager",
+          "duration": "2 years",
+          "technologies": [
+            "Team Leadership",
+            "Performance Assessment",
+            "Risk Management",
+            "Business Process Management"
+          ],
+          "description": "Directed team training and guidance initiatives at Pak Qatar Family Takaful to maintain high productivity and performance metrics. Collaborated with staff to identify and mitigate business risks, ensuring operational stability. Developed performance assessment frameworks that improved employee output and service quality, contributing to overall branch success."
+        }
+      ]
+    },
+    {
+      "name": "Aakash Nazir",
+      "email": "akash123f@outlook.com",
+      "phone": "+92-348-4356062",
+      "location": "Bahria Orchard, Lahore, Pakistan",
+      "current_position": "Manager Sales",
+      "current_company": "Softbeats International",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Sales & Marketing",
+        "university": "University of Engineering and Technology Lahore"
+      },
+      "technical_skills": [
+        "Microsoft Word",
+        "Microsoft PowerPoint",
+        "VLOOKUP",
+        "Pivot Tables",
+        "SUMIF",
+        "INDEX",
+        "SPSS",
+        "Nvivo",
+        "SAP Accounting",
+        "ERP solutions"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Nationwide Sales Expansion Initiative",
+          "role": "Manager Sales",
+          "duration": "4.5 years",
+          "technologies": [
+            "SAP Accounting",
+            "ERP solutions",
+            "Microsoft Word",
+            "Microsoft PowerPoint"
+          ],
+          "description": "Led the strategic expansion of Softbeats International's sales operations across multiple cities in Pakistan, securing one international partner and numerous domestic sales partners. Developed and executed annual and monthly sales forecasts, achieving consistent monthly targets. Managed end-to-end sales processes from lead qualification to solution deployment, aligning sales and marketing objectives to company goals. Conducted in-person product demonstrations, monitored market trends, and adjusted strategies to optimize revenue growth."
+        },
+        {
+          "project_name": "University Public Relations and Revenue Growth Campaign",
+          "role": "Relationship Officer",
+          "duration": "1.25 years",
+          "technologies": [
+            "SPSS",
+            "Microsoft Word",
+            "Microsoft PowerPoint"
+          ],
+          "description": "Designed and implemented public relations strategies and campaigns, including TV commercials, to enhance The University of Lahore's brand visibility and student engagement. Collaborated with student affairs to resolve issues, supported accounts collection through reconciliation of bank accounts, and maintained ongoing consultation with students. Initiatives contributed to increased revenues and improved student satisfaction."
+        },
+        {
+          "project_name": "Retail Outlet Conversion and Marketing Campaign",
+          "role": "Marketing Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "ERP solutions"
+          ],
+          "description": "Executed targeted marketing strategies for Friesland Campina & Engro Pakistan Limited, converting competitor outlets into exclusive Engro outlets and retaining existing customers. Managed merchandising standards, monitored product displays, and ensured freezer integrity. Developed creative sales tools and oversaw traditional and social media campaigns, resulting in increased sales turnover and enhanced customer engagement."
+        }
+      ]
+    },
+    {
+      "name": "Umer Saleem",
+      "email": "umersaleemzaman1308@gmail.com",
+      "phone": "+92-347-513-0731",
+      "location": "Johar Town, Lahore, Pakistan",
+      "current_position": "Account Executive",
+      "current_company": "Keep Truckin",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University Of Central Punjab"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Salesforce",
+        "SalesLoft",
+        "Microsoft Office",
+        "Zendesk",
+        "Tawk.to",
+        "Sales Pipeline Management",
+        "Sales Development",
+        "Product Demonstrations",
+        "Cold Calling",
+        "Cold Emailing",
+        "Client Relationship Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Acquisition and Relationship Management",
+          "role": "Account Executive",
+          "duration": "2.25 years",
+          "technologies": [
+            "Salesforce",
+            "SalesLoft",
+            "Microsoft Office",
+            "Zendesk",
+            "Tawk.to"
+          ],
+          "description": "As an Account Executive at Keep Truckin, Umer acted as a key liaison between the development and business teams, ensuring seamless communication with clients. He conducted monthly MVP demonstrations, executed cold calling and emailing campaigns to acquire new clients, and maintained follow-ups to nurture future prospects. His efforts contributed to expanding the client base and strengthening customer relationships through proactive engagement and tailored solutions."
+        },
+        {
+          "project_name": "Business Development and Lead Generation",
+          "role": "Business Development Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Sales Pipeline Management",
+            "Microsoft Office",
+            "Client Relationship Management"
+          ],
+          "description": "At Viral Square, Umer was responsible for driving business growth through targeted lead generation and effective client management. He identified potential prospects, initiated contact, and built long-term relationships to maintain a healthy sales pipeline. His strategic approach to business development ensured consistent revenue opportunities and enhanced the company's market presence."
+        },
+        {
+          "project_name": "Customer Support and Issue Resolution",
+          "role": "Senior Customer Support Specialist",
+          "duration": "0.5 years",
+          "technologies": [
+            "Zendesk",
+            "Microsoft Office"
+          ],
+          "description": "During his tenure at Hired Support, Umer provided prompt and effective responses to customer queries, fostering strong written communication skills. He documented issues and resolutions meticulously, ensuring knowledge transfer and process improvement. His commitment to customer satisfaction helped maintain high service quality and client trust."
+        }
+      ]
+    },
+    {
+      "name": "Shoaib Salman",
+      "email": "shoaibsalman.network@gmail.com",
+      "phone": "+92-320-9495779",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sales & Marketing",
+      "current_company": "Amco Paint Industries",
+      "experience_years": 1,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "University of Central Punjab"
+      },
+      "technical_skills": [
+        "Marketing Management",
+        "Social Media Marketing",
+        "Social Media Strategy",
+        "Business Development",
+        "Client Relationship Management",
+        "Content Scheduling",
+        "Competitive Analysis",
+        "Brand Management",
+        "Digital Marketing",
+        "Market Research"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Relationship & Brand Image Enhancement",
+          "role": "Sales & Marketing",
+          "duration": "0.25 years",
+          "technologies": [
+            "Marketing Management",
+            "Client Relationship Management",
+            "Brand Management"
+          ],
+          "description": "At Amco Paint Industries, Shoaib managed client relationships and maintained the company’s brand image to achieve marketing objectives. He coordinated with clients to ensure satisfaction, implemented strategies to enhance brand perception, and supported promotional activities. His efforts contributed to improved customer engagement and a stronger market presence within a short tenure."
+        },
+        {
+          "project_name": "Social Media Strategy Development",
+          "role": "Social Media Strategist",
+          "duration": "0.25 years",
+          "technologies": [
+            "Social Media Marketing",
+            "Content Scheduling",
+            "Digital Marketing"
+          ],
+          "description": "At Bourbon Clothing, Shoaib designed and implemented a social media strategy aligned with business goals. He managed content scheduling and posting across platforms, ensuring consistent brand messaging. His work improved audience engagement and supported the company’s online growth through targeted campaigns and optimized posting schedules."
+        },
+        {
+          "project_name": "Business Development & Competitive Analysis",
+          "role": "Junior Business Developer",
+          "duration": "0.25 years",
+          "technologies": [
+            "Business Development",
+            "Competitive Analysis",
+            "Market Research"
+          ],
+          "description": "At Karvan-e-News Agency, Shoaib maintained client relationships and conducted competitive analysis of marketing offerings. He provided insights on market trends, identified opportunities for growth, and supported the development of strategies to enhance the agency’s competitive position."
+        }
+      ]
+    }
+  ]
+}

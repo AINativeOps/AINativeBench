@@ -1,0 +1,16 @@
+{
+  "name": "focus_timer_mobile",
+  "description": "Minimalist Pomodoro timer with stats",
+  "category": "productivity",
+  "idea": "Helps you focus with timed sessions and breaks. Charts show streaks and categories by project. Widgets and calendar sync fit your routine.",
+  "key_features": [
+    "focus sessions",
+    "break reminders",
+    "task categories",
+    "calendar sync",
+    "home widgets",
+    "dark mode",
+    "csv export",
+    "offline first"
+  ]
+}

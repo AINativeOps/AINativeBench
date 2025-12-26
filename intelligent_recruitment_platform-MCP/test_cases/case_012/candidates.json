@@ -1,0 +1,305 @@
+{
+  "candidates": [
+    {
+      "name": "Sheraz Imtiaz",
+      "email": "sherazb35@gmail.com",
+      "phone": "+92-321-4501033",
+      "location": "Lahore, Pakistan",
+      "current_position": "Marketing Officer",
+      "current_company": "Asian Calibration Services Pvt Ltd.",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Management",
+        "university": "National College Of Business Administration & Economics"
+      },
+      "technical_skills": [
+        "Social Media Marketing",
+        "QuickBooks",
+        "Bizz Trax",
+        "Client Relationship Management",
+        "Financial Coordination",
+        "Marketing Campaign Management",
+        "Data Entry",
+        "Accounts Reconciliation",
+        "Sales Strategy Development",
+        "Event Organization"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Acquisition and Marketing Campaigns",
+          "role": "Marketing Officer",
+          "duration": "2.25 years",
+          "technologies": [
+            "Social Media Marketing",
+            "Client Relationship Management"
+          ],
+          "description": "Led client acquisition initiatives through targeted social media campaigns and direct meetings at Asian Calibration Services Pvt Ltd. Managed end-to-end marketing campaigns, developed proposals, and handled client inquiries to increase customer base. Successfully matured leads into long-term clients, contributing to revenue growth and brand visibility."
+        },
+        {
+          "project_name": "Solar Financing Coordination",
+          "role": "Bank Finance Coordinator",
+          "duration": "1 year",
+          "technologies": [
+            "Financial Coordination",
+            "Client Relationship Management"
+          ],
+          "description": "Coordinated solar financing cases at Pantera Energy Pvt Ltd by gathering client information, preparing documentation for banks, and facilitating communication between clients and bankers. Ensured timely processing of financing applications, improving client satisfaction and securing multiple successful financing approvals."
+        },
+        {
+          "project_name": "Accounts Management and Reconciliation",
+          "role": "Account Executive",
+          "duration": "0.5 years",
+          "technologies": [
+            "QuickBooks",
+            "Bizz Trax",
+            "Data Entry"
+          ],
+          "description": "Managed company accounts at Pantera Energy Pvt Ltd using QuickBooks and Bizz Trax. Entered petty cash bills, receipts, and expense vouchers, and reconciled payable and receivable data. Improved accuracy of financial records and streamlined accounting processes, reducing reconciliation time by 20%."
+        }
+      ]
+    },
+    {
+      "name": "Hassan Ishaq",
+      "email": "hassanch4686@outlook.com",
+      "phone": "+92-301-7706019",
+      "location": "ShujaAbad, Multan, Pakistan",
+      "current_position": "Sales Executive",
+      "current_company": "Coca Cola Beverages Company",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Economics",
+        "university": "Bahauddin Zakariya University Multan, Pakistan"
+      },
+      "technical_skills": [
+        "MS Office",
+        "G Suite",
+        "CRM",
+        "Salesforce",
+        "ERP Software",
+        "Distribution Sales",
+        "Client Relationship Management",
+        "Sales Operations",
+        "Digital Marketing",
+        "Finance"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Coca Cola Distribution Sales Optimization",
+          "role": "Sales Executive",
+          "duration": "5 years",
+          "technologies": [
+            "MS Office",
+            "G Suite",
+            "CRM",
+            "Salesforce",
+            "ERP Software"
+          ],
+          "description": "Managed and optimized distribution sales operations for Coca Cola Beverages Company in Multan region over a 5-year period. Responsibilities included overseeing client relationships, ensuring timely deliveries, tracking sales performance, and implementing strategies to increase market share. Utilized CRM, Salesforce, and ERP systems to streamline processes, improve reporting accuracy, and enhance customer satisfaction. Achieved measurable growth in regional sales and received the Red Recognition Award for outstanding performance."
+        }
+      ]
+    },
+    {
+      "name": "Arslan Ali Malik",
+      "email": "Arslanaly10@yahoo.com",
+      "phone": "+92-320-564-3343",
+      "location": "Pakistan",
+      "current_position": "Senior Business Development Manager",
+      "current_company": "WOW Health Pvt Limited",
+      "experience_years": 9,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "University of Haripur"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Sales Management",
+        "Sales Pipeline Management",
+        "Business Analysis",
+        "Process Management",
+        "Client Relationship Management",
+        "Negotiation",
+        "Team Leadership",
+        "Revenue Growth Strategies",
+        "Change Management",
+        "Performance Assessment",
+        "Data Management",
+        "Strategic Planning",
+        "Customer Loyalty Programs"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Strategic Business Growth and Client Relationship Expansion",
+          "role": "Senior Business Development Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Business Development",
+            "Client Relationship Management",
+            "Strategic Planning"
+          ],
+          "description": "Led the integration of roles, responsibilities, and processes for the business team and data management organization at WOW Health Pvt Limited. Identified and pursued high-value business opportunities, resulting in increased company revenue and improved profit margins. Established and maintained strong relationships with clients and industry partners to drive sustainable growth, contributing to measurable bottom-line improvements."
+        },
+        {
+          "project_name": "Branch Performance Optimization and Sales Growth",
+          "role": "Senior Branch Manager",
+          "duration": "0.6 years",
+          "technologies": [
+            "Sales Management",
+            "Customer Loyalty Programs",
+            "Team Recruitment"
+          ],
+          "description": "Managed branch operations at AdamJee Life Assurance, boosting sales and customer loyalty through targeted incentive programs. Created new revenue streams and recruited high-performing staff for branch offices. Assessed employee performance and implemented improvement plans, resulting in enhanced productivity and increased branch profitability."
+        },
+        {
+          "project_name": "Team Development and Risk Mitigation in Insurance Services",
+          "role": "Assistant Branch Manager",
+          "duration": "2 years",
+          "technologies": [
+            "Team Leadership",
+            "Performance Assessment",
+            "Risk Management"
+          ],
+          "description": "Directed and trained team members at Pak Qatar Family Takaful to maintain high productivity and meet performance metrics. Collaborated closely with staff to mitigate business risks, ensuring operational stability and compliance. Developed and implemented performance improvement strategies, contributing to consistent service quality and customer satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Fahad Amjad",
+      "email": "fahadali008@gmail.com",
+      "phone": "+92-332-229-3271",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Head",
+      "current_company": "Prismatic Technologies Pvt Ltd",
+      "experience_years": 8,
+      "education": {
+        "degree": "Master's",
+        "major": "Advertising & Marketing",
+        "university": "Coventry University"
+      },
+      "technical_skills": [
+        "CRM",
+        "Digital Marketing",
+        "Web Designing",
+        "SEO",
+        "Project Management",
+        "E-commerce Solutions",
+        "Social Media Management",
+        "Sales Management",
+        "Data Migration",
+        "System Integration",
+        "Custom Software Development",
+        "ERP Solutions"
+      ],
+      "project_experience": [
+        {
+          "project_name": "CRM Implementation and Sales Growth Strategy",
+          "role": "Business Development Head",
+          "duration": "1 year",
+          "technologies": [
+            "CRM",
+            "Project Management",
+            "Digital Marketing",
+            "Data Migration",
+            "System Integration"
+          ],
+          "description": "Led CRM implementation and customization projects for Prismatic Technologies Pvt Ltd, overseeing the complete project lifecycle from requirements gathering to deployment. Managed cross-functional teams to ensure timely delivery within budget. Developed sales growth strategies, monitored team performance through structured reporting, and conducted customer site visits to strengthen client relationships. Achieved measurable improvements in sales team efficiency and client satisfaction by optimizing CRM processes and integrating digital marketing campaigns."
+        },
+        {
+          "project_name": "E-commerce Solutions Deployment for Restaurants and Multinationals",
+          "role": "Sales Executive",
+          "duration": "1.25 years",
+          "technologies": [
+            "E-commerce Solutions",
+            "Web Development",
+            "App Development",
+            "Digital Marketing",
+            "Ordering Management Systems"
+          ],
+          "description": "Provided end-to-end e-commerce solutions including web, app, and ordering management systems for restaurant and multinational clients at Toss down Technologies Pvt Ltd. Conducted market research to identify leads, initiated client contact, and developed tailored proposals. Negotiated contracts and managed client onboarding, resulting in increased adoption of digital ordering platforms. Leveraged social media and digital channels to generate leads and enhance brand presence."
+        },
+        {
+          "project_name": "Digital Marketing and International Trade Management",
+          "role": "Media Manager / Sales",
+          "duration": "1 year",
+          "technologies": [
+            "Digital Marketing",
+            "SEO",
+            "Web Designing",
+            "ERP Solutions",
+            "Import/Export Management"
+          ],
+          "description": "Managed digital marketing strategies and international trade operations for Mehboob Steel Traders under MA Group of Companies. Designed and executed online marketing campaigns across Facebook, YouTube, and other platforms to enhance brand visibility. Supervised web design projects for company profiles and websites. Negotiated with Chinese suppliers for steel materials and machinery, ensuring quality and timely delivery. Improved online presence and facilitated successful import/export transactions."
+        }
+      ]
+    },
+    {
+      "name": "Ali Imran Sherwani",
+      "email": "emransherwani@gmail.com",
+      "phone": "+92-300-479-3703",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Manager",
+      "current_company": "ETS Devices",
+      "experience_years": 13,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "University of Lahore"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Customer Relationship Management",
+        "Sales Strategy",
+        "Lead Generation",
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Bid Management",
+        "Market Analysis",
+        "Negotiation",
+        "Process Improvement",
+        "Account Management",
+        "Client Onboarding",
+        "Technical Sales",
+        "Report Generation"
+      ],
+      "project_experience": [
+        {
+          "project_name": "US Federal Government Bidding and Sales Expansion",
+          "role": "Business Development Manager",
+          "duration": "2 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft Word",
+            "Unison",
+            "SamGov",
+            "GSA eBuy"
+          ],
+          "description": "Led strategic business development initiatives targeting US Federal Government contracts through portals such as Unison, SamGov, and GSA eBuy. Managed outreach to potential customers via multiple communication channels, achieving sales goals and service targets. Negotiated and closed long-term agreements, cultivated relationships with key decision-makers, and implemented processes to analyze customer feedback for product development. Successfully generated new revenue streams and improved bottom-line profit through targeted marketing initiatives."
+        },
+        {
+          "project_name": "Customer Success Process Optimization",
+          "role": "Customer Success Manager",
+          "duration": "4 years",
+          "technologies": [
+            "Microsoft Excel",
+            "CRM Tools",
+            "SEO Platforms"
+          ],
+          "description": "Managed high-volume customer interactions, averaging over 50 calls per day, and led lead generation efforts for SEO services across USA, Canada, and Australia. Developed standard operating procedures and escalation policies to enhance customer support efficiency. Conducted training sessions to improve team productivity and customer satisfaction. Collaborated with sales and product teams to align customer success objectives, monitored performance metrics, and generated actionable insights to improve service delivery."
+        },
+        {
+          "project_name": "Technical Sales and Market Analysis",
+          "role": "Sales Engineer",
+          "duration": "3 years",
+          "technologies": [
+            "Microsoft Excel",
+            "CRM Tools"
+          ],
+          "description": "Managed technical integration and program management for customer projects, prepared cost estimates and bid documents, and delivered technical sales presentations to prospective clients. Analyzed market trends and competitor performance to identify opportunities for operational improvements and cost reductions. Contributed to sales engineering effectiveness by recommending strategic actions based on short-term and long-range business objectives, resulting in improved customer acceptance and increased sales performance."
+        }
+      ]
+    }
+  ]
+}

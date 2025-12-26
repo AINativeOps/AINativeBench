@@ -1,0 +1,322 @@
+{
+  "candidates": [
+    {
+      "name": "Umer Saleem",
+      "email": "umersaleemzaman1308@gmail.com",
+      "phone": "+92-347-5130731",
+      "location": "Johar Town, Lahore, Pakistan",
+      "current_position": "Account Executive",
+      "current_company": "Hired Support",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University Of Central Punjab"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Salesforce",
+        "SalesLoft",
+        "Microsoft Office",
+        "Zendesk",
+        "Tawk.to",
+        "Sales Pipeline Management",
+        "Sales Development",
+        "Product Demonstrations",
+        "Cold Calling",
+        "Cold Emailing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Engagement and Sales Pipeline Expansion",
+          "role": "Account Executive",
+          "duration": "2.25 years",
+          "technologies": [
+            "Salesforce",
+            "SalesLoft",
+            "Microsoft Office",
+            "Zendesk"
+          ],
+          "description": "Led client engagement initiatives by acting as a liaison between development and business teams, ensuring clear communication and alignment on deliverables. Conducted monthly MVP demonstrations to clients, showcasing progress and gathering feedback for iterative improvements. Executed targeted cold calling and cold emailing campaigns to acquire new clients and nurture existing relationships, resulting in a measurable increase in qualified leads and sales opportunities."
+        },
+        {
+          "project_name": "Business Development and Lead Generation",
+          "role": "Business Development Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Sales Pipeline Management",
+            "Lead Generation Tools",
+            "Microsoft Office"
+          ],
+          "description": "Managed end-to-end business development processes, including identifying potential clients, generating leads, and maintaining strong relationships with prospects. Developed and executed outreach strategies to expand the customer base, contributing to consistent sales growth. Collaborated with internal teams to align client needs with product offerings, ensuring high customer satisfaction and repeat business."
+        },
+        {
+          "project_name": "Customer Support Process Optimization",
+          "role": "Senior Customer Support Specialist",
+          "duration": "0.5 years",
+          "technologies": [
+            "Zendesk",
+            "Microsoft Office",
+            "Tawk.to"
+          ],
+          "description": "Provided high-quality customer support by promptly addressing inquiries and resolving issues through written communication. Documented recurring problems and proposed process improvements to enhance efficiency and customer satisfaction. Collaborated with team members to ensure consistent service quality, contributing to improved response times and resolution rates."
+        }
+      ]
+    },
+    {
+      "name": "Usman Hanif",
+      "email": "Usman.hanif9@gmail.com",
+      "phone": "+92-321-4580128",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Analyst",
+      "current_company": "Siddiq Agricoze (Pvt). Limited",
+      "experience_years": 7,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "Superior University, Lahore"
+      },
+      "technical_skills": [
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Microsoft Word",
+        "Microsoft Outlook",
+        "Social Media Management",
+        "Business Development",
+        "Market Research",
+        "B2B Sales",
+        "Lead Generation",
+        "Sales Strategy",
+        "Contract Negotiation",
+        "Customer Relationship Management",
+        "Candela RMS"
+      ],
+      "project_experience": [
+        {
+          "project_name": "International Client Acquisition and Relationship Management",
+          "role": "Business Development Analyst",
+          "duration": "2.1 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft Outlook",
+            "Social Media Management",
+            "Candela RMS"
+          ],
+          "description": "Led international business development initiatives targeting clients in the US and EU. Managed lead generation through participation in global exhibitions and events, including recommending and executing product display strategies. Maintained communication with existing customers, addressing business queries and ensuring satisfaction. Successfully expanded the company's international client base and strengthened global market presence."
+        },
+        {
+          "project_name": "National Distribution Network Expansion",
+          "role": "Business Development Executive",
+          "duration": "0.9 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft Word",
+            "Microsoft PowerPoint"
+          ],
+          "description": "Developed and expanded the company's distribution network across Pakistan. Designed sales contracts with distributors, set sales targets, and established B2B sales linkages. Provided ongoing sales support to partners, resulting in improved distribution efficiency and increased sales coverage nationwide."
+        },
+        {
+          "project_name": "Market Research and New Product Line Proposal",
+          "role": "Business Development Officer",
+          "duration": "4 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft Word",
+            "Market Research Tools"
+          ],
+          "description": "Conducted comprehensive market research to identify new market opportunities in the food manufacturing sector. Proposed the establishment of a rice-based ingredients manufacturing facility to the board of directors, outlining market potential, competitive analysis, and projected ROI. The proposal contributed to strategic decision-making for business diversification."
+        }
+      ]
+    },
+    {
+      "name": "Zainab Ashraf",
+      "email": "zynabawan89@gmail.com",
+      "phone": "+92-323-9940741",
+      "location": "Lahore, Pakistan",
+      "current_position": "Engineer Intern",
+      "current_company": "Pakistan Council Of Scientific & Industrial Research (PCSIR)",
+      "experience_years": 0,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "Lahore College for Women University"
+      },
+      "technical_skills": [
+        "MS Office",
+        "AutoCAD",
+        "Arduino IDE",
+        "MATLAB",
+        "Visual Studio",
+        "LabVIEW",
+        "Multisim",
+        "SIMULINK",
+        "Serenade",
+        "Proteus"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Smart Hybrid Wheelchair Development",
+          "role": "Electrical Engineering Student",
+          "duration": "6 months",
+          "technologies": [
+            "Arduino IDE",
+            "MATLAB",
+            "Sensors",
+            "Automation"
+          ],
+          "description": "Designed and developed a Smart Hybrid Wheelchair that integrates advanced sensor technology with automation to assist mobility-impaired individuals. Implemented gesture-based control mechanisms using Arduino and MATLAB, ensuring precise movement and safety features. Conducted hardware integration, testing, and optimization to improve responsiveness and reliability. The project demonstrated innovative application of embedded systems and control engineering principles."
+        },
+        {
+          "project_name": "ATM Machine with RFID Authentication",
+          "role": "Electrical Engineering Student",
+          "duration": "4 months",
+          "technologies": [
+            "RFID",
+            "Arduino IDE",
+            "Proteus",
+            "Embedded Systems"
+          ],
+          "description": "Developed a prototype ATM machine utilizing RFID technology for secure user authentication. Designed and implemented the hardware interface using Arduino microcontrollers and simulated circuit behavior in Proteus. Programmed the system to process transactions and validate user credentials through RFID tags. The project showcased skills in embedded programming, hardware integration, and security-focused design."
+        },
+        {
+          "project_name": "Industrial Equipment Calibration and Testing",
+          "role": "Engineer Intern",
+          "duration": "1 month",
+          "technologies": [
+            "IEEE Standards",
+            "Cable Testing Equipment",
+            "Metrology Tools"
+          ],
+          "description": "Performed calibration and testing of industrial electrical equipment in accordance with IEEE standards during internship at PCSIR. Applied scientific metrology techniques to ensure accurate measurements of time, frequency, and electrical parameters. Conducted cable testing before and after compression using industrial testing protocols. Gained practical experience in precision measurement, quality assurance, and compliance with industry standards."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Shoaib Ameen",
+      "email": "shoaibameen007@gmail.com",
+      "phone": "+92-334-3237007",
+      "location": "Lahore, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "Zameen.com",
+      "experience_years": 12,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Bahauddin Zakariya University, Multan"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Client Relationship Management",
+        "Business Development",
+        "Sales Strategy",
+        "Financial Analysis",
+        "Market Research",
+        "Account Management",
+        "Revenue Tracking",
+        "Invoice Processing",
+        "Budget Administration",
+        "Tax Auditing",
+        "Report Preparation",
+        "Customer Satisfaction Improvement",
+        "After-sales Support",
+        "Team Collaboration"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Customer Relationship and Sales Growth Initiative",
+          "role": "Project Manager",
+          "duration": "3 years",
+          "technologies": [
+            "CRM Systems",
+            "Sales Tracking Tools",
+            "Microsoft Excel"
+          ],
+          "description": "Led initiatives to build and maintain strong customer relationships while promoting Zameen.com's products and services. Managed sales records, revenue tracking, and invoicing processes, ensuring accurate documentation and timely after-sales support. Collaborated with cross-functional teams to enhance customer satisfaction and drive business growth, resulting in increased client retention and revenue expansion."
+        },
+        {
+          "project_name": "Financial Growth and Market Expansion Strategy",
+          "role": "Relationship Manager",
+          "duration": "1 year",
+          "technologies": [
+            "Market Research Tools",
+            "CRM Systems",
+            "Microsoft Office Suite"
+          ],
+          "description": "Developed and executed growth strategies for Askari Bank Ltd. with a focus on financial gain and customer satisfaction. Conducted market research to identify new opportunities, arranged business meetings with prospective clients, and fostered strong relationships to expand the bank's market presence. Achieved measurable improvements in client acquisition and satisfaction scores."
+        },
+        {
+          "project_name": "Market Research and Client Acquisition Program",
+          "role": "Relationship Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "CRM Systems",
+            "Microsoft Excel",
+            "Sales Reporting Tools"
+          ],
+          "description": "Managed client relationships and conducted comprehensive market research for Faysal Bank Ltd. to identify new customer needs and market opportunities. Promoted banking products and services, provided after-sales support, and maintained high levels of customer engagement. Contributed to significant growth in customer base and improved service delivery metrics."
+        }
+      ]
+    },
+    {
+      "name": "Ali Raza Bajwa",
+      "email": "bajwa101@gmail.com",
+      "phone": "+92-320-5622861",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Officer",
+      "current_company": "HBL",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Allama Iqbal Open University"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Customer Service",
+        "Sales Management",
+        "Client Relationship Management",
+        "Account Management",
+        "Lead Generation",
+        "Negotiation",
+        "Communication Skills",
+        "Problem Solving",
+        "Customer Retention"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Corporate Client Acquisition and Relationship Management",
+          "role": "Business Development Officer",
+          "duration": "1 year",
+          "technologies": [
+            "Sales Management",
+            "CRM Tools",
+            "Negotiation"
+          ],
+          "description": "As a Business Development Officer at HBL, Ali was responsible for identifying and acquiring new corporate clients, managing existing accounts, and ensuring customer satisfaction. He developed and executed sales strategies to meet revenue targets, conducted market research to identify opportunities, and maintained strong client relationships. His efforts contributed to increased client retention and growth in the customer base."
+        },
+        {
+          "project_name": "Customer Support and Service Optimization",
+          "role": "Customer Executive",
+          "duration": "1.5 years",
+          "technologies": [
+            "Customer Service Tools",
+            "Communication Skills",
+            "Problem Solving"
+          ],
+          "description": "In his role as Customer Executive at Ufone, Ali provided high-quality customer support, resolved inquiries efficiently, and ensured a positive customer experience. He handled service requests, complaints, and account management tasks, consistently meeting service level agreements. His proactive approach improved customer satisfaction scores and reduced complaint resolution times."
+        },
+        {
+          "project_name": "Retail Banking Sales and Client Engagement",
+          "role": "Business Development Officer",
+          "duration": "2 years 5 months",
+          "technologies": [
+            "Sales Management",
+            "Client Relationship Management",
+            "Lead Generation"
+          ],
+          "description": "Since August 2021, Ali has been working as a Business Development Officer at HBL, focusing on retail banking sales and client engagement. He develops tailored financial solutions for clients, promotes banking products, and builds long-term relationships to drive business growth. His role involves meeting sales targets, conducting client meetings, and ensuring high levels of customer satisfaction."
+        }
+      ]
+    }
+  ]
+}

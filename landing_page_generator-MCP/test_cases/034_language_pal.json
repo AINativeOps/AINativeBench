@@ -1,0 +1,16 @@
+{
+  "name": "language_pal",
+  "description": "Spaced‑repetition vocabulary coach",
+  "category": "education",
+  "idea": "Daily cards adapt to mastery level. Audio from native speakers improves recall. Streaks and goals keep you motivated.",
+  "key_features": [
+    "srs learning",
+    "native audio",
+    "streaks",
+    "goals",
+    "offline decks",
+    "examples",
+    "review notifications",
+    "progress charts"
+  ]
+}

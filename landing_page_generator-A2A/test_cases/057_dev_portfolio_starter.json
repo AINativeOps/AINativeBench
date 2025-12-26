@@ -1,0 +1,16 @@
+{
+  "name": "dev_portfolio_starter",
+  "description": "Minimal starter for developer portfolio",
+  "category": "portfolio_tools",
+  "idea": "Showcase projects, blog, and talks with tags. Accessible theme with MDX content. Deploy in minutes on static hosts.",
+  "key_features": [
+    "project grid",
+    "blog mdx",
+    "a11y theme",
+    "search",
+    "rss",
+    "dark mode",
+    "contact form",
+    "analytics hooks"
+  ]
+}

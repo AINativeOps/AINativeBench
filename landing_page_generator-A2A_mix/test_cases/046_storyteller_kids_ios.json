@@ -1,0 +1,16 @@
+{
+  "name": "storyteller_kids_ios",
+  "description": "Interactive story maker for kids",
+  "category": "ios_education",
+  "idea": "Drag‑drop scenes, characters, and narration. Reading mode highlights words as they speak. Grown‑ups track progress.",
+  "key_features": [
+    "drag‑drop scenes",
+    "voice narration",
+    "word highlighting",
+    "stickers",
+    "safe sharing",
+    "parent dashboard",
+    "offline packs",
+    "accessibility"
+  ]
+}

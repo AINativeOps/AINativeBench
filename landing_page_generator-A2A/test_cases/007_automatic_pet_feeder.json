@@ -1,0 +1,16 @@
+{
+  "name": "automatic_pet_feeder",
+  "description": "App‑controlled feeder with flexible schedules",
+  "category": "pet_supplies",
+  "idea": "Deliver precise meal portions while you’re away. Low‑food sensor and jam‑resistant chute improve reliability. Desiccant keeps kibble fresh.",
+  "key_features": [
+    "app schedules",
+    "portion control",
+    "low‑food alert",
+    "anti‑jam chute",
+    "battery backup",
+    "stainless bowl",
+    "voice recording",
+    "desiccant pack"
+  ]
+}

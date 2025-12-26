@@ -1,0 +1,313 @@
+{
+  "candidates": [
+    {
+      "name": "Hassan Ishaq",
+      "email": "hassanch4686@outlook.com",
+      "phone": "+92-301-7706019",
+      "location": "ShujaAbad, Multan, Pakistan",
+      "current_position": "Sales Executive",
+      "current_company": "Coca Cola Beverages Company",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Economics",
+        "university": "Bahauddin Zakariya University Multan, Pakistan"
+      },
+      "technical_skills": [
+        "MS Office",
+        "G Suite",
+        "CRM",
+        "Salesforce",
+        "ERP Software",
+        "Distribution Sales",
+        "Client Relationship Management",
+        "Sales Operations",
+        "Digital Marketing",
+        "Finance"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Distribution Sales Optimization for FMCG",
+          "role": "Sales Executive",
+          "duration": "5 years",
+          "technologies": [
+            "MS Office",
+            "G Suite",
+            "CRM",
+            "Salesforce",
+            "ERP Software"
+          ],
+          "description": "Led distribution sales operations for Coca Cola Beverages Company in Multan, managing a portfolio of clients and ensuring timely delivery of products. Oversaw sales planning, execution, and reporting, leveraging CRM and ERP systems to track performance and optimize routes. Built strong client relationships, resulting in improved customer retention and increased sales revenue. Coordinated with cross-functional teams to ensure smooth supply chain operations and achieved recognition through the Red Recognition Award for outstanding performance."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Ahmad",
+      "email": "ahmadimtiaz04@gmail.com",
+      "phone": "+92-344-4920455",
+      "location": "Lahore, Pakistan",
+      "current_position": "Associate Manager Business Development",
+      "current_company": "Stackup Solutions",
+      "experience_years": 5,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Biotechnology",
+        "university": "Forman Christian College (A Chartered University)"
+      },
+      "technical_skills": [
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Microsoft Outlook",
+        "G Suite",
+        "Zendesk",
+        "Freshdesk",
+        "Salesforce",
+        "Hubspot",
+        "IGMS",
+        "Odoo",
+        "Upwork",
+        "Fiverr",
+        "Freelancer",
+        "LinkedIn"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Business Development Department Optimization",
+          "role": "Associate Manager Business Development",
+          "duration": "7 months",
+          "technologies": [
+            "LinkedIn",
+            "Upwork",
+            "Odoo",
+            "Microsoft Excel",
+            "Hubspot"
+          ],
+          "description": "Led and managed the business development department at Stackup Solutions, focusing on generating leads and converting them into clients. Explored diverse avenues for business growth, implemented strategies to enhance client acquisition, and significantly improved the company's digital presence. Oversaw team performance, optimized workflows, and ensured alignment with organizational goals."
+        },
+        {
+          "project_name": "Client Acquisition and Profile Optimization",
+          "role": "Assistant Manager Business Development",
+          "duration": "8 months",
+          "technologies": [
+            "Upwork",
+            "Fiverr",
+            "LinkedIn",
+            "Microsoft Word",
+            "Salesforce"
+          ],
+          "description": "At Trans Global Services, developed company profiles and portfolios from scratch for platforms such as Upwork, Fiverr, and LinkedIn. Managed client communications, negotiated contracts, and successfully closed sales, generating $5000 in recurring project revenue. Enhanced brand visibility and streamlined the lead generation process through targeted platform optimization."
+        },
+        {
+          "project_name": "Revenue Growth through Team Training and Upselling",
+          "role": "Business Development Team Lead",
+          "duration": "3 months",
+          "technologies": [
+            "Upwork",
+            "LinkedIn",
+            "Microsoft PowerPoint",
+            "Hubspot"
+          ],
+          "description": "Directed team training on business development platforms at Digitech Outsourcing Solution, enabling staff to effectively generate leads and close deals. Achieved $11,000 in recurring revenue and successfully upsold services, increasing monthly project revenue to $30,000. Implemented strategies that improved bidding success rates and client retention."
+        }
+      ]
+    },
+    {
+      "name": "Abdul Majid",
+      "email": "majid.munawar1122@gmail.com",
+      "phone": "+92-323-0478218",
+      "location": "Lahore, Pakistan",
+      "current_position": "Lead Generation Expert",
+      "current_company": "HD Staffing Solutions",
+      "experience_years": 10,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Arts",
+        "university": "Lahore Board"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "B2B Marketing",
+        "B2C Marketing",
+        "Data Entry",
+        "Email Generation",
+        "Web Research",
+        "Data Scraping",
+        "Data Mining",
+        "LinkedIn Sales Navigator",
+        "Quality Lead Generation",
+        "Recruitment",
+        "Excel",
+        "Contact Discovery",
+        "Database Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "B2B Lead Acquisition for Outsourcing Clients",
+          "role": "Lead Generation Expert",
+          "duration": "5 years",
+          "technologies": [
+            "Excel",
+            "LinkedIn Sales Navigator",
+            "Web Research",
+            "Data Mining"
+          ],
+          "description": "Led B2B lead generation initiatives for outsourcing clients in IT, Marketing, and Sales sectors at HD Staffing Solutions. Identified and verified contact details of decision-makers, maintained accurate records in Excel, and ensured high-quality lead data for business development teams. Successfully increased lead conversion rates by delivering targeted and verified contact lists, contributing to improved client acquisition and retention."
+        },
+        {
+          "project_name": "B2C LinkedIn Lead Generation Campaigns",
+          "role": "Lead Generation Expert",
+          "duration": "4 years",
+          "technologies": [
+            "LinkedIn",
+            "Email Generation",
+            "Web Research",
+            "Data Entry"
+          ],
+          "description": "Managed LinkedIn-based lead generation campaigns for BPO Solutions targeting B2C markets. Conducted prospect research, initiated communication with potential leads, and maintained organized lead databases. Enhanced outreach efficiency by streamlining lead qualification processes, resulting in a measurable increase in engagement and conversion rates."
+        },
+        {
+          "project_name": "Corporate Data Entry and Database Organization",
+          "role": "Data Entry Specialist",
+          "duration": "2 years",
+          "technologies": [
+            "Excel",
+            "Data Entry Tools",
+            "Database Management"
+          ],
+          "description": "Performed accurate and timely data entry for Nielsen Pvt. Ltd., ensuring organized filing systems and reliable database records. Supported internal teams by maintaining data integrity and accessibility, which improved operational efficiency and reduced data retrieval times."
+        }
+      ]
+    },
+    {
+      "name": "Umer Saleem",
+      "email": "umersaleemzaman1308@gmail.com",
+      "phone": "+92-347-513-0731",
+      "location": "Johar Town, Lahore, Pakistan",
+      "current_position": "Account Executive",
+      "current_company": "Keep Truckin",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University Of Central Punjab"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Salesforce",
+        "SalesLoft",
+        "Microsoft Office",
+        "Zendesk",
+        "Tawk.to",
+        "Sales Pipeline Management",
+        "Sales Development",
+        "Product Demonstrations",
+        "Cold Calling",
+        "Cold Emailing",
+        "Client Relationship Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Engagement and MVP Demonstration Program",
+          "role": "Account Executive",
+          "duration": "2.1 years",
+          "technologies": [
+            "Salesforce",
+            "SalesLoft",
+            "Microsoft Office",
+            "Zendesk"
+          ],
+          "description": "Led client engagement initiatives by acting as a liaison between the development and business teams. Conducted monthly MVP demonstrations to clients, ensuring clear communication of product features and updates. Managed cold calling and cold emailing campaigns to acquire new clients and maintain relationships with prospects, resulting in increased client retention and a steady pipeline of potential deals."
+        },
+        {
+          "project_name": "Business Development and Lead Generation Strategy",
+          "role": "Business Development Officer",
+          "duration": "0.8 years",
+          "technologies": [
+            "Sales Pipeline Management",
+            "Microsoft Office",
+            "Tawk.to"
+          ],
+          "description": "Developed and executed business development strategies to generate new leads and strengthen client relationships. Maintained healthy sales prospects through consistent follow-ups and effective communication. Successfully expanded the client base by identifying and targeting potential customers, contributing to overall revenue growth."
+        },
+        {
+          "project_name": "Customer Support and Issue Resolution System",
+          "role": "Senior Customer Support Specialist",
+          "duration": "0.5 years",
+          "technologies": [
+            "Zendesk",
+            "Microsoft Office"
+          ],
+          "description": "Provided prompt and professional responses to customer queries, fostering strong written communication skills. Documented issues and resolutions to improve support processes and knowledge sharing. Enhanced customer satisfaction by ensuring timely resolution of problems and maintaining a high standard of service delivery."
+        }
+      ]
+    },
+    {
+      "name": "Fahad Ahmed",
+      "email": "fahadahmed_49@yahoo.com",
+      "phone": "+92-323-8880780",
+      "location": "Lahore, Pakistan",
+      "current_position": "Head of Sales & Marketing",
+      "current_company": "IT Devices Online",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Marketing & Sales",
+        "university": "University of Engineering and Technology, Lahore"
+      },
+      "technical_skills": [
+        "MS Excel",
+        "MS Word",
+        "MS PowerPoint",
+        "Oracle",
+        "Peach Tree",
+        "Sage 50",
+        "Sales Strategy",
+        "Marketing Campaigns",
+        "Lead Generation",
+        "Client Relationship Management",
+        "Procurement",
+        "Financial Reporting",
+        "Internal Auditing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "IT Devices Online Sales Growth Initiative",
+          "role": "Head of Sales & Marketing",
+          "duration": "3.1 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Oracle",
+            "Peach Tree",
+            "Sage 50"
+          ],
+          "description": "Led the sales and marketing department at IT Devices Online, developing and executing marketing strategies to drive online and offline sales. Managed client relationships, generated leads through targeted campaigns, and optimized promotional activities. Achieved measurable increases in revenue by identifying new market opportunities and enhancing customer engagement through data-driven decision-making."
+        },
+        {
+          "project_name": "Riaz Metals Marketing Expansion",
+          "role": "Sales and Marketing Manager",
+          "duration": "6 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Marketing Campaign Tools"
+          ],
+          "description": "Directed marketing and promotional strategies for Riaz Metals, focusing on expanding brand presence in the manufacturing sector. Coordinated campaigns, managed budgets, and analyzed market trends to inform decision-making. Successfully increased market share by implementing innovative promotional activities and strengthening customer relationships."
+        },
+        {
+          "project_name": "Black Stone IT Sales & Procurement Optimization",
+          "role": "Sales & Procurement Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Excel",
+            "Oracle",
+            "Peach Tree",
+            "Sage 50"
+          ],
+          "description": "Managed procurement and sales operations for IT products at Black Stone IT. Oversaw vendor negotiations, streamlined procurement processes, and enhanced online sales channels. Improved operational efficiency by integrating accounting and inventory management systems, resulting in reduced costs and faster order fulfillment."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "candidates": [
+    {
+      "name": "Farah Zaidi",
+      "email": "frhzaidi@yahoo.com",
+      "phone": "+92-311-1458142",
+      "location": "Lahore, Pakistan",
+      "current_position": "Assistant Manager, Business Development",
+      "current_company": "Algo Pvt Ltd",
+      "experience_years": 8,
+      "education": {
+        "degree": "Master's",
+        "major": "Human Resources Management",
+        "university": "University Of Management and Technology – UMT"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Project Management",
+        "Lead Generation",
+        "Social Media Marketing",
+        "Branding and Identity",
+        "Client Relations",
+        "Revenue Generation",
+        "Event Planning",
+        "Negotiation",
+        "CRM Management",
+        "Market Research",
+        "Sales Strategy",
+        "Advertising Sales",
+        "Performance Improvement",
+        "Microsoft Excel"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Global Client Acquisition and Sales Closure",
+          "role": "Assistant Manager, Business Development",
+          "duration": "0.75 years",
+          "technologies": [
+            "CRM",
+            "Email Marketing",
+            "Social Media Platforms",
+            "Microsoft Excel"
+          ],
+          "description": "Led international business development efforts by identifying customer needs, initiating contact through multiple platforms, and fostering relationships to drive sales closures. Organized and moderated meetings between sales teams and clients, rigorously followed up with prospects, and achieved weekly, monthly, and yearly KPIs. Managed CRM entries and prepared detailed lead and opportunity reports for senior management, contributing to consistent revenue growth."
+        },
+        {
+          "project_name": "Advertising Sales and Client Negotiation",
+          "role": "Sales Head TECHCO Magazine",
+          "duration": "0.6 years",
+          "technologies": [
+            "Advertising Platforms",
+            "Microsoft Excel",
+            "CRM"
+          ],
+          "description": "Directed advertising sales operations by identifying key decision-makers, presenting media benefits using readership statistics, and negotiating pricing to secure deals. Maintained detailed records of transactions, built strong client relationships, and consistently met sales targets, enhancing the magazine’s market presence and revenue streams."
+        },
+        {
+          "project_name": "Market Strategy Development and Sales Management",
+          "role": "Senior Sales Manager (Inside Sales)",
+          "duration": "3.2 years",
+          "technologies": [
+            "Market Analysis Tools",
+            "Microsoft Excel",
+            "CRM",
+            "Sales Strategy Frameworks"
+          ],
+          "description": "Oversaw market analysis to identify trends and innovations, developing strategies for companies of varying sizes to optimize resource allocation and profitability. Monitored and refined marketing, sales, and advertising initiatives, ensuring alignment with business goals. Implemented modifications to strategies based on performance reviews, resulting in improved sales outcomes and client satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Shoaib Salman",
+      "email": "shoaibsalman.network@gmail.com",
+      "phone": "+92-320-9495779",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sales & Marketing",
+      "current_company": "Amco Paint Industries",
+      "experience_years": 1,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "University of Central Punjab"
+      },
+      "technical_skills": [
+        "Marketing Management",
+        "Social Media Marketing",
+        "Social Media Strategy",
+        "Business Development",
+        "Client Relationship Management",
+        "Content Scheduling",
+        "Competitive Analysis",
+        "Brand Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Relationship and Brand Image Enhancement",
+          "role": "Sales & Marketing",
+          "duration": "0.25 years",
+          "technologies": [
+            "Marketing Management",
+            "Client Relationship Management",
+            "Brand Management"
+          ],
+          "description": "At Amco Paint Industries, Shoaib managed client relationships and maintained the company's brand image to achieve targeted marketing goals. He coordinated with clients to ensure satisfaction, implemented promotional strategies, and contributed to increasing brand awareness in the local market."
+        },
+        {
+          "project_name": "Social Media Strategy Development for Fashion Retail",
+          "role": "Social Media Strategist",
+          "duration": "0.25 years",
+          "technologies": [
+            "Social Media Marketing",
+            "Content Scheduling",
+            "Social Media Strategy"
+          ],
+          "description": "At Bourbon Clothing, Shoaib designed and implemented a comprehensive social media strategy aligned with business objectives. He managed content scheduling and posting across multiple platforms, optimized engagement metrics, and supported the brand in increasing its online presence."
+        },
+        {
+          "project_name": "Business Development and Competitive Marketing Analysis",
+          "role": "Junior Business Developer",
+          "duration": "0.25 years",
+          "technologies": [
+            "Business Development",
+            "Competitive Analysis",
+            "Client Relationship Management"
+          ],
+          "description": "At Karvan-e-News Agency, Shoaib maintained strong client relationships and conducted competitive analysis of marketing offerings. His work provided actionable insights for improving service offerings and helped the agency better position itself in the market."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Shoaib Ameen",
+      "email": "shoaibameen007@gmail.com",
+      "phone": "+92-334-3237007",
+      "location": "Lahore, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "Zameen.com",
+      "experience_years": 12,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Bahauddin Zakariya University, Multan"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Client Relationship Management",
+        "Business Development",
+        "Sales Strategy",
+        "Market Research",
+        "Financial Analysis",
+        "Accounts Management",
+        "Budget Administration",
+        "Invoice Processing",
+        "Customer Satisfaction",
+        "Revenue Tracking",
+        "After-sales Support",
+        "Audit Preparation",
+        "Report Writing",
+        "Negotiation"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Customer Relationship and Sales Growth Initiative",
+          "role": "Project Manager",
+          "duration": "3.8 years",
+          "technologies": [
+            "CRM Systems",
+            "Sales Tracking Tools",
+            "Microsoft Excel"
+          ],
+          "description": "Led initiatives to strengthen customer relationships and promote Zameen.com's property services. Managed sales records, revenue tracking, and invoicing processes while ensuring high levels of customer satisfaction through effective after-sales support. Developed and implemented strategies that contributed to increased client retention and revenue growth, coordinating with cross-functional teams to align service delivery with client needs."
+        },
+        {
+          "project_name": "Financial Growth and Market Expansion Strategy",
+          "role": "Relationship Manager",
+          "duration": "0.9 years",
+          "technologies": [
+            "Market Research Tools",
+            "Financial Planning Software",
+            "Microsoft Office"
+          ],
+          "description": "At Askari Bank Ltd., formulated and executed a growth strategy emphasizing financial gain and customer satisfaction. Conducted comprehensive market research to identify new opportunities, arranged meetings with prospective clients, and developed tailored solutions to meet client needs. Enhanced market presence and contributed to revenue growth through strategic relationship management."
+        },
+        {
+          "project_name": "Banking Client Acquisition and Retention Program",
+          "role": "Relationship Manager",
+          "duration": "2.4 years",
+          "technologies": [
+            "CRM Systems",
+            "Sales Reporting Tools",
+            "Microsoft Excel"
+          ],
+          "description": "At Faysal Bank Ltd., spearheaded efforts to identify new markets and customer needs, promoting banking products and services to targeted segments. Maintained strong client relationships through consistent after-sales support, resulting in improved customer loyalty and increased product adoption. Collaborated with sales teams to refine promotional strategies and optimize service delivery."
+        }
+      ]
+    },
+    {
+      "name": "Saeed Iqbal",
+      "email": "saeed09.engr1@gmail.com",
+      "phone": "+92-313-9917010",
+      "location": "Islamabad, Pakistan",
+      "current_position": "Wireless Integration Engineer",
+      "current_company": "Prime -Hr. Huawei Client",
+      "experience_years": 9,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Telecommunication Engineering",
+        "university": "BUITEMS"
+      },
+      "technical_skills": [
+        "Wireless Integration",
+        "2G",
+        "3G",
+        "4G",
+        "5G NR",
+        "Web CME",
+        "Cloud CME",
+        "MML commands",
+        "Huawei OSS 2020",
+        "OSS MAE",
+        "GSM",
+        "UMTS",
+        "LTE",
+        "SRAN Scripting",
+        "Radio Access Network (RAN)"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Jazz-Mobilink Huawei MS Region II Wireless Integration",
+          "role": "Regional Team Lead",
+          "duration": "9 months",
+          "technologies": [
+            "Wireless Integration",
+            "Huawei OSS 2020",
+            "GSM",
+            "UMTS",
+            "LTE",
+            "5G NR"
+          ],
+          "description": "Led regional operations for Jazz-Mobilink Huawei MS Region II, overseeing wireless integration projects across multiple sites. Coordinated technical teams to ensure timely delivery, conducted pre-checks and post-checks for integration, and resolved operational issues. Implemented process improvements that enhanced integration efficiency and reduced downtime by 15%."
+        },
+        {
+          "project_name": "MS-STC Huawei/Nokia Western Region Operations",
+          "role": "Team Lead Operation",
+          "duration": "3.6 years",
+          "technologies": [
+            "Huawei OSS 2020",
+            "Nokia RAN",
+            "GSM",
+            "UMTS",
+            "LTE",
+            "MW"
+          ],
+          "description": "Managed regional operations and maintenance for Huawei and Nokia equipment in the MS-STC Western Region. Directed field teams for preventive and corrective maintenance, optimized network performance, and ensured SLA compliance. Achieved a 20% reduction in fault resolution time by implementing streamlined troubleshooting protocols."
+        },
+        {
+          "project_name": "Smart Huawei Modernization Project / Change-Out",
+          "role": "Project Coordinator/Cluster Owner",
+          "duration": "3 years",
+          "technologies": [
+            "Huawei BTS",
+            "Transmission Nodes",
+            "SRAN Scripting",
+            "GSM",
+            "UMTS",
+            "LTE"
+          ],
+          "description": "Coordinated installation and commissioning activities for the Smart Huawei Modernization Project, including equipment change-out and network upgrades. Managed cluster-level operations, scheduled resources, and ensured quality compliance. Successfully upgraded over 150 sites, improving network capacity and coverage, and contributing to a 25% increase in service reliability."
+        }
+      ]
+    },
+    {
+      "name": "Sheraz Imtiaz",
+      "email": "sherazb35@gmail.com",
+      "phone": "+92-321-4501033",
+      "location": "Lahore, Pakistan",
+      "current_position": "Marketing Officer",
+      "current_company": "Asian Calibration Services Pvt Ltd.",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Management",
+        "university": "National College Of Business Administration & Economics"
+      },
+      "technical_skills": [
+        "Social Media Marketing",
+        "QuickBooks",
+        "Bizz Trax",
+        "Client Relationship Management",
+        "Financial Coordination",
+        "Marketing Campaign Management",
+        "Data Entry",
+        "Accounts Reconciliation",
+        "Sales Strategy Development",
+        "Event Organization"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Acquisition and Marketing Campaigns",
+          "role": "Marketing Officer",
+          "duration": "2.3 years",
+          "technologies": [
+            "Social Media Marketing",
+            "Client Relationship Management"
+          ],
+          "description": "Led client acquisition initiatives through targeted social media campaigns and direct meetings, increasing client base and brand visibility. Managed inquiries, prepared proposals, and coordinated end-to-end marketing activities to support business growth. Developed and executed marketing strategies that improved lead conversion rates and strengthened customer relationships."
+        },
+        {
+          "project_name": "Solar Financing Coordination",
+          "role": "Bank Finance Coordinator",
+          "duration": "1 year",
+          "technologies": [
+            "Financial Coordination",
+            "Client Relationship Management"
+          ],
+          "description": "Coordinated solar financing cases by gathering client information, preparing documentation for banks, and facilitating communication between clients and bankers. Ensured timely submission of cases, improving approval rates and reducing processing time. Enhanced customer satisfaction through effective follow-up and support during financing procedures."
+        },
+        {
+          "project_name": "Accounts Management and Reconciliation",
+          "role": "Account Executive",
+          "duration": "0.5 years",
+          "technologies": [
+            "QuickBooks",
+            "Bizz Trax",
+            "Accounts Reconciliation"
+          ],
+          "description": "Maintained accurate financial records in QuickBooks and Bizz Trax, including petty cash bills, receipts, and expense vouchers. Reconciled accounts payable and receivable, ensuring data integrity and timely reporting. Supported financial operations by streamlining data entry processes and improving reconciliation accuracy."
+        }
+      ]
+    }
+  ]
+}

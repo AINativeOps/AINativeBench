@@ -1,0 +1,341 @@
+{
+  "candidates": [
+    {
+      "name": "Hashaam Jamal",
+      "email": "hashaam.butt24@gmail.com",
+      "phone": "+92-302-5464456",
+      "location": "Lahore, Pakistan",
+      "current_position": "Area Sales Manager",
+      "current_company": "Healthwire PVT LTD",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration (Sales and Marketing)",
+        "university": "Superior University Lahore"
+      },
+      "technical_skills": [
+        "Sales Management",
+        "Market Development",
+        "Team Leadership",
+        "Client Relationship Management",
+        "Territory Management",
+        "Strategic Planning",
+        "Performance Analysis",
+        "Customer Acquisition",
+        "Account Management",
+        "Negotiation",
+        "Business Development",
+        "Market Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Regional Market Expansion Strategy",
+          "role": "Area Sales Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Sales Management",
+            "Market Development",
+            "Team Leadership",
+            "Performance Analysis"
+          ],
+          "description": "Led the regional sales operations for Healthwire PVT LTD across Lahore and Karachi from January 2021 to present. Developed and executed market expansion strategies that increased regional market share by over 20%. Managed and mentored a team of sales executives, ensuring consistent achievement of monthly and quarterly targets. Implemented performance tracking systems to optimize team productivity and customer engagement."
+        },
+        {
+          "project_name": "Customer Retention and Growth Initiative",
+          "role": "Area Sales Executive",
+          "duration": "1 year",
+          "technologies": [
+            "Client Relationship Management",
+            "Account Management",
+            "Negotiation",
+            "Business Development"
+          ],
+          "description": "As Area Sales Executive at Healthwire PVT LTD in Gujranwala, maintained strong relationships with existing clients while actively pursuing new business opportunities. Executed targeted sales strategies that resulted in a 15% increase in customer retention rates. Collaborated with marketing teams to align promotional activities with sales objectives, ensuring consistent brand messaging and customer satisfaction."
+        },
+        {
+          "project_name": "Territory Sales Optimization",
+          "role": "Territory Sales Manager",
+          "duration": "1.5 years",
+          "technologies": [
+            "Territory Management",
+            "Strategic Planning",
+            "Market Analysis",
+            "Business Development"
+          ],
+          "description": "Managed sales operations for Oliver Skin Science in Gujranwala, overseeing client accounts and implementing territory-specific sales strategies. Increased territory sales revenue by 18% through targeted market analysis and strategic client acquisition. Coordinated with cross-functional teams to ensure timely delivery of products and services, enhancing customer satisfaction and loyalty."
+        }
+      ]
+    },
+    {
+      "name": "Farah Zaidi",
+      "email": "frhzaidi@yahoo.com",
+      "phone": "+92-311-1458142",
+      "location": "Lahore, Pakistan",
+      "current_position": "Assistant Manager, Business Development",
+      "current_company": "Algo Pvt Ltd",
+      "experience_years": 9,
+      "education": {
+        "degree": "Master's",
+        "major": "Human Resources Management",
+        "university": "University of Management and Technology"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Project Management",
+        "Lead Generation",
+        "Social Media Marketing",
+        "Branding and Identity",
+        "Client Relations",
+        "Revenue Generation",
+        "Event Planning",
+        "Negotiation",
+        "CRM",
+        "Market Research",
+        "Sales Strategy",
+        "Advertising Sales",
+        "Performance Improvement",
+        "Microsoft Excel"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Global Client Acquisition and Sales Growth",
+          "role": "Assistant Manager, Business Development",
+          "duration": "0.75 years",
+          "technologies": [
+            "CRM",
+            "Email Marketing",
+            "Business Platforms",
+            "Microsoft Office"
+          ],
+          "description": "Led global client acquisition efforts by analyzing customer needs, initiating contact through business platforms, email, and social media, and building strong business relationships. Organized and moderated meetings between sales/pre-sales teams and clients, ensuring consistent follow-up until deal closure. Achieved weekly and monthly KPIs for qualified leads, generated detailed leads/opportunity reports for management, and met annual sales closure targets. Utilized CRM systems to track and manage prospects, contributing to sustained revenue growth."
+        },
+        {
+          "project_name": "Advertising Sales and Client Negotiations",
+          "role": "Sales Head TECHCO Magazine",
+          "duration": "0.6 years",
+          "technologies": [
+            "Advertising Platforms",
+            "Negotiation Tools",
+            "Microsoft Office"
+          ],
+          "description": "Directed advertising sales operations by identifying decision-makers within target organizations, presenting compelling media benefits supported by readership/viewership statistics, and negotiating pricing to secure deals. Managed the full sales cycle from prospecting to closing, ensuring accurate recording of transaction details. Strengthened client relationships and consistently met sales targets, contributing to increased advertising revenue for the publication."
+        },
+        {
+          "project_name": "Market Strategy Development and Sales Management",
+          "role": "Senior Sales Manager (Inside Sales)",
+          "duration": "3.2 years",
+          "technologies": [
+            "Market Analysis Tools",
+            "Sales Strategy Frameworks",
+            "Microsoft Excel"
+          ],
+          "description": "Oversaw market analysis to identify trends and innovations, enabling clients to adapt strategies for improved profitability. Developed and implemented tailored marketing, sales, and advertising strategies for companies of varying sizes. Monitored and evaluated the effectiveness of initiatives, recommending modifications to optimize results. Collaborated with cross-functional teams to ensure alignment with client objectives, resulting in enhanced client satisfaction and revenue growth."
+        }
+      ]
+    },
+    {
+      "name": "Umer Saleem",
+      "email": "umersaleemzaman1308@gmail.com",
+      "phone": "+92-347-513-0731",
+      "location": "Johar Town, Lahore, Pakistan",
+      "current_position": "Account Executive",
+      "current_company": "Keep Truckin",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "University Of Central Punjab"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Salesforce",
+        "SalesLoft",
+        "Microsoft Office",
+        "Zendesk",
+        "Tawk.to",
+        "Sales Pipeline Management",
+        "Sales Development",
+        "Product Demonstrations",
+        "Cold Calling",
+        "Cold Emailing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Engagement and Sales Pipeline Expansion",
+          "role": "Account Executive",
+          "duration": "2.25 years",
+          "technologies": [
+            "Salesforce",
+            "SalesLoft",
+            "Microsoft Office",
+            "Zendesk",
+            "Tawk.to"
+          ],
+          "description": "As an Account Executive at Keep Truckin, Umer acted as a liaison between the development and business teams, ensuring seamless communication with clients. He conducted monthly MVP demonstrations, managed cold calling and emailing campaigns, and nurtured relationships with prospects to expand the sales pipeline. His efforts contributed to consistent lead generation and improved client retention through proactive engagement and follow-up strategies."
+        },
+        {
+          "project_name": "Business Development and Lead Generation",
+          "role": "Business Development Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Salesforce",
+            "Microsoft Office",
+            "Sales Pipeline Management"
+          ],
+          "description": "At Viral Square, Umer was responsible for identifying and pursuing new business opportunities. He generated leads through targeted outreach, maintained strong relationships with prospects, and collaborated with internal teams to align client needs with service offerings. His work resulted in a steady influx of qualified leads and enhanced client satisfaction."
+        },
+        {
+          "project_name": "Customer Support Process Optimization",
+          "role": "Senior Customer Support Specialist",
+          "duration": "0.5 years",
+          "technologies": [
+            "Zendesk",
+            "Microsoft Office"
+          ],
+          "description": "During his tenure at Hired Support, Umer provided prompt and effective responses to customer inquiries, documented issues and resolutions, and fostered strong written communication skills. His contributions helped streamline support processes, reduce response times, and improve overall customer satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Umar Khalid",
+      "email": "0303umar@gmail.com",
+      "phone": "+92-303-4003301",
+      "location": "Bahawalnagar, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Innovage.io",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration (Marketing)",
+        "university": "Namal University, Mianwali"
+      },
+      "technical_skills": [
+        "MS Word",
+        "MS Excel",
+        "MS PowerPoint",
+        "MS Project Management",
+        "Tableau",
+        "Lead Generation",
+        "Cold Calling",
+        "Email Marketing",
+        "Sales Prospecting",
+        "Market Research"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Sales Lead Generation and Business Development",
+          "role": "Business Development Executive",
+          "duration": "1.5 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Tableau",
+            "Email Marketing Tools"
+          ],
+          "description": "At Innovage.io, Muhammad Umar Khalid spearheaded efforts to identify and qualify new sales leads through networking and online research. He executed targeted cold calls and email campaigns to build and maintain strong relationships with partners. Represented the company at industry events, conferences, and meetings to expand the business network. His work directly contributed to expanding the client base and increasing sales opportunities by leveraging data-driven insights and effective communication strategies."
+        },
+        {
+          "project_name": "HR Recruitment Process Optimization",
+          "role": "HR Intern",
+          "duration": "0.25 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Applicant Tracking Systems"
+          ],
+          "description": "During his internship at GaoTek, Inc., Umar managed end-to-end recruitment processes for various company profiles. This included drafting job postings, screening candidates, coordinating interviews, and liaising with hiring managers. He streamlined communication between candidates and departments, ensuring a smooth hiring process and reducing time-to-fill for open positions."
+        },
+        {
+          "project_name": "Marketing Strategy Support for Beverage Products",
+          "role": "Sales & Marketing Intern",
+          "duration": "0.08 years",
+          "technologies": [
+            "MS PowerPoint",
+            "MS Excel"
+          ],
+          "description": "At The Coca Cola Company, Umar contributed to the development of marketing strategies by providing research, ideas, and market insights. Assisted in detailing, designing, and implementing marketing plans for various products, supporting the sales team in achieving promotional objectives and enhancing brand visibility in targeted markets."
+        }
+      ]
+    },
+    {
+      "name": "Zeshan Ashraf",
+      "email": "zeshanashraf829@gmail.com",
+      "phone": "+92-300-9671829",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sr. Software Engineer (Android)",
+      "current_company": "ArhamSoft",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "The University of Lahore"
+      },
+      "technical_skills": [
+        "Android Development",
+        "Java",
+        "Kotlin",
+        "MVC",
+        "MVVM",
+        "Clean Architecture",
+        "Android Jetpack",
+        "Dependency Injection",
+        "Firebase",
+        "Google Maps",
+        "MapBox",
+        "Payment Gateways",
+        "ML Kit",
+        "TensorFlow",
+        "Retrofit",
+        "SQLite",
+        "ROOM"
+      ],
+      "project_experience": [
+        {
+          "project_name": "CRM Applications Management for UK Client",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "2.5 years",
+          "technologies": [
+            "Android",
+            "Kotlin",
+            "Retrofit",
+            "MVVM",
+            "Multi Language",
+            "Graphs"
+          ],
+          "description": "Led the development, modification, and upgrade of multiple CRM-based Android applications for a UK-based client. Managed the full application lifecycle, ensuring smooth operation and timely feature delivery. Implemented multi-language support, dynamic UI components, and data visualization features. Collaborated closely with stakeholders to align technical solutions with business needs, resulting in improved application performance and user satisfaction."
+        },
+        {
+          "project_name": "Custom Android Applications Development",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "3.75 years",
+          "technologies": [
+            "Android",
+            "Java",
+            "MVC",
+            "MVVM",
+            "Firebase",
+            "Google Maps",
+            "Payment Integration",
+            "Socket.IO"
+          ],
+          "description": "Designed and developed a wide range of Android applications across e-commerce, banking, and utility domains. Responsibilities included API integration, UI/UX development, payment gateway integration, and real-time data handling. Delivered projects such as MYTM, Dubai Islamic Bank dummy app, and various municipal management systems, achieving high client satisfaction and meeting tight deadlines."
+        },
+        {
+          "project_name": "Attendance and Complaint Management Systems",
+          "role": "Sr. Software Engineer (Android)",
+          "duration": "1 year",
+          "technologies": [
+            "Android",
+            "Java",
+            "MVVM",
+            "SQLite",
+            "OpenCV",
+            "ML Kit",
+            "Google Maps"
+          ],
+          "description": "Developed and deployed mobile solutions for attendance tracking and complaint management for municipal boards. Integrated machine learning features for image recognition and translation, implemented offline data storage with SQLite, and enhanced mapping capabilities using Google Maps. These solutions improved operational efficiency and data accuracy for field supervisors and administrative staff."
+        }
+      ]
+    }
+  ]
+}

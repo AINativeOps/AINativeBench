@@ -1,0 +1,37 @@
+{
+  "issues": [
+    {
+      "line": 1,
+      "column": 1,
+      "description": "First line in file should be a top level heading",
+      "severity": "error",
+      "rule_id": "MD041",
+      "rule_name": "first-line-heading,first-line-h1"
+    },
+    {
+      "line": 6,
+      "column": 3,
+      "description": "Fenced code blocks should be surrounded by blank lines",
+      "severity": "error",
+      "rule_id": "MD031",
+      "rule_name": "blanks-around-fences"
+    },
+    {
+      "line": 13,
+      "column": 4,
+      "description": "Fenced code blocks should be surrounded by blank lines",
+      "severity": "error",
+      "rule_id": "MD031",
+      "rule_name": "blanks-around-fences"
+    },
+    {
+      "line": 13,
+      "column": 4,
+      "description": "Fenced code blocks should have a language specified",
+      "severity": "error",
+      "rule_id": "MD040",
+      "rule_name": "fenced-code-language"
+    }
+  ],
+  "summary": "Found 4 issues: 1 first-line-heading,first-line-h1, 2 blanks-around-fences, 1 fenced-code-language."
+}

@@ -1,0 +1,16 @@
+{
+  "name": "wellness_breath",
+  "description": "Guided breathing and stress check‑ins",
+  "category": "health_fitness",
+  "idea": "Breath patterns calm your nervous system. Check‑ins track triggers and energy. Integrates with wearables.",
+  "key_features": [
+    "guided patterns",
+    "mood check‑ins",
+    "wearable sync",
+    "reminders",
+    "sleep mode",
+    "insights",
+    "streaks",
+    "privacy"
+  ]
+}

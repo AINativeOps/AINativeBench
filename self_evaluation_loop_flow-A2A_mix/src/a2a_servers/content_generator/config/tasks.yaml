@@ -1,0 +1,30 @@
+write_x_post:
+  description: >
+    Given the topic '{topic}', compose a humorous hot take in the style of Shakespeare. 
+    The tone should be sarcastic and playful. The final short form social media post 
+    must be over 200 characters and not exceed 280 characters, and emojis are strictly forbidden.
+
+    STEP 1 - REQUIRED: First, use the keyword_extractor tool to analyze the topic and extract 
+    key concepts. This will help you identify the most important elements to emphasize in your post.
+
+    The post MUST follow the 1-3-1 rule EXACTLY:
+      1. One bold hook line
+      2. Three separate supporting lines
+      3. One concluding summary line
+    Use line breaks (\n) or Markdown bullet points so each of the five lines is clearly separated.
+
+    Creative insights to consider:
+    {topic_insights}
+
+    Please incorporate the following feedback if present: 
+    {feedback}
+
+    IMPORTANT: Before finalizing, use the available tools to verify quality:
+    - character_counter_tool: Verify character count (200-280)
+    - emoji_detector_tool: Ensure no emojis present
+    - post_structure_validator: Confirm 1-3-1 structure (5 lines)
+    - shakespearean_style_detector: Check for authentic Shakespearean elements
+    - tone_analyzer: Verify sarcastic and playful tone
+  expected_output: >
+    A 5-line Shakespearean hot take (1-3-1), 200-280 characters inclusive, no emoji.
+  agent: shakespearean_bard

@@ -1,0 +1,329 @@
+{
+  "candidates": [
+    {
+      "name": "Muhammad Haseeb Javaid",
+      "email": "haseebj345@gmail.com",
+      "phone": "+92-313-7701944",
+      "location": "Islamabad, Pakistan",
+      "current_position": "AI/ML Engineer",
+      "current_company": "RAPIDEV",
+      "experience_years": 2,
+      "education": {
+        "degree": "Master's",
+        "major": "Data Science",
+        "university": "FAST National University of Computer and Emerging Sciences (NUCES)"
+      },
+      "technical_skills": [
+        "Python",
+        "C++",
+        "R",
+        "Docker",
+        "Machine Learning",
+        "Deep Learning",
+        "Computer Vision",
+        "Image Processing",
+        "NLP",
+        "Flask",
+        "FastAPI",
+        "OpenCV",
+        "Scikit-learn",
+        "TensorFlow",
+        "PyTorch"
+      ],
+      "project_experience": [
+        {
+          "project_name": "AI-Powered Weapon and Object Detection System",
+          "role": "AI/ML Engineer",
+          "duration": "1.8 years",
+          "technologies": [
+            "Python",
+            "FastAPI",
+            "NVIDIA DeepStream",
+            "OpenCV",
+            "TensorFlow",
+            "PyTorch"
+          ],
+          "description": "Led the development and deployment of advanced AI systems for weapon detection, object detection, and facial recognition at RAPIDEV. Designed and implemented end-to-end AI pipelines using FastAPI and NVIDIA DeepStream, ensuring real-time performance and high accuracy. Managed deployment on SMART servers, optimized inference speed, and integrated computer vision models into production environments. Achieved significant improvements in detection accuracy and reduced latency, contributing to enhanced security and operational efficiency."
+        },
+        {
+          "project_name": "Satellite Image Object Detection and Segmentation",
+          "role": "Python Developer",
+          "duration": "0.5 years",
+          "technologies": [
+            "Python",
+            "Segment Anything Model",
+            "OpenCV",
+            "Scikit-learn",
+            "Flask"
+          ],
+          "description": "Developed and implemented image segmentation solutions using the Segment Anything Model for satellite imagery at NESL-IT. Created data annotation tools and APIs for object detection in satellite images, enabling automated analysis and classification. Enhanced data processing workflows, improved segmentation precision, and streamlined annotation processes, resulting in faster turnaround times for geospatial data projects."
+        }
+      ]
+    },
+    {
+      "name": "Sayyed Muhammad Ali Shah",
+      "email": "alishah14619@gmail.com",
+      "phone": "+92-334-4899892",
+      "location": "Jalalpur Sharif, Jhelum, Pakistan",
+      "current_position": "Business Development Banker",
+      "current_company": "Bank Al Habib Ltd",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Commerce",
+        "university": "NCBA&E"
+      },
+      "technical_skills": [
+        "Financial Reporting",
+        "Data Analysis",
+        "Accounting",
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Business Development",
+        "Customer Relationship Management",
+        "Cross Selling",
+        "Remittance Conversion",
+        "Sales Strategy",
+        "Client Acquisition"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Corporate Client Acquisition and Business Growth",
+          "role": "Business Development Banker",
+          "duration": "2 years",
+          "technologies": [
+            "Financial Reporting",
+            "Data Analysis",
+            "Microsoft Excel",
+            "Microsoft Word"
+          ],
+          "description": "Led initiatives to acquire new corporate and retail clients for Bank Al Habib Ltd, focusing on expanding the customer base and increasing deposits. Developed and implemented targeted business development strategies, resulting in significant growth in new account openings. Utilized financial reporting and data analysis to identify potential markets and optimize outreach efforts, contributing to sustained revenue growth."
+        },
+        {
+          "project_name": "Remittance Customer Conversion Program",
+          "role": "Relationship Manager",
+          "duration": "1.5 years",
+          "technologies": [
+            "Customer Relationship Management",
+            "Sales Strategy",
+            "Microsoft Excel",
+            "Microsoft PowerPoint"
+          ],
+          "description": "Managed a program to convert remittance customers into full-service banking clients at MCB Bank Ltd. Built strong relationships with customers, analyzed transaction data to identify conversion opportunities, and implemented tailored solutions. Achieved measurable increases in customer retention and cross-product adoption, enhancing overall branch performance."
+        },
+        {
+          "project_name": "Retail Banking Customer Acquisition and Cross Selling",
+          "role": "Business Development Officer",
+          "duration": "2.2 years",
+          "technologies": [
+            "Business Development",
+            "Cross Selling",
+            "Microsoft Word",
+            "Microsoft Excel"
+          ],
+          "description": "Executed customer acquisition campaigns for BankIslami Pakistan Ltd, targeting retail banking clients. Engaged in cross-selling of banking products to existing customers, increasing product penetration rates. Applied data-driven approaches to identify high-potential leads, resulting in consistent achievement of monthly sales targets and improved customer satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Syed Ali Sher Rizvi",
+      "email": "sahibzadaali666@gmail.com",
+      "phone": "+92-301-5062755",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Manager",
+      "current_company": "Happy Tenant",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Marketing",
+        "university": "National College of Business Administration & Economics"
+      },
+      "technical_skills": [
+        "Data Analysis",
+        "Publication Marketing",
+        "Web-based Advertising",
+        "Social Media Marketing",
+        "Hootsuite",
+        "Post Planner",
+        "Google AdWords",
+        "Buffer",
+        "Digital Advertising",
+        "Marketing Strategy",
+        "Client Relationship Management",
+        "Campaign Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Business Development and Marketing Expansion",
+          "role": "Business Development Manager",
+          "duration": "2.1 years",
+          "technologies": [
+            "Data Analysis",
+            "Social Media Marketing",
+            "Google AdWords",
+            "Hootsuite",
+            "Buffer"
+          ],
+          "description": "Led business development initiatives at Happy Tenant, focusing on client acquisition and retention. Developed and executed marketing strategies that increased customer base and revenue. Managed digital advertising campaigns using Google AdWords and social media platforms, leveraging tools like Hootsuite and Buffer to optimize engagement. Built strong client relationships, attended industry events, and identified new market opportunities, resulting in measurable growth in company profitability."
+        },
+        {
+          "project_name": "Marketing and Communication Management",
+          "role": "Assistant Manager Marketing",
+          "duration": "4.3 years",
+          "technologies": [
+            "Social Media Marketing",
+            "Facebook",
+            "Twitter",
+            "Instagram",
+            "Website Management"
+          ],
+          "description": "Oversaw all marketing and communication functions for Spleen Manufacturing (Pvt) Ltd, providing engineering solutions for light and heavy fabrications. Managed company website, intranet, and internal marketing content. Designed and implemented social media campaigns across Facebook, Twitter, and Instagram, increasing brand visibility and customer engagement. Coordinated with engineering teams to align marketing materials with technical offerings, contributing to business growth and client satisfaction."
+        },
+        {
+          "project_name": "Huawei Telecom Projects Management",
+          "role": "Assistant Manager Marketing",
+          "duration": "4.3 years",
+          "technologies": [
+            "Project Coordination",
+            "Client Communication",
+            "Marketing Strategy"
+          ],
+          "description": "Managed marketing and coordination aspects for multiple Huawei projects including CMPAK, JAZZ, Ufone, and Telenor. Ensured timely delivery of marketing materials and maintained effective communication with stakeholders. Collaborated with technical teams to support project execution, aligning marketing efforts with project milestones. Contributed to successful project completions, enhancing company reputation in the telecom sector."
+        }
+      ]
+    },
+    {
+      "name": "Haroon Sarfraz",
+      "email": "haroon.sarfraz@outlook.com",
+      "phone": "+92-225-082611",
+      "location": "Rawalpindi, Pakistan",
+      "current_position": "Manager Sales Coordination",
+      "current_company": "NLC Smart Solutions Pvt. Ltd.",
+      "experience_years": 16,
+      "education": {
+        "degree": "Master's",
+        "major": "Computer Science (Multimedia & Communications)",
+        "university": "Mohammad Ali Jinnah University (now Capital University of Science & Technology)"
+      },
+      "technical_skills": [
+        "Windows Server",
+        "SUSE",
+        "Fedora",
+        "Red Hat Linux",
+        "SSIS",
+        "KNIME",
+        "Power BI",
+        "Tableau",
+        "Oracle Data Visualization",
+        "MS Office 365",
+        "SharePoint",
+        "MS Visio",
+        "Trello",
+        "HubSpot",
+        "Agile",
+        "SCRUM"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vehicle Tracking Solutions Pre-Sales and Implementation",
+          "role": "Manager Sales Coordination",
+          "duration": "1.5 years",
+          "technologies": [
+            "Power BI",
+            "Oracle DV",
+            "MS Office 365",
+            "SharePoint"
+          ],
+          "description": "Led pre-sales activities and solution architecture for vehicle tracking and associated services, including preparation of responses to EOIs and RFPs. Conducted business requirement analysis, coordinated with technical teams, clients, partners, and vendors to ensure smooth service delivery. Developed technical design documentation and implementation strategies, and engaged in strategic planning for organizational growth and transformation."
+        },
+        {
+          "project_name": "Enterprise Datawarehouse and BI Implementation for POF Wah",
+          "role": "Sr. Project Manager / Pre-Sales Consultant",
+          "duration": "3 years",
+          "technologies": [
+            "SSIS",
+            "Power BI",
+            "Tableau",
+            "Oracle DV"
+          ],
+          "description": "Managed the implementation of an enterprise data warehouse, dashboards, and reports for higher management at POF Wah. Oversaw project planning, requirements management, business analysis, execution, and team management. Delivered a comprehensive BI solution that improved data accessibility and decision-making capabilities for the organization."
+        },
+        {
+          "project_name": "Auto Reconciliation Application Development for Mobilink",
+          "role": "Project Manager / Pre-Sales Consultant",
+          "duration": "4 years",
+          "technologies": [
+            "SSIS",
+            "Oracle DV",
+            "MS Office 365"
+          ],
+          "description": "Directed the development of an auto reconciliation application to automate the loading of bank flat files and Mobilink EFics files into a database, applying business rules, performing ETL processes, and executing reconciliation. Managed project planning, execution, team coordination, and change management, resulting in significant efficiency gains in financial data processing."
+        }
+      ]
+    },
+    {
+      "name": "Reham Shah",
+      "email": "reham.altaf2@gmail.com",
+      "phone": "+92-332-8079859",
+      "location": "Valencia Town Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "THD Infinity",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "Bahria University"
+      },
+      "technical_skills": [
+        "C++",
+        "Java",
+        "HTML/CSS",
+        "Agile/Scrum",
+        "Business Intelligence",
+        "Salesforce",
+        "Odoo",
+        "Lead Generation",
+        "CRM Management",
+        "Project Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Lead Generation and Client Relationship Management",
+          "role": "Business Development Executive",
+          "duration": "3 years",
+          "technologies": [
+            "Salesforce",
+            "Odoo",
+            "Upwork",
+            "Fiverr",
+            "LinkedIn"
+          ],
+          "description": "Led business development initiatives at THD Infinity by generating high-quality client leads through multiple freelancing platforms including Upwork, Fiverr, and LinkedIn. Built and maintained long-term client relationships, collaborated with executives to define business strategies, and implemented sales automation processes to improve efficiency. Managed client software development projects, ensuring timely delivery and alignment with client requirements. Utilized Salesforce and Odoo for CRM and project tracking, resulting in improved client satisfaction and increased conversion rates."
+        },
+        {
+          "project_name": "Freelance Bidding and Technical Requirement Gathering",
+          "role": "Business Development Executive",
+          "duration": "6 months",
+          "technologies": [
+            "LinkedIn",
+            "Upwork",
+            "Fiverr"
+          ],
+          "description": "At S.T.A.R.S Pvt. (Ltd), managed bidding processes on multiple freelancing platforms to secure software development projects. Conducted LinkedIn lead generation campaigns, gathered technical requirements, and created detailed scope documents and DTLs. Collaborated closely with clients to ensure project specifications were clear and achievable, contributing to successful project outcomes and repeat business."
+        },
+        {
+          "project_name": "Sales Development and MQL Conversion",
+          "role": "Sales Development Representative",
+          "duration": "5 months",
+          "technologies": [
+            "Salesforce",
+            "Zoom",
+            "Email Marketing"
+          ],
+          "description": "Worked at TkXel to convert market qualified leads into discovery calls, schedule meetings via Zoom, and maintain accurate client data in Salesforce CRM. Executed targeted follow-up campaigns to nurture leads and increase conversion rates. Coordinated with sales teams to ensure smooth handover of qualified leads, contributing to a measurable increase in closed deals."
+        }
+      ]
+    }
+  ]
+}

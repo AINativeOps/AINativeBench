@@ -1,0 +1,312 @@
+{
+  "candidates": [
+    {
+      "name": "Shahbaz Akmal",
+      "email": "Sb144368@gmail.com",
+      "phone": "+92-342-524-5234",
+      "location": "Lahore, Pakistan",
+      "current_position": "Senior Business Development Executive",
+      "current_company": "Aspire Analytica Software Company Private Limited",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "University of the Punjab"
+      },
+      "technical_skills": [
+        "MS Office",
+        "Windows Installation",
+        "Internet Browsers",
+        "Business Development",
+        "Marketing Strategy",
+        "Team Management",
+        "Client Relations",
+        "Administrative Management",
+        "Operations Management",
+        "Customer Service",
+        "Market Research",
+        "Sales Strategy"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Marketing Strategy and Team Leadership",
+          "role": "Marketing Assistant Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Office",
+            "Internet Browsers"
+          ],
+          "description": "Led the development and execution of marketing strategies for Orbit Marketing Consulting Company across Lahore and Islamabad. Managed a cross-functional team to deliver campaigns that increased brand visibility and client engagement. Oversaw market research, coordinated promotional events, and ensured alignment of marketing initiatives with business objectives, resulting in measurable growth in client acquisition."
+        },
+        {
+          "project_name": "Operational Management in Food Service",
+          "role": "Assistant Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Office"
+          ],
+          "description": "Managed daily operations at Domino's in Hafizabad, ensuring high standards of customer service and operational efficiency. Supervised staff scheduling, inventory control, and compliance with quality standards. Implemented process improvements that reduced service time and enhanced customer satisfaction, contributing to increased repeat business."
+        },
+        {
+          "project_name": "Business Development and Client Engagement",
+          "role": "Business Development Executive",
+          "duration": "1 year",
+          "technologies": [
+            "MS Office",
+            "Internet Browsers"
+          ],
+          "description": "At Cyber Advance Solutions and Technologies, drove business development initiatives by identifying new market opportunities and cultivating client relationships. Prepared proposals, negotiated contracts, and coordinated with technical teams to deliver tailored solutions. Achieved significant growth in client portfolio through strategic outreach and relationship management."
+        }
+      ]
+    },
+    {
+      "name": "Moazzam Javaid",
+      "email": "moazzamjavaid0@gmail.com",
+      "phone": "+92-335-4849557",
+      "location": "Lahore, Punjab, Pakistan",
+      "current_position": "Assistant Manager Key Accounts",
+      "current_company": "foodpanda",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Accounting and Finance",
+        "university": "National University of Computer and Emerging Sciences"
+      },
+      "technical_skills": [
+        "Key Account Management",
+        "Business Development",
+        "Ecommerce",
+        "Project Management",
+        "Sales Strategy",
+        "Vendor Management",
+        "Data Analysis",
+        "Revenue Growth Planning",
+        "Portfolio Management",
+        "Marketing Strategy",
+        "Negotiation",
+        "Client Relationship Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "High-Value Portfolio Revenue Growth",
+          "role": "Assistant Manager Key Accounts",
+          "duration": "3.6 years",
+          "technologies": [
+            "Key Account Management",
+            "Vendor Management",
+            "Data Analysis",
+            "Revenue Planning"
+          ],
+          "description": "Managed a portfolio with a GMV of approximately 80 million, representing 40% of the city's total revenue. Oversaw vendor KPI compliance, implemented strategic account plans, and optimized operational processes to maximize profitability. Developed and maintained strong client relationships, negotiated terms to enhance partner performance, and collaborated cross-functionally to ensure seamless service delivery."
+        },
+        {
+          "project_name": "Delivery Model Shift and Renegotiation Initiative",
+          "role": "Special Project Lead",
+          "duration": "1.1 years",
+          "technologies": [
+            "Project Management",
+            "Negotiation",
+            "Process Optimization",
+            "Stakeholder Management"
+          ],
+          "description": "Led critical projects including transitioning the delivery model and executing a large-scale renegotiation initiative. Coordinated with multiple stakeholders to redesign operational workflows, improve delivery efficiency, and renegotiate contracts to align with new business strategies. Achieved measurable improvements in cost efficiency and service quality through structured project execution."
+        },
+        {
+          "project_name": "Restaurant Acquisition and Retention Program",
+          "role": "Associate Business Development",
+          "duration": "1.8 years",
+          "technologies": [
+            "Business Development",
+            "Sales Strategy",
+            "Marketing Strategy",
+            "Client Relationship Management"
+          ],
+          "description": "Managed and retained existing restaurant partners while actively acquiring new ones to expand the foodpanda network. Designed and executed marketing strategies to boost partner sales, provided consultative support to enhance operational performance, and contributed to sustained revenue growth. Built strong partnerships that resulted in increased market penetration and customer satisfaction."
+        }
+      ]
+    },
+    {
+      "name": "Izma Bint-e-Atif",
+      "email": "izma.b.atif@gmail.com",
+      "phone": "+92-331-0483113",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Nextbridge Pvt. Ltd.",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FASTNUCES"
+      },
+      "technical_skills": [
+        "Circuit Designing",
+        "Balsamiq",
+        "Matlab",
+        "AutoCAD",
+        "SketchUp",
+        "Visual Studio",
+        "C++",
+        "C",
+        "Assembly Language",
+        "Object-Oriented Programming",
+        "SQL",
+        "PLC"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Market Analysis and Workflow Optimization",
+          "role": "Business Development Executive",
+          "duration": "2.5 years",
+          "technologies": [
+            "Balsamiq",
+            "SQL",
+            "Visual Studio"
+          ],
+          "description": "Led market analyses for multiple product lines to assess profitability and identify growth opportunities. Assisted in planning and executing integration and process testing, including fault logging and resolution. Developed project concepts and maintained optimal workflow, ensuring alignment with agile methodologies. Collaborated with cross-functional teams to streamline processes, resulting in improved efficiency and enhanced client satisfaction."
+        },
+        {
+          "project_name": "Client Requirements Analysis and Solution Design",
+          "role": "Junior Business Analyst",
+          "duration": "2 years",
+          "technologies": [
+            "Balsamiq",
+            "SQL",
+            "Visual Studio",
+            "C++"
+          ],
+          "description": "Analyzed and prioritized client requirements, translating them into detailed project briefs aligned with the software development life cycle. Worked directly with clients to understand business challenges, proposed solutions, and presented recommendations to stakeholders. Produced comprehensive business analysis documents outlining problems, opportunities, and solutions, enabling informed decision-making and successful project delivery."
+        }
+      ]
+    },
+    {
+      "name": "Fahad Ahmed",
+      "email": "fahadahmed_49@yahoo.com",
+      "phone": "+92-323-8880780",
+      "location": "Lahore, Pakistan",
+      "current_position": "Head of Sales & Marketing",
+      "current_company": "IT Devices Online",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Marketing & Sales",
+        "university": "University of Engineering and Technology, Lahore"
+      },
+      "technical_skills": [
+        "MS Excel",
+        "MS Word",
+        "MS PowerPoint",
+        "Oracle",
+        "Peach Tree",
+        "Sage 50",
+        "Sales Strategy",
+        "Marketing Campaigns",
+        "Lead Generation",
+        "Client Relationship Management",
+        "Procurement",
+        "Financial Reporting",
+        "Internal Auditing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "IT Devices Online Sales Expansion",
+          "role": "Head of Sales & Marketing",
+          "duration": "3.1 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Oracle",
+            "Peach Tree",
+            "Sage 50"
+          ],
+          "description": "Led the sales and marketing department at IT Devices Online, developing and executing strategies to expand market reach and increase revenue. Managed lead generation activities, built strong client relationships, and coordinated promotional campaigns. Oversaw the integration of sales data into accounting systems, resulting in improved tracking and reporting. Achieved measurable growth in customer acquisition and retention through targeted marketing initiatives."
+        },
+        {
+          "project_name": "Riaz Metals Marketing Strategy Development",
+          "role": "Sales and Marketing Manager",
+          "duration": "6 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "MS PowerPoint"
+          ],
+          "description": "Directed marketing strategy for Riaz Metals, focusing on brand positioning and promotional activities. Designed and implemented campaigns that boosted product visibility in the manufacturing sector. Collaborated with cross-functional teams to align marketing efforts with sales goals, resulting in increased market share. Managed relationships with key clients and vendors to ensure smooth execution of marketing plans."
+        },
+        {
+          "project_name": "Black Stone IT Online Sales & Procurement",
+          "role": "Sales & Procurement Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Excel",
+            "Oracle",
+            "Peach Tree",
+            "Sage 50"
+          ],
+          "description": "Managed online sales channels and procurement processes for IT products at Black Stone IT. Negotiated with suppliers to secure competitive pricing and maintain inventory levels. Utilized accounting and ERP tools to streamline procurement workflows and sales reporting. Implemented strategies that improved operational efficiency and customer satisfaction, contributing to revenue growth."
+        }
+      ]
+    },
+    {
+      "name": "Aakash Nazir",
+      "email": "akash123f@outlook.com",
+      "phone": "+92-348-4356062",
+      "location": "Bahria Orchard, Lahore, Pakistan",
+      "current_position": "Manager Sales",
+      "current_company": "Softbeats International",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Sales & Marketing",
+        "university": "University of Engineering and Technology Lahore"
+      },
+      "technical_skills": [
+        "Microsoft Word",
+        "Microsoft PowerPoint",
+        "VLOOKUP",
+        "Pivot Tables",
+        "SUMIF",
+        "INDEX",
+        "SPSS",
+        "Nvivo",
+        "SAP Accounting",
+        "ERP Solutions"
+      ],
+      "project_experience": [
+        {
+          "project_name": "National and International Sales Expansion Initiative",
+          "role": "Manager Sales",
+          "duration": "4.5 years",
+          "technologies": [
+            "SAP Accounting",
+            "ERP Solutions",
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "Pivot Tables"
+          ],
+          "description": "Led strategic business development efforts to expand Softbeats International’s presence across multiple cities in Pakistan and secured one international partner. Developed annual and monthly sales forecasts, projected revenue, and executed targeted sales strategies. Managed lead conversion into successful contracts, ensured timely achievement of monthly sales targets, and negotiated renewal contracts with clients. Conducted in-person product demonstrations, aligned sales and marketing goals, and monitored market trends to adjust strategies, resulting in significant increases in company sales turnover."
+        },
+        {
+          "project_name": "University Public Relations and Revenue Growth Campaign",
+          "role": "Relationship Officer",
+          "duration": "1.25 years",
+          "technologies": [
+            "SPSS",
+            "Microsoft Word",
+            "Microsoft PowerPoint"
+          ],
+          "description": "Designed and implemented public relations strategies and campaigns, including TV commercials, to enhance The University of Lahore’s brand presence and revenue. Collaborated with the accounts collection team to resolve bank account reconciliation issues. Worked closely with the student affairs department to address student concerns and improve the student experience. Coordinated and promoted programs and services aimed at student engagement, maintaining strong collaboration with students and stakeholders."
+        },
+        {
+          "project_name": "Retail Outlet Conversion and Marketing Campaign",
+          "role": "Marketing Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "ERP Solutions"
+          ],
+          "description": "Executed marketing strategies for Friesland Campina & Engro Pakistan Limited to convert competitor outlets into exclusive Engro outlets and retain existing ones. Developed creative sales tools such as presentations, trend reports, and product data sheets. Oversaw merchandising, display monitoring, and freezer integrity to maintain brand standards. Managed traditional and social media campaigns to increase sales turnover, conducted new customer meetings, and ensured retention of existing clients, contributing to sustained revenue growth."
+        }
+      ]
+    }
+  ]
+}

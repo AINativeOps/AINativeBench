@@ -1,0 +1,149 @@
+{
+  "issues": [
+    {
+      "line": 14,
+      "column": 1,
+      "description": "Headings should be surrounded by blank lines.",
+      "severity": "error",
+      "rule_id": "MD022",
+      "rule_name": "blanks-around-headings,blanks-around-headers"
+    },
+    {
+      "line": 14,
+      "column": 1,
+      "description": "Multiple top-level headings in the same document",
+      "severity": "error",
+      "rule_id": "MD025",
+      "rule_name": "single-title,single-h1"
+    },
+    {
+      "line": 15,
+      "column": 1,
+      "description": "Headings should be surrounded by blank lines.",
+      "severity": "error",
+      "rule_id": "MD022",
+      "rule_name": "blanks-around-headings,blanks-around-headers"
+    },
+    {
+      "line": 15,
+      "column": 1,
+      "description": "Headings should be surrounded by blank lines.",
+      "severity": "error",
+      "rule_id": "MD022",
+      "rule_name": "blanks-around-headings,blanks-around-headers"
+    },
+    {
+      "line": 16,
+      "column": 1,
+      "description": "Headings should be surrounded by blank lines.",
+      "severity": "error",
+      "rule_id": "MD022",
+      "rule_name": "blanks-around-headings,blanks-around-headers"
+    },
+    {
+      "line": 16,
+      "column": 1,
+      "description": "Headings should be surrounded by blank lines.",
+      "severity": "error",
+      "rule_id": "MD022",
+      "rule_name": "blanks-around-headings,blanks-around-headers"
+    },
+    {
+      "line": 17,
+      "column": 1,
+      "description": "Headings should be surrounded by blank lines.",
+      "severity": "error",
+      "rule_id": "MD022",
+      "rule_name": "blanks-around-headings,blanks-around-headers"
+    },
+    {
+      "line": 25,
+      "column": 3,
+      "description": "Emphasis possibly used instead of a heading element.",
+      "severity": "error",
+      "rule_id": "MD036",
+      "rule_name": "no-emphasis-as-heading,no-emphasis-as-header"
+    },
+    {
+      "line": 26,
+      "column": 3,
+      "description": "Inconsistent Unordered List Start style",
+      "severity": "error",
+      "rule_id": "MD004",
+      "rule_name": "ul-style"
+    },
+    {
+      "line": 29,
+      "column": 5,
+      "description": "Inconsistent Unordered List Start style",
+      "severity": "error",
+      "rule_id": "MD004",
+      "rule_name": "ul-style"
+    },
+    {
+      "line": 31,
+      "column": 3,
+      "description": "Emphasis possibly used instead of a heading element.",
+      "severity": "error",
+      "rule_id": "MD036",
+      "rule_name": "no-emphasis-as-heading,no-emphasis-as-header"
+    },
+    {
+      "line": 70,
+      "column": 2,
+      "description": "Trailing spaces",
+      "severity": "error",
+      "rule_id": "MD009",
+      "rule_name": "no-trailing-spaces"
+    },
+    {
+      "line": 70,
+      "column": 2,
+      "description": "Multiple spaces after blockquote symbol",
+      "severity": "error",
+      "rule_id": "MD027",
+      "rule_name": "no-multiple-space-blockquote"
+    },
+    {
+      "line": 74,
+      "column": 2,
+      "description": "Trailing spaces",
+      "severity": "error",
+      "rule_id": "MD009",
+      "rule_name": "no-trailing-spaces"
+    },
+    {
+      "line": 74,
+      "column": 2,
+      "description": "Multiple spaces after blockquote symbol",
+      "severity": "error",
+      "rule_id": "MD027",
+      "rule_name": "no-multiple-space-blockquote"
+    },
+    {
+      "line": 76,
+      "column": 3,
+      "description": "Fenced code blocks should be surrounded by blank lines",
+      "severity": "error",
+      "rule_id": "MD031",
+      "rule_name": "blanks-around-fences"
+    },
+    {
+      "line": 79,
+      "column": 2,
+      "description": "Trailing spaces",
+      "severity": "error",
+      "rule_id": "MD009",
+      "rule_name": "no-trailing-spaces"
+    },
+    {
+      "line": 79,
+      "column": 2,
+      "description": "Multiple spaces after blockquote symbol",
+      "severity": "error",
+      "rule_id": "MD027",
+      "rule_name": "no-multiple-space-blockquote"
+    }
+  ],
+  "summary": "Found 18 issues: 6 blanks-around-headings,blanks-around-headers, 1 single-title,single-h1, 2 no-emphasis-as-heading,no-emphasis-as-header, 2 ul-style, 3 no-trailing-spaces, 3 no-multiple-space-blockquote, 1 blanks-around-fences."
+}

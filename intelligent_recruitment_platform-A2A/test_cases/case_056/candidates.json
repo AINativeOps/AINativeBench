@@ -1,0 +1,317 @@
+{
+  "candidates": [
+    {
+      "name": "Sheraz Imtiaz",
+      "email": "sherazb35@gmail.com",
+      "phone": "+92-321-4501033",
+      "location": "Lahore, Pakistan",
+      "current_position": "Marketing Officer",
+      "current_company": "Asian Calibration Services Pvt Ltd.",
+      "experience_years": 5,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Management",
+        "university": "National College Of Business Administration & Economics"
+      },
+      "technical_skills": [
+        "Social Media Marketing",
+        "QuickBooks",
+        "Bizz Trax",
+        "Client Relationship Management",
+        "Financial Coordination",
+        "Marketing Campaigns",
+        "Data Entry",
+        "Accounts Reconciliation",
+        "Sales Strategy Development",
+        "Event Organization"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Acquisition and Marketing Campaigns",
+          "role": "Marketing Officer",
+          "duration": "2.3 years",
+          "technologies": [
+            "Social Media Marketing",
+            "Client Relationship Management"
+          ],
+          "description": "Led client acquisition initiatives through targeted social media campaigns and direct meetings, increasing customer base and brand visibility. Managed inquiries and proposals, ensuring timely follow-up and conversion. Designed and executed marketing strategies that contributed to measurable growth in client engagement and sales."
+        },
+        {
+          "project_name": "Solar Financing Coordination",
+          "role": "Bank Finance Coordinator",
+          "duration": "1 year",
+          "technologies": [
+            "Financial Coordination",
+            "Client Relationship Management"
+          ],
+          "description": "Coordinated solar financing cases by gathering client information, preparing documentation for banks, and facilitating meetings between clients and bankers. Streamlined the financing process, improving approval rates and reducing turnaround time for loan processing."
+        },
+        {
+          "project_name": "Accounts Data Management and Reconciliation",
+          "role": "Account Executive",
+          "duration": "0.5 years",
+          "technologies": [
+            "QuickBooks",
+            "Bizz Trax",
+            "Data Entry",
+            "Accounts Reconciliation"
+          ],
+          "description": "Maintained accurate financial records in QuickBooks and Bizz Trax, processed petty cash bills, receipts, and expense vouchers. Reconciled payable and receivable accounts, ensuring data integrity and supporting timely financial reporting."
+        }
+      ]
+    },
+    {
+      "name": "Farah Zaidi",
+      "email": "frhzaidi@yahoo.com",
+      "phone": "+92-311-1458142",
+      "location": "Lahore, Pakistan",
+      "current_position": "Assistant Manager, Business Development",
+      "current_company": "Algo Pvt Ltd",
+      "experience_years": 8,
+      "education": {
+        "degree": "Master's",
+        "major": "Human Resources Management",
+        "university": "University Of Management and Technology – UMT"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Project Management",
+        "Lead Generation",
+        "Social Media Marketing",
+        "Branding and Identity",
+        "Client Relations",
+        "Revenue Generation",
+        "Event Planning",
+        "Negotiation",
+        "Sales Strategy",
+        "Market Research",
+        "CRM Management",
+        "Performance Improvement",
+        "Advertising Sales",
+        "Account Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Global Client Acquisition and Sales Closure",
+          "role": "Assistant Manager, Business Development",
+          "duration": "0.75 years",
+          "technologies": [
+            "CRM",
+            "Email Marketing Platforms",
+            "Social Media Channels"
+          ],
+          "description": "Led international business development initiatives by identifying client needs, engaging through multiple platforms, and building strong business relationships. Organized and moderated meetings between sales teams and prospects, ensuring consistent follow-up until sales closure. Successfully met weekly and monthly KPIs for qualified leads and opportunities, prepared detailed reports for senior management, and achieved annual sales targets. Utilized CRM systems to track interactions and optimize conversion rates."
+        },
+        {
+          "project_name": "Advertising Sales and Client Negotiation",
+          "role": "Sales Head TECHCO Magazine",
+          "duration": "0.6 years",
+          "technologies": [
+            "Sales CRM",
+            "Advertising Analytics Tools"
+          ],
+          "description": "Managed advertising sales for TECHCO Magazine by identifying key decision-makers, presenting media benefits using readership statistics, and negotiating pricing to close deals. Built strong relationships with clients to secure repeat business and maximize revenue. Maintained accurate records of all transactions and ensured alignment with company sales strategies."
+        },
+        {
+          "project_name": "Market Strategy and Performance Improvement",
+          "role": "Senior Sales Manager (Inside Sales)",
+          "duration": "3.2 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Market Analysis Tools",
+            "Sales CRM"
+          ],
+          "description": "Directed inside sales operations by monitoring market conditions, identifying trends, and implementing strategies to optimize resource allocation and profitability. Conducted regular reviews of marketing, sales, and advertising initiatives, making data-driven adjustments to improve outcomes. Led cross-functional teams to execute campaigns, resulting in measurable increases in client acquisition and retention."
+        }
+      ]
+    },
+    {
+      "name": "Mohsin Mumtaz",
+      "email": "mohsinmumtaz9@gmail.com",
+      "phone": "+92-304-4910502",
+      "location": "Jhang Sadar, Pakistan",
+      "current_position": "Deputy Manager Accounts",
+      "current_company": "Madina Auto Industries (PVT LTD)",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Commerce",
+        "university": "Lahore Garrison University"
+      },
+      "technical_skills": [
+        "SAP Financial Accounting",
+        "SAP Cost Accounting",
+        "Advanced Excel",
+        "Tally ERP 9",
+        "Peachtree Accounting",
+        "QuickBooks",
+        "MS Office",
+        "ERP Implementation",
+        "Financial Reporting",
+        "Budgeting",
+        "Forecasting"
+      ],
+      "project_experience": [
+        {
+          "project_name": "ERP-Based Financial Management System Implementation",
+          "role": "Deputy Manager Accounts",
+          "duration": "3.5 years",
+          "technologies": [
+            "SAP Financial Accounting",
+            "SAP Cost Accounting",
+            "Advanced Excel",
+            "ERP Systems"
+          ],
+          "description": "Led financial operations at Madina Auto Industries, overseeing accounts payable and receivable, verifying expenses, and preparing income statements. Played a key role in implementing an ERP-based financial management system, ensuring accurate integration of accounting processes. Collaborated with cross-functional teams to resolve financial issues and improve reporting accuracy. Enhanced efficiency in financial data management and compliance, contributing to improved decision-making and operational transparency."
+        },
+        {
+          "project_name": "Financial Forecasting and Budgeting Analysis",
+          "role": "Intern",
+          "duration": "0.1 years",
+          "technologies": [
+            "MS Excel",
+            "MS PowerPoint"
+          ],
+          "description": "During an internship at MCB Bank Limited, assisted in forecasting and budgeting processes, performing data analysis, and preparing visual presentations for management. Created graphical representations of financial data in Excel to support strategic decisions. Developed skills in financial analysis and reporting, contributing to improved clarity and communication of budgetary insights."
+        }
+      ]
+    },
+    {
+      "name": "Azeem Bari",
+      "email": "azeem.bari@hotmail.com",
+      "phone": "+92-323-764-3200",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Manager",
+      "current_company": "Posco International Corp.",
+      "experience_years": 9,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "Lahore School of Economics"
+      },
+      "technical_skills": [
+        "SAP",
+        "ERP Systems",
+        "Project Management",
+        "Bid Preparation",
+        "Costing",
+        "Market Analysis",
+        "Negotiation",
+        "Team Management",
+        "Inside Sales",
+        "New Business Setup",
+        "Financing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "LNG Supply and Automotive Components Contracts",
+          "role": "Business Development Manager",
+          "duration": "8 years",
+          "technologies": [
+            "SAP",
+            "ERP Systems",
+            "Market Analysis",
+            "Negotiation"
+          ],
+          "description": "Led the acquisition and management of high-value contracts for LNG supply and automotive components at Posco International Corp. from 2016 to present. Oversaw bid preparation, costing, and contract negotiations, resulting in multi-million-dollar deals. Utilized SAP and ERP systems to streamline project management and reporting. Coordinated cross-functional teams to ensure timely delivery and client satisfaction, contributing significantly to company revenue growth."
+        },
+        {
+          "project_name": "Long-term Supply Contracts Development",
+          "role": "Business Development Manager",
+          "duration": "2 years",
+          "technologies": [
+            "SAP",
+            "ERP Systems",
+            "Project Management",
+            "Negotiation"
+          ],
+          "description": "Managed and expanded long-term supply contracts at Daewoo International Corporation from 2014 to 2016. Conducted market analysis to identify new business opportunities, prepared competitive bids, and negotiated favorable terms with clients. Implemented ERP-based tracking for contract performance, ensuring compliance and profitability. Successfully developed strategic partnerships that enhanced market presence and revenue streams."
+        },
+        {
+          "project_name": "Bahria Town Grid Station Project",
+          "role": "Business Development Manager",
+          "duration": "1 year",
+          "technologies": [
+            "Project Management",
+            "Bid Preparation",
+            "Costing",
+            "Negotiation"
+          ],
+          "description": "Secured and managed the Bahria Town Grid Station Project valued at USD 8 million. Led the bid preparation process, coordinated with engineering teams for cost estimation, and negotiated contract terms with stakeholders. Oversaw project execution to ensure adherence to timelines, budget, and quality standards. This project strengthened the company's portfolio in the infrastructure sector and demonstrated capability in delivering large-scale energy projects."
+        }
+      ]
+    },
+    {
+      "name": "Mubashar Fayyaz",
+      "email": "mubashar.fayyaz@yahoo.com",
+      "phone": "+92-331-4393771",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Officer",
+      "current_company": "Fastech Pvt. Ltd",
+      "experience_years": 16,
+      "education": {
+        "degree": "Master's",
+        "major": "Information Technology",
+        "university": "Preston University"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Operations Management",
+        "Procurement",
+        "Business Development",
+        "Sales & Customer Service",
+        "Business Analysis",
+        "SQL",
+        "Agile",
+        "VoIP",
+        "TCP/IP",
+        "Lead Generation",
+        "Proposal Writing",
+        "CRM (Hubspot)",
+        "ASANA",
+        "Email Campaign Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Global Client Acquisition and Sales Growth",
+          "role": "Business Development Officer",
+          "duration": "5.1 years",
+          "technologies": [
+            "Hubspot",
+            "LinkedIn Sales Navigator",
+            "Apollo.io",
+            "ASANA",
+            "CRM"
+          ],
+          "description": "Led international business development initiatives by acquiring projects from platforms such as Upwork and Freelancer, managing client communications, and converting leads into sales opportunities. Oversaw the full sales cycle from lead generation to closure, meeting and exceeding yearly sales targets. Trained new hires in data scraping, lead generation, and reporting. Managed CRM systems to track KPIs and performance. Implemented email campaigns using Apollo.io and leveraged LinkedIn Sales Navigator and Angellist for targeted prospecting."
+        },
+        {
+          "project_name": "IT Infrastructure Deployment and ERP Implementation",
+          "role": "Manager IT & Operations",
+          "duration": "5.3 years",
+          "technologies": [
+            "ERP",
+            "eCommerce",
+            "LMS",
+            "Web Applications",
+            "LAN/WAN",
+            "IT Security"
+          ],
+          "description": "Directed IT and operations projects to support organizational stakeholders, including budgeting, cost analysis, and scope definition for IT infrastructure. Gathered requirements and implemented multiple enterprise solutions such as ERP, eCommerce platforms, LMS, and custom web applications. Supervised IT/MIS teams to ensure smooth operations of LAN/WAN networks and security systems. Delivered projects on time and within budget, improving operational efficiency and service delivery."
+        },
+        {
+          "project_name": "Telecom Business Expansion and Customer Acquisition",
+          "role": "Manager Operations/Business Development",
+          "duration": "2.8 years",
+          "technologies": [
+            "WiMAX",
+            "TCP/IP",
+            "VoIP",
+            "CRM Portal"
+          ],
+          "description": "Managed business development and operational strategies for Wateen Telecom, defining project scopes, goals, and deliverables to drive growth. Implemented promotional activities, supervised sales teams, and achieved over 6000 new customer acquisitions. Managed four POS locations, dealer and distributor networks, and ensured operational effectiveness. Oversaw budgeting, cost management, and staff training on telecom technologies including WiMAX, TCP/IP, and VoIP configuration."
+        }
+      ]
+    }
+  ]
+}

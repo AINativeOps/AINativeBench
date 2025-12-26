@@ -1,0 +1,108 @@
+from crewai import Agent, Crew, Process, Task
+from crewai.project import CrewBase, agent, crew, task
+from crewai_tools import MCPServerAdapter
+from langchain_openai import ChatOpenAI
+from dotenv import load_dotenv
+import os
+import sys
+from pathlib import Path
+
+# Add parent directories to path for imports
+sys.path.insert(0, str(Path(__file__).parent.parent.parent.parent))
+
+
+@CrewBase
+class ReviewBookCrew:
+    """Review Book Crew - Responsible for reviewing and quality-checking the complete book"""
+
+    agents_config = "config/agents.yaml"
+    tasks_config = "config/tasks.yaml"
+
+    def __init__(self):
+        """Initialize the ReviewBookCrew with LLM configuration"""
+        # Load environment variables for API keys and configurations
+        load_dotenv()
+
+        # Configure the language model with environment variables
+        self.llm = ChatOpenAI(
+            openai_api_base=os.environ.get(
+                "OPENAI_API_BASE", "https://api.openai.com/v1"
+            ),
+            openai_api_key=os.environ.get("OPENAI_API_KEY"),
+            temperature=os.environ.get("TEMPERATURE", 0.7),
+            model_name=os.environ.get("MODEL_NAME", "gpt-4"),
+            top_p=os.environ.get("TOP_P", 0.3),
+        )
+
+        # Add MCP server configuration with environment variable override
+        self.mcp_server_url = os.environ.get(
+            "MCP_SERVER_URL", "http://127.0.0.1:8150/sse"
+        )
+
+        # Initialize MCP adapter with explicit SSE transport configuration
+        self.mcp_adapter = MCPServerAdapter(
+            {
+                "url": self.mcp_server_url,
+                "transport": "sse",
+            }
+        )
+
+    @agent
+    def editor(self) -> Agent:
+        """
+        Creates an editor agent specialized in reviewing book quality and consistency.
+        This agent ensures all chapters work together cohesively.
+        """
+        # Filter tools for Editor - needs book-level analysis tools
+        allowed_tools = [
+            "count_book_words",
+            "extract_book_keywords",
+            "analyze_book_quality",
+            "validate_book_markdown",
+        ]
+        filtered_tools = [
+            tool for tool in self.mcp_adapter.tools if tool.name in allowed_tools
+        ]
+
+        return Agent(
+            config=self.agents_config["editor"],
+            tools=filtered_tools,
+            llm=self.llm,
+            verbose=True,
+            max_iter=self.agents_config["editor"].get("max_iter", 5),
+        )
+
+    @task
+    def review_book(self) -> Task:
+        """
+        Defines the book review task that analyzes the complete book for quality and consistency.
+        """
+        return Task(
+            config=self.tasks_config["review_book"],
+        )
+
+    @crew
+    def crew(self) -> Crew:
+        """
+        Creates the Review Book Crew with a single editor agent.
+        This crew performs quality assurance on the complete book.
+        """
+        return Crew(
+            agents=self.agents,
+            tasks=self.tasks,
+            process=Process.sequential,
+            verbose=True,
+            max_rpm=None,
+        )
+
+    def stop(self) -> None:
+        """
+        Clean up MCP adapter connections when execution finishes.
+        This method should be called after crew execution completes.
+        """
+        try:
+            if hasattr(self, "mcp_adapter") and self.mcp_adapter:
+                self.mcp_adapter.stop()
+        except Exception:
+            # Silently handle cleanup errors to avoid disrupting main execution flow
+            pass

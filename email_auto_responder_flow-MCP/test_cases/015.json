@@ -1,0 +1,8 @@
+{
+  "id": "email_015_75ef73df",
+  "threadId": "thread_75ef73df5ca4",
+  "sender": "jane.smith@company.com",
+  "subject": "Explanation of MailScanner Timeout Messages",
+  "date": "2024-10-02 16:45:00",
+  "snippet": "Vernon Webb asked about repeated timeout messages from MailScanner. Gerry explains the ORDB-RBL check timeout is too low, causing failures that disable checks until restart."
+}

@@ -1,0 +1,320 @@
+{
+  "candidates": [
+    {
+      "name": "Muhammad Haseeb Javaid",
+      "email": "haseebj345@gmail.com",
+      "phone": "+92-313-7701944",
+      "location": "Islamabad, Pakistan",
+      "current_position": "AI/ML Engineer",
+      "current_company": "RAPIDEV",
+      "experience_years": 2,
+      "education": {
+        "degree": "Master's",
+        "major": "Data Science",
+        "university": "FAST National University of Computer and Emerging Sciences (NUCES)"
+      },
+      "technical_skills": [
+        "Python",
+        "C++",
+        "R",
+        "Docker",
+        "Machine Learning",
+        "Deep Learning",
+        "Computer Vision",
+        "Image Processing",
+        "Natural Language Processing",
+        "Flask",
+        "FastAPI",
+        "OpenCV",
+        "Scikit-learn",
+        "TensorFlow",
+        "PyTorch"
+      ],
+      "project_experience": [
+        {
+          "project_name": "AI-Powered Weapon and Object Detection System",
+          "role": "AI/ML Engineer",
+          "duration": "1.9 years",
+          "technologies": [
+            "Python",
+            "FastAPI",
+            "NVIDIA DeepStream",
+            "OpenCV",
+            "TensorFlow",
+            "PyTorch",
+            "Docker"
+          ],
+          "description": "Led the development and deployment of AI-powered weapon detection, object detection, and facial recognition systems for RAPIDEV. Designed and implemented end-to-end pipelines using FastAPI and NVIDIA DeepStream AI, ensuring real-time performance and accuracy. Managed deployment on SMART servers, integrating computer vision models with robust backend APIs. Optimized inference speed and accuracy, resulting in improved detection rates and reduced false positives across deployed systems."
+        },
+        {
+          "project_name": "Satellite Image Segmentation and Object Detection",
+          "role": "Python Developer",
+          "duration": "0.5 years",
+          "technologies": [
+            "Python",
+            "Segment Anything Model",
+            "OpenCV",
+            "Flask",
+            "Scikit-learn",
+            "Pandas"
+          ],
+          "description": "Developed image segmentation workflows using the Segment Anything Model for satellite imagery analysis at NESL-IT. Built data annotation tools and APIs to automate object detection in satellite images. Enhanced data analytics capabilities by creating custom tools for preprocessing and visualization. Improved segmentation accuracy and streamlined annotation processes, enabling faster and more reliable geospatial data analysis."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Ahmad",
+      "email": "ahmadimtiaz04@gmail.com",
+      "phone": "+92-344-4920455",
+      "location": "Lahore, Pakistan",
+      "current_position": "Associate Manager Business Development",
+      "current_company": "Stackup Solutions",
+      "experience_years": 5,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Biotechnology",
+        "university": "Forman Christian College (A Chartered University)"
+      },
+      "technical_skills": [
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Microsoft Outlook",
+        "G Suite",
+        "Zendesk",
+        "Freshdesk",
+        "Salesforce",
+        "Hubspot",
+        "Odoo",
+        "Upwork",
+        "Fiverr",
+        "Freelancer",
+        "LinkedIn",
+        "IGMS"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Business Development Department Leadership",
+          "role": "Associate Manager Business Development",
+          "duration": "7 months",
+          "technologies": [
+            "LinkedIn",
+            "Upwork",
+            "Odoo",
+            "Microsoft Excel",
+            "Hubspot"
+          ],
+          "description": "Led and managed the business development department at Stackup Solutions, focusing on generating leads that converted into clients. Developed and implemented strategies to explore new avenues for business growth, while enhancing the company's digital presence. Oversaw team performance, optimized workflows, and ensured alignment with organizational goals, resulting in measurable increases in client acquisition and brand visibility."
+        },
+        {
+          "project_name": "Sales and Profile Optimization for IT Services",
+          "role": "Assistant Manager Sales & Business Development",
+          "duration": "4 months",
+          "technologies": [
+            "LinkedIn",
+            "Upwork",
+            "Microsoft PowerPoint",
+            "G Suite"
+          ],
+          "description": "At Yellow Beam Technologies, created and optimized company profiles across IT, social media, mobile and web development, and customer support platforms. Trained team members on operational tools and platforms, and implemented lead generation strategies via LinkedIn and Upwork. Contributed to improved client engagement and increased lead conversion rates through targeted profile enhancements."
+        },
+        {
+          "project_name": "Client Communication and Revenue Growth",
+          "role": "Assistant Manager Business Development",
+          "duration": "8 months",
+          "technologies": [
+            "Upwork",
+            "Fiverr",
+            "LinkedIn",
+            "Microsoft Word"
+          ],
+          "description": "At Trans Global Services, developed company profiles and portfolios from scratch for multiple freelancing platforms. Managed client communications, negotiated contracts, and closed sales, securing $5,000 in recurring project revenue. Applied strategic bidding and relationship management to enhance client retention and revenue streams."
+        }
+      ]
+    },
+    {
+      "name": "Samha Ahmed",
+      "email": "samhaahmed39@gmail.com",
+      "phone": "+92-332-4817353",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Rolustech",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Information Technology",
+        "university": "Punjab University College of Information Technology"
+      },
+      "technical_skills": [
+        "C++",
+        "Oracle",
+        "PHP",
+        "HTML5",
+        "CSS3",
+        "Java",
+        "JavaScript",
+        "jQuery",
+        "React",
+        "Python",
+        "MySQL",
+        "XML",
+        "Gradle",
+        "Firebase Database",
+        "Bootstrap"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Business Development and Client Solutions",
+          "role": "Business Development Executive",
+          "duration": "2 years",
+          "technologies": [
+            "React",
+            "JavaScript",
+            "PHP",
+            "MySQL",
+            "Firebase Database"
+          ],
+          "description": "At Rolustech, Samha Ahmed managed client relationships, identified new business opportunities, and collaborated with technical teams to deliver tailored software solutions. She facilitated project scoping, requirement gathering, and ensured timely delivery of solutions, leveraging modern web technologies and databases to meet client needs. Her role contributed to increased client satisfaction and repeat business."
+        },
+        {
+          "project_name": "Project Coordination and Delivery",
+          "role": "Associate Project Manager",
+          "duration": "0.5 years",
+          "technologies": [
+            "Java",
+            "HTML",
+            "CSS",
+            "Oracle",
+            "PHP"
+          ],
+          "description": "At TxLabz, Samha coordinated multiple software development projects, ensuring alignment between client requirements and technical execution. She managed timelines, resources, and communication across teams, contributing to successful delivery of applications such as database systems and interactive web platforms. Her efforts improved project efficiency and client engagement."
+        },
+        {
+          "project_name": "Software Development Academic Projects",
+          "role": "Developer",
+          "duration": "0.5 years",
+          "technologies": [
+            "C++",
+            "Oracle",
+            "PHP",
+            "HTML",
+            "CSS",
+            "Java",
+            "JavaScript",
+            "jQuery",
+            "Bootstrap",
+            "AJAX",
+            "JSON"
+          ],
+          "description": "During her academic tenure, Samha developed several projects including a Campus Management System, NGO Database System, Ludo Game, Online Art Gallery, and PU E-Bus Tracking Application. These projects showcased her proficiency in multiple programming languages and frameworks, integrating front-end and back-end technologies to deliver functional and user-friendly applications."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Sameer",
+      "email": "muhammadsameer2244@gmail.com",
+      "phone": "+92-322-411-6232",
+      "location": "Lahore, Pakistan",
+      "current_position": "Sr. Marketing & Lead Generation Executive",
+      "current_company": "Virtual Force Inc.",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "Riphah International University"
+      },
+      "technical_skills": [
+        "Email Marketing",
+        "Lead Generation",
+        "Marketing Automation",
+        "Market Research",
+        "Data Entry",
+        "Data Validation",
+        "Email Validation",
+        "Hubspot",
+        "Salesforce",
+        "MailMerge",
+        "Excel"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Personalized Email Marketing Campaigns",
+          "role": "Sr. Marketing & Lead Generation Executive",
+          "duration": "3 years",
+          "technologies": [
+            "Email Marketing",
+            "Hubspot",
+            "Salesforce",
+            "MailMerge",
+            "Excel"
+          ],
+          "description": "Led the creation and execution of targeted email marketing campaigns to promote company products and services. Developed personalization strategies to increase engagement and conversion rates, ensuring clear and effective messaging to prospects. Utilized Hubspot and Salesforce for campaign tracking and analytics, resulting in improved lead quality and a measurable increase in sales pipeline. Managed end-to-end campaign processes, from content creation to delivery and performance analysis."
+        },
+        {
+          "project_name": "Lead Generation and Data Management",
+          "role": "Lead Generation Specialist",
+          "duration": "2.25 years",
+          "technologies": [
+            "Email Marketing",
+            "Data Entry",
+            "Excel",
+            "Email Validation"
+          ],
+          "description": "Executed lead generation initiatives through targeted email marketing and systematic data collection. Performed data entry, sorting, proofing, and updating of large datasets to maintain accuracy and relevance. Ensured high-quality leads by validating contact information and maintaining detailed records of work completed. Contributed to the growth of the company's client base by consistently delivering accurate and actionable lead data."
+        },
+        {
+          "project_name": "Data Validation and Administrative Support",
+          "role": "Data Entry Analyst",
+          "duration": "1.75 years",
+          "technologies": [
+            "Excel",
+            "Email Validation",
+            "Data Entry"
+          ],
+          "description": "Applied data finding techniques and email validation processes to maintain accurate and up-to-date records. Provided administrative support including data filing and record maintenance. Entered and updated information in Excel spreadsheets, ensuring data integrity and accessibility for marketing and business development teams. Improved operational efficiency by streamlining data management workflows."
+        }
+      ]
+    },
+    {
+      "name": "Hassan Ishaq",
+      "email": "hassanch4686@outlook.com",
+      "phone": "+92-301-7706019",
+      "location": "ShujaAbad, Multan, Pakistan",
+      "current_position": "Sales Executive",
+      "current_company": "Coca Cola Beverages Company",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Economics",
+        "university": "Bahauddin Zakariya University Multan, Pakistan"
+      },
+      "technical_skills": [
+        "MS Office",
+        "Google Workspace",
+        "CRM",
+        "Salesforce",
+        "ERP Software",
+        "Distribution Sales",
+        "Client Relationship Management",
+        "Sales Operations",
+        "Digital Marketing",
+        "Financial Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Coca Cola Distribution Sales Optimization",
+          "role": "Sales Executive",
+          "duration": "5 years",
+          "technologies": [
+            "MS Office",
+            "Google Workspace",
+            "CRM",
+            "Salesforce",
+            "ERP Software"
+          ],
+          "description": "Managed and optimized distribution sales operations for Coca Cola Beverages Company in the Multan region. Oversaw client relationship management, coordinated with distributors, and implemented sales strategies to increase market penetration. Utilized CRM and ERP tools to track sales performance, streamline reporting, and improve operational efficiency. Achieved measurable growth in sales volume and was recognized with the Red Recognition Award for outstanding performance."
+        }
+      ]
+    }
+  ]
+}

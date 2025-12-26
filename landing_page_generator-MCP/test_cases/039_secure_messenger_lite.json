@@ -1,0 +1,16 @@
+{
+  "name": "secure_messenger_lite",
+  "description": "Fast, end‑to‑end encrypted messenger",
+  "category": "communication",
+  "idea": "Focuses on speed and privacy with no ads. Groups and disappearing messages keep chats tidy. Works well on low‑end devices.",
+  "key_features": [
+    "e2e encryption",
+    "group chats",
+    "disappearing messages",
+    "no ads",
+    "low data usage",
+    "voice notes",
+    "stickers",
+    "link previews"
+  ]
+}

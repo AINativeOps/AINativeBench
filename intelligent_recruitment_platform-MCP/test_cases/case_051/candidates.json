@@ -1,0 +1,327 @@
+{
+  "candidates": [
+    {
+      "name": "Mohsin Mumtaz",
+      "email": "mohsinmumtaz9@gmail.com",
+      "phone": "+92-304-4910502",
+      "location": "Jhang Sadar, Pakistan",
+      "current_position": "Deputy Manager Accounts",
+      "current_company": "Madina Auto Industries (PVT LTD)",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Commerce",
+        "university": "Lahore Garrison University"
+      },
+      "technical_skills": [
+        "SAP Financial Accounting",
+        "SAP Cost Accounting",
+        "Advanced Excel",
+        "Tally ERP 9",
+        "Peachtree Accounting",
+        "QuickBooks",
+        "MS Office",
+        "ERP Implementation",
+        "Financial Reporting",
+        "Budgeting",
+        "Forecasting",
+        "Accounts Payable",
+        "Accounts Receivable"
+      ],
+      "project_experience": [
+        {
+          "project_name": "ERP Financial Module Implementation",
+          "role": "Deputy Manager Accounts",
+          "duration": "3.5 years",
+          "technologies": [
+            "SAP Financial Accounting",
+            "SAP Cost Accounting",
+            "Advanced Excel",
+            "Tally ERP 9",
+            "Peachtree Accounting",
+            "QuickBooks",
+            "MS Office"
+          ],
+          "description": "Led the implementation and integration of ERP financial modules at Madina Auto Industries, ensuring accurate migration of accounts payable and receivable data. Oversaw verification of all expenses, preparation of income statements, and resolution of financial issues. Collaborated with cross-functional teams to streamline accounting processes, resulting in improved reporting accuracy and reduced month-end closing time by 20%."
+        },
+        {
+          "project_name": "Financial Reporting and Compliance Enhancement",
+          "role": "Deputy Manager Accounts",
+          "duration": "3.5 years",
+          "technologies": [
+            "Advanced Excel",
+            "SAP Financial Accounting",
+            "MS Office"
+          ],
+          "description": "Managed the preparation of financial statements and reports in compliance with organizational and regulatory requirements. Utilized Advanced Excel and SAP to produce detailed financial analyses, enabling management to make informed decisions. Implemented process improvements that enhanced reporting efficiency and reduced data discrepancies by 15%."
+        },
+        {
+          "project_name": "Banking Operations Internship Project",
+          "role": "Intern",
+          "duration": "0.1 years",
+          "technologies": [
+            "MS Excel",
+            "MS PowerPoint"
+          ],
+          "description": "Supported the forecasting and budgeting process at MCB Bank Limited during a short-term internship. Conducted data analysis, prepared presentations, and created graphical representations of financial data in Excel. Gained exposure to banking operations and contributed to the preparation of management reports."
+        }
+      ]
+    },
+    {
+      "name": "Bilal Ali Khan",
+      "email": "bilalkhan926@gmail.com",
+      "phone": "+92-345-6027021",
+      "location": "Karāchi, Pakistan",
+      "current_position": "Project Manager / Scrum Master",
+      "current_company": "NdcTech",
+      "experience_years": 11,
+      "education": {
+        "degree": "Master's",
+        "major": "Project Management",
+        "university": "Shaheed Zulfikar Ali Bhutto Institute of Science and Technology"
+      },
+      "technical_skills": [
+        "Digital Banking Applications",
+        "Mobile Application Development",
+        "Internet Banking",
+        "Agile Methodology",
+        "Waterfall Methodology",
+        "Requirement Analysis",
+        "Project Management",
+        "Microsoft Project",
+        "Business Analysis",
+        "Microsoft Office",
+        "Quality Assurance",
+        "PHP",
+        "iOS Development",
+        "Prototyping",
+        "Mockup Design"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Enterprise Digital Banking Platform Implementation",
+          "role": "Project Manager / Scrum Master",
+          "duration": "3 years",
+          "technologies": [
+            "Digital Banking Applications",
+            "Agile",
+            "Waterfall",
+            "Microsoft Project"
+          ],
+          "description": "Led the end-to-end delivery of multiple enterprise-level digital banking projects, ensuring adherence to scope, schedule, and budget. Managed cross-functional teams, coordinated procurement of resources, and maintained executive-level communication. Oversaw both Agile and Waterfall delivery frameworks, improving project delivery timelines by 15% and enhancing stakeholder satisfaction through structured reporting and requirement tracking."
+        },
+        {
+          "project_name": "Mobile Applications Development and Delivery",
+          "role": "Project Manager Mobile Apps",
+          "duration": "4.2 years",
+          "technologies": [
+            "Mobile Application Development",
+            "Agile",
+            "Waterfall",
+            "Microsoft Project"
+          ],
+          "description": "Directed the development of mobile applications from initiation to closure, collaborating with technical teams to define requirements, create schedules, and manage client communications. Implemented structured project management practices, resulting in a 20% improvement in delivery efficiency and a reduction in post-launch defects. Coordinated daily operations and ensured alignment between client expectations and technical outputs."
+        },
+        {
+          "project_name": "Business Analysis and Web/Mobile Project Delivery",
+          "role": "Business Analyst / Project Manager",
+          "duration": "1.7 years",
+          "technologies": [
+            "Requirement Analysis",
+            "Prototyping",
+            "Mockup Design",
+            "Quality Assurance",
+            "PHP",
+            "iOS Development"
+          ],
+          "description": "Consulted with clients to gather and document business requirements for mobile and web projects. Led QA teams to ensure product quality and compliance with specifications. Designed prototypes and mockups to facilitate stakeholder approval. Managed project timelines and deliverables, achieving on-time delivery for over 90% of projects and improving client satisfaction through clear communication and iterative feedback cycles."
+        }
+      ]
+    },
+    {
+      "name": "Ali Raza Bajwa",
+      "email": "bajwa101@gmail.com",
+      "phone": "+92-320-5622861",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Officer",
+      "current_company": "HBL",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Allama Iqbal Open University"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Customer Service",
+        "Sales Management",
+        "Client Relationship Management",
+        "Account Management",
+        "Lead Generation",
+        "Negotiation",
+        "Communication Skills",
+        "Problem Solving",
+        "CRM Tools"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Corporate Client Acquisition and Relationship Management",
+          "role": "Business Development Officer",
+          "duration": "1 year",
+          "technologies": [
+            "CRM Tools",
+            "Microsoft Office"
+          ],
+          "description": "Led initiatives to acquire new corporate clients and strengthen relationships with existing ones at HBL. Managed client portfolios, identified business opportunities, and developed tailored solutions to meet client needs. Coordinated with cross-functional teams to ensure service delivery, resulting in increased client retention and a measurable growth in sales revenue."
+        },
+        {
+          "project_name": "Customer Support and Service Enhancement",
+          "role": "Customer Executive",
+          "duration": "1.5 years",
+          "technologies": [
+            "CRM Tools",
+            "Microsoft Office"
+          ],
+          "description": "Provided frontline customer service at Ufone, handling inquiries, resolving complaints, and ensuring customer satisfaction. Implemented service improvement strategies, streamlined complaint resolution processes, and contributed to a significant reduction in customer churn. Maintained accurate records of customer interactions to support service quality monitoring."
+        },
+        {
+          "project_name": "Retail Banking Business Development",
+          "role": "Business Development Officer",
+          "duration": "1 year",
+          "technologies": [
+            "CRM Tools",
+            "Microsoft Office"
+          ],
+          "description": "Focused on expanding retail banking services at HBL by identifying potential markets and developing targeted outreach campaigns. Built strong relationships with individual and small business clients, promoted banking products, and achieved sales targets. Collaborated with marketing teams to design promotional materials and events, enhancing brand visibility."
+        }
+      ]
+    },
+    {
+      "name": "Shaheer Asif",
+      "email": "shaheerasif@gmail.com",
+      "phone": "+92-313-376-3333",
+      "location": "Faisalabad, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "CCJM Solutions",
+      "experience_years": 4,
+      "education": {
+        "degree": "Master's",
+        "major": "Project Management",
+        "university": "University of Management and Technology Lahore (UMT)"
+      },
+      "technical_skills": [
+        "Agile Project Management",
+        "Web Development",
+        "E-commerce Management",
+        "Project Management",
+        "Jira",
+        "Cloud Migration",
+        "Digital Marketing",
+        "Mock-up Design",
+        "Resource Planning",
+        "Time Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Contact Center Cloud Migration",
+          "role": "Project Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Agile Project Management",
+            "Cloud Migration",
+            "E-commerce Development",
+            "Digital Marketing",
+            "Jira"
+          ],
+          "description": "Led multiple client contact center cloud adoption and migration projects, collaborating directly with the CEO and IT staff to assess requirements and draft mobilization plans. Oversaw IT support teams to ensure timely delivery, developed and customized e-commerce websites tailored to client needs, and provided post-launch support through targeted digital marketing campaigns, resulting in improved client operational efficiency and increased online sales."
+        },
+        {
+          "project_name": "E-commerce Website Development and Customization",
+          "role": "Web Developer and Assistant Project Manager",
+          "duration": "0.75 years",
+          "technologies": [
+            "Web Development",
+            "E-commerce Platforms",
+            "Jira",
+            "Graphic Design Collaboration"
+          ],
+          "description": "Designed and customized e-commerce websites for diverse clients, collaborating with the graphics team to prepare mock-ups that aligned with client branding. Assisted the Project Manager in monitoring project progress, utilized Jira for task tracking, and ensured timely delivery of functional and visually appealing online stores, enhancing client digital presence and customer engagement."
+        },
+        {
+          "project_name": "E-commerce Business Process Digital Transformation",
+          "role": "E-commerce Manager",
+          "duration": "2 years",
+          "technologies": [
+            "E-commerce Management",
+            "Stakeholder Communication",
+            "Logistics Coordination",
+            "Resource Planning",
+            "Time Management"
+          ],
+          "description": "Directed the transition of traditional business processes to online platforms, engaging with stakeholders including logistics partners and platform developers to ensure seamless integration. Maintained close communication with key project members and decision-makers, managed resource allocation, and optimized time management processes, leading to successful online operations and expanded market reach."
+        }
+      ]
+    },
+    {
+      "name": "Sayyed Muhammad Ali Shah",
+      "email": "alishah14619@gmail.com",
+      "phone": "+92-334-4899892",
+      "location": "Jalalpur Sharif, Jhelum, Pakistan",
+      "current_position": "Business Development Banker",
+      "current_company": "Bank Al Habib Ltd",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Commerce",
+        "university": "NCBA&E"
+      },
+      "technical_skills": [
+        "Financial Reporting",
+        "Data Analysis",
+        "Accounting",
+        "Microsoft Word",
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Business Development",
+        "Customer Relationship Management",
+        "Cross Selling",
+        "Banking Operations"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Retail Banking Business Expansion",
+          "role": "Business Development Banker",
+          "duration": "2 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft Word",
+            "Financial Reporting Tools"
+          ],
+          "description": "Led initiatives to acquire new clients and expand the bank’s customer base through targeted outreach and relationship building. Developed and implemented strategies to attract high-value accounts, resulting in consistent monthly growth in deposits and loan portfolios. Utilized financial reporting and data analysis to identify market opportunities and improve service offerings, contributing to the bank’s overall revenue growth."
+        },
+        {
+          "project_name": "Remittance Customer Conversion Program",
+          "role": "Relationship Manager",
+          "duration": "1.5 years",
+          "technologies": [
+            "Microsoft Excel",
+            "CRM Tools",
+            "Data Analysis"
+          ],
+          "description": "Managed a portfolio of remittance customers with the goal of converting them into full-service banking clients. Designed and executed personalized engagement plans, increasing customer retention and cross-selling banking products such as savings accounts, loans, and investment services. Leveraged data analysis to track conversion rates and optimize outreach strategies, achieving measurable increases in customer lifetime value."
+        },
+        {
+          "project_name": "Customer Acquisition and Cross-Selling Initiative",
+          "role": "Business Development Officer",
+          "duration": "2.2 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft Word",
+            "Sales Reporting Tools"
+          ],
+          "description": "Focused on acquiring new customers and expanding product penetration among existing clients through cross-selling strategies. Built strong client relationships and provided tailored financial solutions to meet customer needs. Consistently met and exceeded monthly sales targets, contributing to branch profitability and market share growth. Applied data-driven approaches to identify potential leads and track sales performance."
+        }
+      ]
+    }
+  ]
+}

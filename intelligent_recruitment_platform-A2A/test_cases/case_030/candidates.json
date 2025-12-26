@@ -1,0 +1,327 @@
+{
+  "candidates": [
+    {
+      "name": "Usman Hanif",
+      "email": "Usman.hanif9@gmail.com",
+      "phone": "+92-321-4580128",
+      "location": "Lahore, Pakistan",
+      "current_position": "Business Development Analyst",
+      "current_company": "Siddiq Agricoze (Pvt). Limited",
+      "experience_years": 7,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration",
+        "university": "Superior University, Lahore"
+      },
+      "technical_skills": [
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Microsoft Word",
+        "Microsoft Outlook",
+        "Social Media Management",
+        "Market Research",
+        "Sales Strategy Development",
+        "B2B Sales",
+        "Lead Generation",
+        "Contract Negotiation",
+        "Customer Relationship Management",
+        "International Business Development",
+        "Exhibition Planning",
+        "Distribution Network Development"
+      ],
+      "project_experience": [
+        {
+          "project_name": "International Client Acquisition and Relationship Management",
+          "role": "Business Development Analyst",
+          "duration": "2.5 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft Outlook",
+            "Social Media Management"
+          ],
+          "description": "Led international client engagement initiatives for US and EU markets, including strategic participation in exhibitions and events to generate leads. Successfully proposed and implemented product display strategies at global trade shows, enhancing brand visibility. Managed ongoing communications with existing customers, resolving business queries and fostering long-term relationships. Achieved measurable growth in international client base through targeted outreach and relationship management."
+        },
+        {
+          "project_name": "National Distribution Network Expansion",
+          "role": "Business Development Executive",
+          "duration": "0.9 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft Word",
+            "Contract Management Tools"
+          ],
+          "description": "Developed and expanded the company's distribution network across Pakistan by designing comprehensive sales contracts and setting clear sales targets for distributors. Established B2B sales linkages and provided ongoing sales support to partners, resulting in improved market penetration and increased revenue. Coordinated with internal teams to ensure smooth execution of distribution strategies."
+        },
+        {
+          "project_name": "Market Research and Product Introduction",
+          "role": "Sales Officer",
+          "duration": "1.4 years",
+          "technologies": [
+            "Microsoft Excel",
+            "CRM Tools"
+          ],
+          "description": "Conducted in-depth market research to identify opportunities for introducing new products, including imported UV sheets, chipboard sheets, and solid wood products. Developed B2B sales channels and successfully launched imported UV sheets in the Punjab market. Built strong relationships with distributors and clients, contributing to increased product adoption and sales growth."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Tabish",
+      "email": "tabishakhtar56@gmail.com",
+      "phone": "+92-321-4049093",
+      "location": "Lahore, Pakistan",
+      "current_position": "Senior Analyst – Business Development & Marketing",
+      "current_company": "The Pakistan Credit Rating Agency (PACRA)",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Practicing Accounting",
+        "university": "Swinburne University of Technology"
+      },
+      "technical_skills": [
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Microsoft Word",
+        "Omnia",
+        "Polisy",
+        "Business Process Management (BPM)",
+        "Lead Generation",
+        "Proposal Management",
+        "Financial Strategy",
+        "Underwriting",
+        "Customer Service",
+        "Debt Collection",
+        "Market Research"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Business Development and Marketing Expansion",
+          "role": "Senior Analyst – Business Development & Marketing",
+          "duration": "3.5 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Microsoft PowerPoint",
+            "Omnia",
+            "Polisy",
+            "BPM"
+          ],
+          "description": "Led initiatives to generate new business leads, identify and engage decision-makers, and evaluate potential opportunities. Managed the proposal response process, ensuring compliance with RFP requirements and coordinating inputs from multiple stakeholders. Developed marketing strategies to enhance brand presence and client acquisition, resulting in measurable growth in client portfolio and successful onboarding of high-value accounts."
+        },
+        {
+          "project_name": "Winter Collection Launch and Financial Management",
+          "role": "Partner & Finance Manager",
+          "duration": "0.8 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Financial Planning Tools"
+          ],
+          "description": "Directed the launch of a new winter clothing collection for men and women, overseeing product design, marketing campaigns, and sales strategy. Managed daily financial operations, implemented cash flow improvement strategies, and optimized resource allocation. Achieved increased seasonal sales and improved profitability through strategic pricing and targeted promotions."
+        },
+        {
+          "project_name": "Insurance Underwriting Support",
+          "role": "Assistant Underwriter",
+          "duration": "1.3 years",
+          "technologies": [
+            "Microsoft Excel",
+            "Customer Relationship Management Tools"
+          ],
+          "description": "Provided underwriting support for insurance transactions, ensuring compliance with company policies and regulatory requirements. Delivered high-quality customer service to internal and external stakeholders, liaised with clients to resolve queries, and processed documentation efficiently. Contributed to improved operational workflows and enhanced client satisfaction ratings."
+        }
+      ]
+    },
+    {
+      "name": "Saeed Iqbal",
+      "email": "saeed09.engr1@gmail.com",
+      "phone": "+92-313-9917010",
+      "location": "Islamabad, Pakistan",
+      "current_position": "Wireless Integration Engineer",
+      "current_company": "Prime -Hr. Huawei Client",
+      "experience_years": 9,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Telecommunication Engineering",
+        "university": "BUITEMS"
+      },
+      "technical_skills": [
+        "Wireless Integration",
+        "2G",
+        "3G",
+        "4G",
+        "5G NR",
+        "Huawei OSS 2020",
+        "OSS MAE",
+        "GSM",
+        "UMTS",
+        "LTE",
+        "New Radio (NR)",
+        "SRAN Scripting",
+        "NodeB Integration",
+        "ENodeB Integration",
+        "GNodeB Integration",
+        "Radio Access Network (RAN)"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Jazz - Mobilink Huawei MS Region II Wireless Integration",
+          "role": "Regional Team Lead",
+          "duration": "0.75 years",
+          "technologies": [
+            "Wireless Integration",
+            "Huawei OSS",
+            "GSM",
+            "UMTS",
+            "LTE",
+            "5G NR"
+          ],
+          "description": "Led regional operations for Jazz - Mobilink Huawei MS Region II, overseeing wireless integration activities across multiple sites. Managed technical teams to ensure timely pre-checks and post-checks for site integration, resolving operational issues efficiently. Coordinated with stakeholders to align integration schedules with network expansion goals, achieving improved service reliability and reduced downtime."
+        },
+        {
+          "project_name": "MS-STC Huawei/Nokia Western Region Operations",
+          "role": "Team Lead Operation",
+          "duration": "3.6 years",
+          "technologies": [
+            "Huawei OSS",
+            "Nokia RAN",
+            "GSM",
+            "UMTS",
+            "LTE",
+            "MW"
+          ],
+          "description": "Directed regional operations and maintenance for Huawei and Nokia equipment in the MS-STC Western Region. Managed preventive and corrective maintenance schedules, ensuring optimal network performance. Led cross-functional teams to implement upgrades and resolve critical network issues, resulting in enhanced service quality and reduced fault resolution time by 20%."
+        },
+        {
+          "project_name": "Smart Huawei Modernization Project / Change-Out",
+          "role": "Project Coordinator/Cluster Owner",
+          "duration": "3 years",
+          "technologies": [
+            "Huawei BTS",
+            "Transmission Nodes",
+            "GSM",
+            "LTE",
+            "MW"
+          ],
+          "description": "Coordinated field operations for the Smart Huawei Modernization Project, managing installation and commissioning of Huawei BTS and transmission nodes. Oversaw cluster-level activities, ensuring adherence to project timelines and quality standards. Successfully facilitated modernization and change-out processes, improving network capacity and coverage, and contributing to a 15% increase in customer satisfaction metrics."
+        }
+      ]
+    },
+    {
+      "name": "Mohammad Arqam Naeem Sahgal",
+      "email": "arqamnaeemsaighol@gmail.com",
+      "phone": "+92-311-026-0910",
+      "location": "Lahore, Pakistan",
+      "current_position": "Executive-Virtual Account Management",
+      "current_company": "Foodpanda-Delivery Hero",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FAST - National University of Computer and Emerging Sciences (NUCES)"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Tableau",
+        "Python",
+        "C++",
+        "MATLAB",
+        "Arduino",
+        "Proteus",
+        "HTML",
+        "PLC programming",
+        "MS Office",
+        "Excel",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vendor Relationship & Inventory KPI Management",
+          "role": "Executive-Virtual Account Management",
+          "duration": "2 years",
+          "technologies": [
+            "Salesforce",
+            "Tableau",
+            "Excel"
+          ],
+          "description": "Led an APAC initiative under the VKAM project to manage and expand relationships with over 1000 long-tail vendors per quarter. Oversaw inventory KPIs using Salesforce, Tableau, and Excel, ensuring operational efficiency and vendor performance improvements. Implemented data-driven strategies to optimize vendor engagement and retention, resulting in measurable increases in inventory accuracy and vendor satisfaction."
+        },
+        {
+          "project_name": "Asset Recovery Operations",
+          "role": "Associate-Collection & Recovery",
+          "duration": "0.5 years",
+          "technologies": [
+            "Excel",
+            "Inventory Management Tools"
+          ],
+          "description": "Managed the safe recovery process of foodpanda's assets from off-boarded inventory in Lahore. Coordinated with cross-functional teams to ensure timely and secure asset retrieval, maintaining accurate inventory records. Developed and implemented recovery tracking systems to reduce asset loss and improve operational accountability."
+        }
+      ]
+    },
+    {
+      "name": "Reham Shah",
+      "email": "reham.altaf2@gmail.com",
+      "phone": "+92-332-807-9859",
+      "location": "Valencia Town Lahore, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "THD Infinity",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "Bahria University"
+      },
+      "technical_skills": [
+        "C++",
+        "Java",
+        "HTML",
+        "CSS",
+        "Agile",
+        "Scrum",
+        "Business Intelligence",
+        "Salesforce",
+        "Odoo",
+        "Lead Generation",
+        "CRM Management",
+        "Bid Management",
+        "Email Marketing",
+        "Zoom Conferencing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Sales Automation and Lead Generation System",
+          "role": "Business Development Executive",
+          "duration": "3 years",
+          "technologies": [
+            "Salesforce",
+            "Odoo",
+            "Agile",
+            "Scrum",
+            "HTML",
+            "CSS"
+          ],
+          "description": "Led the development and implementation of a sales automation and lead generation system at THD Infinity. Collaborated with executives to define business objectives, optimized productivity by analyzing workflows, and identified improvement areas. Managed client projects related to software development, integrating CRM tools like Salesforce and Odoo. Generated high-quality leads through platforms such as Upwork, Fiverr, and LinkedIn, resulting in increased client acquisition and retention. Developed automation processes that streamlined lead generation and improved conversion rates."
+        },
+        {
+          "project_name": "Freelancing Platform Bidding and Client Acquisition",
+          "role": "Business Development Officer",
+          "duration": "0.25 years",
+          "technologies": [
+            "LinkedIn",
+            "Upwork",
+            "Fiverr",
+            "CRM Tools"
+          ],
+          "description": "Managed bidding activities across multiple freelancing platforms for Kodex Technologies, focusing on acquiring new clients for software development projects. Utilized LinkedIn for targeted lead generation and maintained client relationships through effective communication. Gathered technical requirements and ensured project scopes aligned with client needs, contributing to successful project onboarding."
+        },
+        {
+          "project_name": "Market Qualified Lead Conversion Process",
+          "role": "Sales Development Representative",
+          "duration": "0.5 years",
+          "technologies": [
+            "Salesforce",
+            "Email Marketing",
+            "Zoom"
+          ],
+          "description": "At TkXel, managed the conversion of market qualified leads into discovery calls, scheduling meetings via Zoom, and maintaining accurate client data in Salesforce CRM. Executed targeted email campaigns and follow-ups to nurture leads, resulting in improved conversion rates. Coordinated with sales teams to ensure seamless client engagement and onboarding."
+        }
+      ]
+    }
+  ]
+}

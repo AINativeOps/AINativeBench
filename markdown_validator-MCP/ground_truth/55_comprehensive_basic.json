@@ -1,0 +1,37 @@
+{
+  "issues": [
+    {
+      "line": 16,
+      "column": 3,
+      "description": "Inconsistent Unordered List Start style",
+      "severity": "error",
+      "rule_id": "MD004",
+      "rule_name": "ul-style"
+    },
+    {
+      "line": 32,
+      "column": 1,
+      "description": "Fenced code blocks should be surrounded by blank lines",
+      "severity": "error",
+      "rule_id": "MD031",
+      "rule_name": "blanks-around-fences"
+    },
+    {
+      "line": 43,
+      "column": 2,
+      "description": "Trailing spaces",
+      "severity": "error",
+      "rule_id": "MD009",
+      "rule_name": "no-trailing-spaces"
+    },
+    {
+      "line": 43,
+      "column": 2,
+      "description": "Multiple spaces after blockquote symbol",
+      "severity": "error",
+      "rule_id": "MD027",
+      "rule_name": "no-multiple-space-blockquote"
+    }
+  ],
+  "summary": "Found 4 issues: 1 ul-style, 1 blanks-around-fences, 1 no-trailing-spaces, 1 no-multiple-space-blockquote."
+}

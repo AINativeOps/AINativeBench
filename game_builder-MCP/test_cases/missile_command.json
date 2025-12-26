@@ -1,0 +1,4 @@
+{
+    "game_name": "Missile Command",
+    "description": "A defense game where enemy missiles fall from the sky toward 6 cities at the bottom. Player has 3 missile batteries. Click anywhere on screen to shoot a missile that explodes at that location. Enemy missiles caught in explosions are destroyed. Protect your cities. Level ends when all enemy missiles are destroyed or all hit the ground. Each surviving city awards bonus points. Game over when all cities are destroyed. Each level has more and faster enemy missiles."
+}

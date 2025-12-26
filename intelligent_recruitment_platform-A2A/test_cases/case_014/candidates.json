@@ -1,0 +1,329 @@
+{
+  "candidates": [
+    {
+      "name": "Shahbaz Akmal",
+      "email": "Sb144368@gmail.com",
+      "phone": "+92-342-524-5234",
+      "location": "Lahore, Pakistan",
+      "current_position": "Senior Business Development Executive",
+      "current_company": "Aspire Analytica Software Company Private Limited",
+      "experience_years": 7,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "University of the Punjab"
+      },
+      "technical_skills": [
+        "MS Office",
+        "Windows Installation",
+        "Internet Browsers",
+        "Business Development",
+        "Marketing Strategy",
+        "Team Management",
+        "Client Relationship Management",
+        "Administrative Management",
+        "Operations Management",
+        "Customer Service",
+        "Market Research",
+        "Sales Strategy"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Marketing Strategy and Team Leadership",
+          "role": "Marketing Assistant Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Office",
+            "Internet Browsers"
+          ],
+          "description": "As Marketing Assistant Manager at Orbit Marketing Consulting Company, Shahbaz oversaw the development and execution of marketing strategies across Lahore and Islamabad. He managed a team of marketers, coordinated campaigns, and ensured alignment with client objectives. His role involved market research, competitor analysis, and the creation of promotional materials, resulting in increased brand visibility and client acquisition. He successfully streamlined workflows and improved team productivity through effective leadership and use of digital tools."
+        },
+        {
+          "project_name": "Operational Management and Customer Service Enhancement",
+          "role": "Assistant Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Office"
+          ],
+          "description": "At Dominos in Hafizabad, Shahbaz assisted in managing daily operations, ensuring smooth service delivery in a high-volume environment. He supervised staff, handled customer inquiries, and implemented service improvements that enhanced customer satisfaction. His responsibilities included inventory management, scheduling, and adherence to quality standards. Through his efforts, the branch achieved improved operational efficiency and maintained high customer retention rates."
+        },
+        {
+          "project_name": "Business Development and Client Engagement",
+          "role": "Senior Business Development Executive",
+          "duration": "1 year",
+          "technologies": [
+            "MS Office",
+            "Internet Browsers"
+          ],
+          "description": "During his tenure at Aspire Analytica Software Company Private Limited, Shahbaz led business development initiatives, focusing on client acquisition and retention. He identified new market opportunities, developed proposals, and negotiated contracts. His strategic approach to client engagement resulted in expanded business partnerships and increased revenue streams. He collaborated with cross-functional teams to deliver tailored solutions, ensuring client satisfaction and long-term relationships."
+        }
+      ]
+    },
+    {
+      "name": "Hassan Arslan",
+      "email": "hha7222@gmail.com",
+      "phone": "+92-315-3111574",
+      "location": "Lahore, Pakistan",
+      "current_position": "Growth Executive",
+      "current_company": "Techilab",
+      "experience_years": 5,
+      "education": {
+        "degree": "High School",
+        "major": "General Studies",
+        "university": "Central Model School"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "Data Entry",
+        "Email Marketing",
+        "Salesforce",
+        "Mailchimp",
+        "ActiveCampaign",
+        "LinkedIn Marketing",
+        "Data Collection",
+        "Prospect Analysis",
+        "Data Verification",
+        "Zoominfo",
+        "Data.com",
+        "Lead411",
+        "Redscraper",
+        "Leadscraper"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Multi-Channel Lead Generation and Email Marketing Automation",
+          "role": "Growth Executive",
+          "duration": "1.5 years",
+          "technologies": [
+            "Salesforce",
+            "Mailchimp",
+            "ActiveCampaign",
+            "LinkedIn",
+            "Zoominfo",
+            "Data.com",
+            "Lead411",
+            "Redscraper",
+            "Leadscraper"
+          ],
+          "description": "At Techilab, Hassan spearheaded lead generation initiatives across multiple platforms including LinkedIn, Zoominfo, and Data.com. He managed comprehensive data entry tasks, ensuring accuracy and timeliness, and executed targeted email marketing campaigns using Salesforce, Mailchimp, and ActiveCampaign. His responsibilities included prospect analysis, data verification, and maintaining organized records to support business development. Hassan's efforts contributed to improved lead quality and streamlined marketing workflows."
+        },
+        {
+          "project_name": "Data-Driven Lead Acquisition and Marketing Campaigns",
+          "role": "Lead Generation Associate",
+          "duration": "3.3 years",
+          "technologies": [
+            "Salesforce",
+            "Mailchimp",
+            "ActiveCampaign",
+            "LinkedIn",
+            "Zoominfo",
+            "Data.com",
+            "Lead411",
+            "Redscraper",
+            "Leadscraper"
+          ],
+          "description": "During his tenure at GenITeam, Hassan executed large-scale lead generation projects using diverse tools and platforms. He performed meticulous data entry, verification, and prospect analysis to ensure high-quality leads. Hassan managed email marketing campaigns through Salesforce, Mailchimp, and ActiveCampaign, and leveraged LinkedIn for targeted outreach. His systematic approach to data management and marketing contributed to increased conversion rates and enhanced client acquisition strategies."
+        },
+        {
+          "project_name": "Lead and Email Data Management System",
+          "role": "Data Analyst",
+          "duration": "0.6 years",
+          "technologies": [
+            "LinkedIn",
+            "Oxyleads",
+            "Zoominfo",
+            "Lead411"
+          ],
+          "description": "At Avicenna Enterprise Solutions, Hassan focused on generating leads and email contacts from platforms such as LinkedIn, Oxyleads, Zoominfo, and Lead411. He ensured accurate data compilation, sorting, and verification, and maintained organized data files. His role involved managing source document routing and keeping precise records of completed work, which supported the company's data-driven marketing and sales efforts."
+        }
+      ]
+    },
+    {
+      "name": "Mohammad Arqam Naeem Sahgal",
+      "email": "arqamnaeemsaighol@gmail.com",
+      "phone": "+92-311-026-0910",
+      "location": "Lahore, Pakistan",
+      "current_position": "Executive-Virtual Account Management",
+      "current_company": "Foodpanda-Delivery Hero",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FAST - National University of Computer and Emerging Sciences (NUCES)"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Tableau",
+        "Python",
+        "C++",
+        "MATLAB",
+        "Arduino",
+        "Proteus",
+        "HTML",
+        "PLC programming",
+        "MS Office",
+        "Excel",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vendor Relationship and Inventory KPI Management",
+          "role": "Executive-Virtual Account Management",
+          "duration": "2 years",
+          "technologies": [
+            "Salesforce",
+            "Tableau",
+            "Excel"
+          ],
+          "description": "Led the APAC VKAM initiative to manage and expand relationships with over 1000 long-tail vendors per quarter. Oversaw inventory KPIs using Salesforce, Tableau, and Excel, ensuring operational efficiency and vendor performance improvements. Implemented data-driven strategies to enhance vendor engagement, resulting in measurable increases in inventory accuracy and fulfillment rates."
+        },
+        {
+          "project_name": "Asset Recovery Operations",
+          "role": "Associate-Collection & Recovery",
+          "duration": "0.33 years",
+          "technologies": [
+            "Excel",
+            "Data Management Tools"
+          ],
+          "description": "Managed off-boarded inventory for Foodpanda in Lahore, overseeing the safe recovery of company assets. Coordinated recovery operations, maintained accurate asset tracking records, and streamlined processes to reduce asset loss. Achieved timely recovery of high-value assets, minimizing operational disruptions."
+        },
+        {
+          "project_name": "Key Account Data Management",
+          "role": "Operations Intern",
+          "duration": "0.08 years",
+          "technologies": [
+            "Excel",
+            "MS Office"
+          ],
+          "description": "Maintained and updated data for key accounts, preparing weekly reports for management review. Ensured data accuracy and consistency, supporting operational decision-making. Contributed to improved reporting efficiency and data accessibility for the operations team."
+        }
+      ]
+    },
+    {
+      "name": "Sanam Abbas",
+      "email": "sanam.abbas.90210@gmail.com",
+      "phone": "+92-303-4371437",
+      "location": "Pakistan",
+      "current_position": "Sales Development Representative Technical Support",
+      "current_company": "Motive (Keeptruckin)",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science, Information Technology",
+        "university": "Unknown University"
+      },
+      "technical_skills": [
+        "GPS Devices",
+        "Dashcam Devices",
+        "Quality Assurance",
+        "Customer Support",
+        "Sales Development",
+        "Call Evaluation",
+        "Coaching Representatives",
+        "Visual Merchandising",
+        "Customer Relationship Management",
+        "Telecommunication",
+        "Technical Consulting",
+        "Product Knowledge Training"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vehicle Safety Device Consultation Program",
+          "role": "Sales Development Representative Technical Support",
+          "duration": "2 years",
+          "technologies": [
+            "GPS Devices",
+            "Dashcam Devices",
+            "Customer Support Tools"
+          ],
+          "description": "Provided technical consultation to firms on GPS and dashcam devices to enhance vehicle safety and compliance. Assisted in product selection, installation guidance, and troubleshooting. Delivered customer support to resolve technical issues, improving client satisfaction and retention rates. Collaborated with sales teams to identify eligible firms and promote adoption of safety technology."
+        },
+        {
+          "project_name": "Call Quality Improvement Initiative",
+          "role": "Quality Assurance/Customer Support",
+          "duration": "1.5 years",
+          "technologies": [
+            "Call Evaluation Tools",
+            "CRM Systems"
+          ],
+          "description": "Evaluated customer service calls to ensure adherence to quality standards and sales protocols. Provided coaching and feedback to representatives to improve communication skills and conversion rates. Developed quality assurance reports and collaborated with management to implement process improvements, resulting in measurable increases in customer satisfaction scores."
+        },
+        {
+          "project_name": "Customer Relationship Enhancement Program",
+          "role": "Customer Service/Telecommunicator",
+          "duration": "0.9 years",
+          "technologies": [
+            "CRM Systems",
+            "Telecommunication Tools"
+          ],
+          "description": "Managed customer relationships by addressing complaints, suggestions, and inquiries related to fabric products. Communicated promotional offers and updates to customers, enhancing engagement and loyalty. Coordinated with internal departments to ensure timely resolution of customer issues, contributing to improved service delivery and brand reputation."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Shoaib Ameen",
+      "email": "shoaibameen007@gmail.com",
+      "phone": "+92-334-3237007",
+      "location": "Lahore, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "Zameen.com",
+      "experience_years": 12,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Bahauddin Zakariya University, Multan"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Client Relationship Management",
+        "Business Development",
+        "Sales Strategy",
+        "Market Research",
+        "Financial Analysis",
+        "Account Management",
+        "Budgeting",
+        "Auditing",
+        "Customer Service",
+        "Negotiation",
+        "Revenue Tracking",
+        "Invoice Processing",
+        "Team Leadership",
+        "After-Sales Support"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Customer Relationship Enhancement and Sales Growth",
+          "role": "Project Manager",
+          "duration": "3.8 years",
+          "technologies": [
+            "CRM Systems",
+            "Microsoft Excel",
+            "Sales Reporting Tools"
+          ],
+          "description": "Led initiatives to strengthen customer relationships and promote Zameen.com's property services. Managed sales records, revenue tracking, and invoice processing while ensuring high-quality after-sales support. Collaborated cross-functionally to identify client needs, resulting in improved client retention and increased sales revenue. Oversaw multiple client accounts, implemented process improvements, and leveraged CRM tools to streamline communication and reporting."
+        },
+        {
+          "project_name": "Financial Growth Strategy and Market Expansion",
+          "role": "Relationship Manager",
+          "duration": "0.9 years",
+          "technologies": [
+            "Market Research Tools",
+            "Microsoft Office Suite"
+          ],
+          "description": "Developed and executed growth strategies for Askari Bank Ltd. focusing on financial gain and customer satisfaction. Conducted comprehensive market research to identify new opportunities, arranged meetings with prospective clients, and built strong business relationships. Achieved measurable increases in client acquisition and contributed to revenue growth through targeted outreach and service optimization."
+        },
+        {
+          "project_name": "Banking Client Acquisition and Service Optimization",
+          "role": "Relationship Manager",
+          "duration": "2.4 years",
+          "technologies": [
+            "CRM Systems",
+            "Microsoft Excel",
+            "Customer Feedback Tools"
+          ],
+          "description": "Managed client relationships at Faysal Bank Ltd., identifying new market opportunities and customer needs. Promoted banking products and services, provided after-sales support, and maintained high customer satisfaction levels. Successfully expanded the client base through strategic marketing and relationship-building efforts, contributing to sustained business growth."
+        }
+      ]
+    }
+  ]
+}

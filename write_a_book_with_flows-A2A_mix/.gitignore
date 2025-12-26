@@ -1,0 +1,11 @@
+.venv
+__pycache__/
+logs/
+.vscode/
+zzz*/
+docs/
+
+test_results/
+
+
+.DS_Store

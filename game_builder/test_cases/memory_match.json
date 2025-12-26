@@ -1,0 +1,4 @@
+{
+    "game_name": "Memory Match",
+    "description": "A card matching game with a 4x4 grid of face-down cards (8 pairs). Click a card to flip it over. Click a second card to flip it. If the two cards match, they stay face-up. If they don't match, both flip back face-down after 1 second. Goal is to match all pairs. Display number of moves and time elapsed. When all pairs are matched, show completion message with moves and time. 'New Game' button to restart."
+}

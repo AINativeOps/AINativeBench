@@ -1,0 +1,331 @@
+{
+  "candidates": [
+    {
+      "name": "Sanam Abbas",
+      "email": "sanam.abbas.90210@gmail.com",
+      "phone": "+92-303-4371437",
+      "location": "Pakistan",
+      "current_position": "Sales Development Representative",
+      "current_company": "Motive (Keeptruckin)",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science, Information Technology",
+        "university": "Unknown University"
+      },
+      "technical_skills": [
+        "GPS Devices",
+        "Dashcam Devices",
+        "Quality Assurance",
+        "Customer Support",
+        "Technical Support",
+        "Sales Development",
+        "Call Evaluation",
+        "Coaching",
+        "Visual Merchandising",
+        "Customer Relationship Management",
+        "Telecommunication",
+        "Troubleshooting",
+        "Product Consultation",
+        "Vehicle Security Solutions"
+      ],
+      "project_experience": [
+        {
+          "project_name": "GPS and Dashcam Technical Consultation Program",
+          "role": "Sales Development Representative Technical Support",
+          "duration": "2 years",
+          "technologies": [
+            "GPS Devices",
+            "Dashcam Devices",
+            "Customer Support Tools"
+          ],
+          "description": "Provided technical consultation to firms on GPS and dashcam devices to enhance vehicle security. Assisted clients in selecting appropriate solutions based on operational needs, delivering product demonstrations and technical specifications. Collaborated with sales teams to identify eligible firms, resulting in increased adoption rates. Offered post-sales technical support and troubleshooting, ensuring optimal device performance and customer satisfaction."
+        },
+        {
+          "project_name": "Call Quality Improvement and Coaching Initiative",
+          "role": "Quality Assurance/Customer Support",
+          "duration": "1.5 years",
+          "technologies": [
+            "Call Monitoring Software",
+            "CRM Systems"
+          ],
+          "description": "Evaluated customer service calls for quality and compliance with company standards. Provided coaching and feedback to representatives to improve sales techniques and customer interaction quality. Developed quality benchmarks and reporting mechanisms to track performance improvements. Contributed to a measurable increase in customer satisfaction scores and sales conversion rates through targeted coaching interventions."
+        },
+        {
+          "project_name": "Customer Relationship and Service Enhancement",
+          "role": "Customer Service/Telecommunicator",
+          "duration": "0.9 years",
+          "technologies": [
+            "CRM Systems",
+            "Telecommunication Tools"
+          ],
+          "description": "Managed customer relationships by addressing complaints, suggestions, and inquiries regarding fabric products. Communicated promotional offers and updates to customers, enhancing engagement and loyalty. Coordinated with internal teams to resolve issues promptly, improving service turnaround times. Played a key role in maintaining positive customer experiences and supporting sales growth through proactive communication."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Kalim",
+      "email": "mkalim70@gmail.com",
+      "phone": "+92-321-9474340",
+      "location": "Lahore, Pakistan",
+      "current_position": "Market Research Consultant",
+      "current_company": "AkzoNobel Pakistan",
+      "experience_years": 2,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "Lahore University of Management Sciences"
+      },
+      "technical_skills": [
+        "Data Visualization",
+        "Reporting",
+        "Microsoft Office",
+        "Tableau",
+        "SQL",
+        "R",
+        "Market Research",
+        "Operations Management",
+        "SAP",
+        "HSE Compliance",
+        "Team Leadership",
+        "Cost Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Powder Coating Market Demand Analysis",
+          "role": "Market Research Consultant",
+          "duration": "5 months",
+          "technologies": [
+            "Tableau",
+            "SQL",
+            "Microsoft Office",
+            "R"
+          ],
+          "description": "Researched and analyzed potential demand for AkzoNobel's Interpon brand within the consumer electronics manufacturing sector. Conducted interviews and data analysis to identify powder coating requirements, delivering actionable insights that supported strategic exploration of a new vertical. Findings informed market entry decisions and potential growth opportunities."
+        },
+        {
+          "project_name": "Cooling Tower Cost Optimization",
+          "role": "Management Associate (Operations: Utilities)",
+          "duration": "1.1 years",
+          "technologies": [
+            "SAP",
+            "Microsoft Office"
+          ],
+          "description": "Performed in-depth operational analysis of cooling tower systems, achieving a 14% reduction in chemical dosing costs. Led a team of 12 field operators, overseeing daily operations, maintenance reporting, and work permit preparation. Delivered weekly safety talks and conducted training for 12 non-management associates and 4 interns, ensuring adherence to HSE principles."
+        },
+        {
+          "project_name": "Warehouse Safety and Evacuation Planning",
+          "role": "Sales Intern",
+          "duration": "2 months",
+          "technologies": [
+            "Microsoft Office"
+          ],
+          "description": "Developed comprehensive emergency evacuation plans for ten warehouses in Pakistan's North Zone, reducing potential safety incidents affecting over 20 employees. Collaborated with the HSE department to train warehouse officers and conducted operational audits to ensure compliance and readiness."
+        }
+      ]
+    },
+    {
+      "name": "Hasan Rehman",
+      "email": "hasanrehman@yahoo.com",
+      "phone": "+92-334-0298469",
+      "location": "Karachi, Pakistan",
+      "current_position": "Data Scientist II",
+      "current_company": "AFINITI",
+      "experience_years": 3,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical and Electronics Engineering",
+        "university": "National University of Sciences and Technology"
+      },
+      "technical_skills": [
+        "Python",
+        "R",
+        "SQL",
+        "C++",
+        "Greenplum",
+        "RStudio",
+        "Git",
+        "MATLAB",
+        "Scikit-learn",
+        "NumPy",
+        "Pandas",
+        "Seaborn",
+        "Matplotlib",
+        "PLC Programming",
+        "RS Logix 500"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Telecom Sales Optimization via Contact Center Pairing",
+          "role": "Data Scientist II",
+          "duration": "2.75 years",
+          "technologies": [
+            "Python",
+            "R",
+            "SQL",
+            "NumPy",
+            "Pandas",
+            "Scikit-learn",
+            "Seaborn",
+            "Matplotlib",
+            "Greenplum",
+            "Deepchecks",
+            "Evidently"
+          ],
+          "description": "Led the development and deployment of statistical models that optimized contact center pairing for leading Korean telecommunications companies, resulting in measurable monthly sales increases. Conducted extensive exploratory data analysis and feature engineering using Python, R, and SQL, applied feature selection techniques, and trained supervised machine learning models. Automated CRM table creation through SQL pipelines, ensured data integrity, and implemented feature monitoring tools to detect drifts and anomalies. Delivered clear visualizations to stakeholders, contributing to the successful onboarding of three new accounts and expanding Afiniti’s client portfolio."
+        },
+        {
+          "project_name": "Kiosk Hardware Troubleshooting and Firmware Testing",
+          "role": "Customer Support Engineer",
+          "duration": "0.5 years",
+          "technologies": [
+            "Firmware Testing",
+            "Hardware Troubleshooting",
+            "PCB Analysis",
+            "Bulk Cash Acceptors",
+            "Passport Scanners"
+          ],
+          "description": "Performed research, development, and troubleshooting of kiosk hardware components including bulk cash acceptors, passport scanners, and electronic PCBs. Tested and validated firmware updates, ensuring smooth deployment across online devices. Collaborated with the software development team to roll out patches, improving device reliability and customer satisfaction."
+        },
+        {
+          "project_name": "PLC Automation in Fertilizer Plant",
+          "role": "Instruments Intern",
+          "duration": "0.1 years",
+          "technologies": [
+            "PLC Programming",
+            "RS Logix 500",
+            "Measurement Technologies"
+          ],
+          "description": "Studied and documented various measurement technologies used in a fertilizer plant. Developed and implemented PLC programs to automate basic processes, gaining hands-on experience in industrial automation and control systems."
+        }
+      ]
+    },
+    {
+      "name": "Aakash Nazir",
+      "email": "akash123f@outlook.com",
+      "phone": "+92-348-4356062",
+      "location": "Bahria Orchard, Lahore, Pakistan",
+      "current_position": "Manager Sales",
+      "current_company": "Softbeats International",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Sales & Marketing",
+        "university": "University of Engineering and Technology Lahore"
+      },
+      "technical_skills": [
+        "Microsoft Word",
+        "Microsoft PowerPoint",
+        "VLOOKUP",
+        "Pivot Tables",
+        "SUMIF",
+        "INDEX",
+        "SPSS",
+        "Nvivo",
+        "SAP Accounting",
+        "ERP Solutions"
+      ],
+      "project_experience": [
+        {
+          "project_name": "National and International Sales Expansion",
+          "role": "Manager Sales",
+          "duration": "4.5 years",
+          "technologies": [
+            "SAP Accounting",
+            "ERP Solutions",
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "VLOOKUP",
+            "Pivot Tables"
+          ],
+          "description": "Led strategic business development initiatives at Softbeats International, expanding operations into multiple cities across Pakistan and securing one international partner. Developed and executed annual and monthly sales forecasts, achieving consistent monthly sales targets. Managed the full sales cycle from lead qualification to solution deployment, aligned sales and marketing goals, and monitored market trends to adapt strategies. Successfully increased company sales turnover through targeted client acquisition, renewal contracts, and effective partner management."
+        },
+        {
+          "project_name": "Public Relations and Student Engagement Campaigns",
+          "role": "Relationship Officer",
+          "duration": "1.25 years",
+          "technologies": [
+            "SPSS",
+            "Microsoft Word",
+            "Microsoft PowerPoint"
+          ],
+          "description": "At The University of Lahore, designed and implemented public relations strategies, including TV commercials, to enhance institutional visibility and student engagement. Provided critical support to the accounts collection team, resolving bank account reconciliation issues. Collaborated with student affairs to address student concerns, coordinated programs aimed at improving the student experience, and maintained ongoing consultation with stakeholders to ensure service quality and responsiveness."
+        },
+        {
+          "project_name": "Retail Outlet Conversion and Marketing Campaigns",
+          "role": "Marketing Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "ERP Solutions"
+          ],
+          "description": "Worked at Friesland Campina & Engro Pakistan Limited to develop creative sales tools such as presentations, trend reports, and product data sheets. Successfully converted competitor outlets into exclusive Engro outlets while retaining existing customers. Managed merchandising, display integrity, and freezer purity standards. Consistently met sales targets through new customer acquisition and retention strategies, and oversaw traditional and social media marketing campaigns to boost sales and engagement."
+        }
+      ]
+    },
+    {
+      "name": "Mohammad Arqam Naeem Sahgal",
+      "email": "arqamnaeemsaighol@gmail.com",
+      "phone": "+92-311-026-0910",
+      "location": "Lahore, Pakistan",
+      "current_position": "Executive-Virtual Account Management",
+      "current_company": "Foodpanda-Delivery Hero",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FAST - National University of Computer and Emerging Sciences"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Tableau",
+        "Python",
+        "C++",
+        "MATLAB",
+        "Arduino",
+        "Proteus",
+        "HTML",
+        "PLC programming",
+        "MS Office",
+        "Excel",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vendor Inventory KPI Management",
+          "role": "Executive-Virtual Account Management",
+          "duration": "2 years",
+          "technologies": [
+            "Salesforce",
+            "Tableau",
+            "Excel"
+          ],
+          "description": "Managed and expanded relationships with over 1000 long tail vendors per quarter as part of the APAC VKAM project. Oversaw and optimized inventory KPIs using Salesforce, Tableau, and Excel, resulting in measurable improvements in vendor performance and inventory health. Coordinated with cross-functional teams to ensure operational targets were met and implemented data-driven strategies to enhance vendor engagement."
+        },
+        {
+          "project_name": "Asset Recovery Operations",
+          "role": "Associate-Collection & Recovery",
+          "duration": "0.3 years",
+          "technologies": [
+            "Excel",
+            "Operational Reporting"
+          ],
+          "description": "Oversaw the recovery process for off-boarded inventory in Lahore, ensuring safe and efficient retrieval of company assets. Maintained accurate records of recovered items, coordinated with field teams, and streamlined recovery workflows to minimize asset loss and improve operational efficiency."
+        },
+        {
+          "project_name": "IoT-Based Water Tank System Development",
+          "role": "Electrical Engineering Student",
+          "duration": "1 year",
+          "technologies": [
+            "Arduino",
+            "MATLAB",
+            "Proteus",
+            "PLC programming"
+          ],
+          "description": "Designed and developed AQUA TRUCE, an IoT-based water tank monitoring and control system as a final year project. Integrated sensors and microcontrollers to automate water level management, implemented real-time monitoring, and tested system functionality using simulation tools. Delivered a functional prototype demonstrating improved water usage efficiency."
+        }
+      ]
+    }
+  ]
+}

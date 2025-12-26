@@ -1,0 +1,4 @@
+{
+  "topic": "Node.js File Handling, Next.js Development",
+  "description": "NodeJS 20 showing files as directory using fs module - I've a NextJS 14.0.2 application, and currently running NodeJS v20.9.0. I'm trying to read all the files and folders in a directory recursively, and fetch each one's metadata. My current code is - const foldersArr = ; const filesArr = ; const fileDetails = fs.lstatSync; //for a specified path //here, list item is a metadata object if(fileDetails.isDirectory("
+}

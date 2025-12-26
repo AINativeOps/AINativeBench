@@ -1,0 +1,313 @@
+{
+  "candidates": [
+    {
+      "name": "Muhammad Shoaib Ameen",
+      "email": "shoaibameen007@gmail.com",
+      "phone": "+92-334-3237007",
+      "location": "Lahore, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "Zameen.com",
+      "experience_years": 12,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Commerce",
+        "university": "Bahauddin Zakariya University, Multan"
+      },
+      "technical_skills": [
+        "Project Management",
+        "Client Relationship Management",
+        "Business Development",
+        "Sales Strategy",
+        "Market Research",
+        "Financial Analysis",
+        "Account Management",
+        "Customer Service",
+        "Revenue Tracking",
+        "Negotiation",
+        "After-sales Support",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Customer Relationship and Sales Growth Initiative",
+          "role": "Project Manager",
+          "duration": "3.9 years",
+          "technologies": [
+            "CRM Systems",
+            "Sales Tracking Tools",
+            "Microsoft Excel"
+          ],
+          "description": "Led initiatives to build and maintain strong customer relationships while promoting Zameen.com’s products and services. Oversaw sales tracking, revenue monitoring, and invoice management, ensuring accurate records and timely after-sales support. Collaborated with cross-functional teams to enhance client satisfaction and retention, contributing to measurable business growth and improved customer engagement."
+        },
+        {
+          "project_name": "Financial Growth and Market Expansion Strategy",
+          "role": "Relationship Manager",
+          "duration": "0.9 years",
+          "technologies": [
+            "CRM Systems",
+            "Market Research Tools",
+            "Microsoft Office Suite"
+          ],
+          "description": "Developed and implemented a growth strategy for Askari Bank Ltd. focused on financial gain and customer satisfaction. Conducted market research to identify new opportunities, arranged and led business meetings with prospective clients, and fostered long-term relationships. Achieved increased client acquisition and expanded the bank’s market presence through targeted outreach and strategic planning."
+        },
+        {
+          "project_name": "Banking Client Acquisition and Service Enhancement",
+          "role": "Relationship Manager",
+          "duration": "2.4 years",
+          "technologies": [
+            "CRM Systems",
+            "Sales Management Tools",
+            "Microsoft Excel"
+          ],
+          "description": "Managed client relationships for Faysal Bank Ltd., identifying new market opportunities and customer needs. Promoted banking products and services, provided after-sales support, and ensured high levels of customer satisfaction. Successfully increased client base and contributed to revenue growth through proactive engagement and tailored financial solutions."
+        }
+      ]
+    },
+    {
+      "name": "Mohammad Arqam Naeem Sahgal",
+      "email": "arqamnaeemsaighol@gmail.com",
+      "phone": "+92-311-0260910",
+      "location": "Lahore, Pakistan",
+      "current_position": "Executive - Virtual Account Management",
+      "current_company": "Foodpanda - Delivery Hero",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FAST - National University of Computer and Emerging Sciences"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Tableau",
+        "Python",
+        "C++",
+        "MATLAB",
+        "Arduino",
+        "Proteus",
+        "HTML",
+        "PLC programming",
+        "MS Office",
+        "Excel",
+        "Data Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vendor Relationship and KPI Management for APAC VKAM Project",
+          "role": "Executive - Virtual Account Management",
+          "duration": "2 years",
+          "technologies": [
+            "Excel",
+            "Tableau",
+            "Salesforce"
+          ],
+          "description": "Led the APAC VKAM initiative at Foodpanda, managing relationships with over 1000 long-tail vendors per quarter. Oversaw and optimized inventory KPIs using Excel, Tableau, and Salesforce, resulting in measurable improvements in vendor performance and operational efficiency. Coordinated cross-functional teams to ensure timely execution of account strategies, implemented data-driven insights to enhance vendor engagement, and contributed to regional operational growth."
+        },
+        {
+          "project_name": "Asset Recovery and Off-boarded Inventory Management",
+          "role": "Associate - Collection & Recovery",
+          "duration": "0.3 years",
+          "technologies": [
+            "Excel",
+            "Inventory Management Tools"
+          ],
+          "description": "Managed Foodpanda's off-boarded inventory in Lahore, ensuring the safe recovery of company assets. Developed and maintained accurate asset tracking systems, coordinated with vendors and internal teams to streamline recovery processes, and minimized asset loss through effective operational oversight."
+        }
+      ]
+    },
+    {
+      "name": "Zohaib Shehzad",
+      "email": "zshehzad28@gmail.com",
+      "phone": "+92-302-1678782",
+      "location": "Pakistan",
+      "current_position": "Sr. Business Development Manager",
+      "current_company": "Cherry Bytes Technologies",
+      "experience_years": 5,
+      "education": {
+        "degree": "Master's",
+        "major": "Information Technologies",
+        "university": "University of Sargodha"
+      },
+      "technical_skills": [
+        "Business Development",
+        "Client Acquisition",
+        "Contract Negotiation",
+        "New Business Development",
+        "Order Management",
+        "Performance Metrics",
+        "Quality Control",
+        "Revenue Generation",
+        "Project Management",
+        "Stakeholder Communication",
+        "Process Improvement",
+        "Customer Relationship Management",
+        "Strategic Planning"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Acquisition and Revenue Growth Initiative",
+          "role": "Technical Project Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "CRM Systems",
+            "Performance Metrics Tools",
+            "Strategic Planning Frameworks"
+          ],
+          "description": "Led initiatives to establish and strengthen relationships with key decision-makers, driving significant revenue growth for Cherry Bytes Technologies. Managed the full business development lifecycle, from identifying opportunities to negotiating and closing long-term agreements. Implemented KPIs to monitor progress and optimize strategies. Acted as a technical liaison between engineering, procurement, sales, and quality assurance teams, ensuring seamless project execution. Developed processes to capture and integrate customer feedback into product development, enhancing client satisfaction and retention."
+        },
+        {
+          "project_name": "Business Expansion and KPI Implementation",
+          "role": "Business Development Manager",
+          "duration": "1 year",
+          "technologies": [
+            "CRM Systems",
+            "Data Analysis Tools",
+            "Email Marketing Platforms"
+          ],
+          "description": "At Amrood Labs, spearheaded marketing initiatives and strategic plans to generate new business opportunities. Engaged potential clients through multiple channels including phone, email, and in-person meetings. Maintained detailed client records and account information to support targeted follow-ups. Established and monitored KPIs to assess business performance, enabling data-driven decision-making and improved operational efficiency."
+        },
+        {
+          "project_name": "Territory Revenue Growth and Contract Negotiation",
+          "role": "Sr. Business Development Manager",
+          "duration": "3 years",
+          "technologies": [
+            "Contract Management Tools",
+            "CRM Systems",
+            "Market Research Tools"
+          ],
+          "description": "At KP Leads, identified and pursued high-value business opportunities within assigned territories, resulting in notable revenue increases. Successfully negotiated and secured long-term agreements with new clients, strengthening the company’s market position. Applied market research insights to tailor proposals and solutions, ensuring alignment with client needs and maximizing profitability."
+        }
+      ]
+    },
+    {
+      "name": "Shaheer Asif",
+      "email": "shaheerasif@gmail.com",
+      "phone": "+92-313-376-3333",
+      "location": "Faisalabad, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "CCJM Solutions",
+      "experience_years": 4,
+      "education": {
+        "degree": "Master's",
+        "major": "Project Management",
+        "university": "University of Management and Technology Lahore (UMT)"
+      },
+      "technical_skills": [
+        "Agile Project Management",
+        "Web Development",
+        "E-commerce Management",
+        "Project Management",
+        "Jira",
+        "Cloud Migration",
+        "Digital Marketing",
+        "Mock-up Design",
+        "Resource Planning",
+        "Time Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Contact Center Cloud Migration",
+          "role": "Project Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Agile Project Management",
+            "Cloud Migration",
+            "E-commerce Development",
+            "Digital Marketing",
+            "Jira"
+          ],
+          "description": "Led multiple client contact center cloud adoption and migration projects, collaborating directly with the CEO and IT teams to assess requirements and draft mobilization plans. Oversaw IT support staff, ensuring timely delivery of solutions. Designed and developed customized e-commerce websites tailored to client specifications and supported post-launch digital marketing campaigns, resulting in improved client operational efficiency and enhanced online sales performance."
+        },
+        {
+          "project_name": "E-commerce Website Development and Customization",
+          "role": "Web Developer and Assistant Project Manager",
+          "duration": "0.75 years",
+          "technologies": [
+            "Web Development",
+            "E-commerce Platforms",
+            "Jira",
+            "Graphic Design Tools"
+          ],
+          "description": "Developed and customized multiple e-commerce websites, collaborating with the graphics team to prepare client mock-ups. Assisted the Project Manager in monitoring project progress and ensuring adherence to timelines. Utilized Jira for task tracking and resource allocation, contributing to improved project delivery speed and client satisfaction."
+        },
+        {
+          "project_name": "E-commerce Business Process Digitization",
+          "role": "E-commerce Manager",
+          "duration": "2 years",
+          "technologies": [
+            "E-commerce Management",
+            "Stakeholder Communication",
+            "Resource Planning",
+            "Logistics Coordination"
+          ],
+          "description": "Designed and implemented business processes to transition operations online for a hosiery manufacturing company. Coordinated with logistics partners and platform developers to ensure smooth integration of systems. Maintained close communication with key stakeholders and managed resource planning and scheduling, resulting in a successful online launch and increased market reach."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Umar Khalid",
+      "email": "0303umar@gmail.com",
+      "phone": "+92-303-400-3301",
+      "location": "Bahawalnagar, Pakistan",
+      "current_position": "Business Development Executive",
+      "current_company": "Innovage.io",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Business Administration (Marketing)",
+        "university": "Namal University, Mianwali"
+      },
+      "technical_skills": [
+        "MS Word",
+        "MS Excel",
+        "MS PowerPoint",
+        "MS Project Management",
+        "Tableau",
+        "SAP",
+        "Lead Generation",
+        "Cold Calling",
+        "Email Marketing",
+        "Business Development",
+        "Market Research",
+        "Sales Strategy",
+        "HR Operations"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Sales Lead Generation and Partner Relationship Management",
+          "role": "Business Development Executive",
+          "duration": "2 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "Tableau",
+            "Email Marketing",
+            "Cold Calling"
+          ],
+          "description": "Led efforts to identify and qualify new sales leads through networking and online research, resulting in a significant increase in qualified prospects. Managed cold calling and email campaigns to build and maintain strong relationships with partners. Represented the company at conferences, meetings, and industry events to enhance brand visibility and expand the business network."
+        },
+        {
+          "project_name": "HR Recruitment and Onboarding Process Optimization",
+          "role": "HR Intern",
+          "duration": "0.25 years",
+          "technologies": [
+            "MS Word",
+            "MS Excel",
+            "Email Communication"
+          ],
+          "description": "Administered end-to-end hiring processes for various company profiles, including job postings, candidate screening, and communication with both candidates and hiring managers. Streamlined recruitment workflows, improving candidate processing efficiency and enhancing communication between HR and operational departments."
+        },
+        {
+          "project_name": "Marketing Strategy Development for Beverage Products",
+          "role": "Sales & Marketing Intern",
+          "duration": "0.1 years",
+          "technologies": [
+            "MS PowerPoint",
+            "MS Excel",
+            "Market Research Tools"
+          ],
+          "description": "Contributed to the development of marketing strategies by providing research insights and creative ideas. Assisted in detailing, designing, and implementing marketing plans for various beverage products, supporting promotional campaigns and enhancing brand positioning in competitive markets."
+        }
+      ]
+    }
+  ]
+}

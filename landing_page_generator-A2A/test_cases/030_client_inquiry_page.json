@@ -1,0 +1,16 @@
+{
+  "name": "client_inquiry_page",
+  "description": "Smart contact page for agencies",
+  "category": "agency_tools",
+  "idea": "Route inquiries by budget, scope, and timeline. Auto‑responses share pricing and calendars. CRM sync avoids duplicates.",
+  "key_features": [
+    "intake routing",
+    "auto responses",
+    "calendar links",
+    "crm sync",
+    "file upload",
+    "spam shield",
+    "sla alerts",
+    "analytics"
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "candidates": [
+    {
+      "name": "Iqra Shaheen",
+      "email": "iqrashaheen1309@gmail.com",
+      "phone": "+92-302-041-0952",
+      "location": "Lahore, Pakistan",
+      "current_position": "Product Specialist - Tech",
+      "current_company": "EMPG Labs",
+      "experience_years": 4,
+      "education": {
+        "degree": "Master's",
+        "major": "Corporate Strategy",
+        "university": "University of Management and Technology"
+      },
+      "technical_skills": [
+        "Cypress",
+        "Mocha",
+        "Chai Assertions",
+        "JavaScript",
+        "SQL Server",
+        "SQL Queries",
+        "Asana",
+        "Jira",
+        "Postman",
+        "SCRUM",
+        "Adobe XD",
+        "Google Analytics",
+        "Firebase",
+        "Data Studio",
+        "Metabase"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Digital Product Strategy and Management",
+          "role": "Product Specialist - Tech",
+          "duration": "1.5 years",
+          "technologies": [
+            "Adobe XD",
+            "SCRUM",
+            "Google Analytics",
+            "Firebase",
+            "Data Studio",
+            "SQL Server",
+            "Cypress",
+            "Mocha",
+            "Chai Assertions",
+            "Postman",
+            "Jira",
+            "Asana"
+          ],
+          "description": "Led the strategy, prototyping, and management of multiple digital products at EMPG Labs. Defined product roadmaps, prepared PRDs/specs, and prioritized features based on data-driven pain point analysis. Managed cross-functional communication between engineering, marketing, sales, and customer support. Conducted QA testing for major and minor releases, ensuring smooth delivery of features. Utilized analytics tools such as Google Analytics, Firebase, and Data Studio to monitor performance and inform product decisions."
+        },
+        {
+          "project_name": "Warehouse Operations Optimization",
+          "role": "Operations Lead",
+          "duration": "0.75 years",
+          "technologies": [
+            "Metabase",
+            "SQL Queries",
+            "SCRUM"
+          ],
+          "description": "Oversaw end-to-end inventory and warehouse operations at Airlift Technologies, aligning processes with strategic targets. Tested operational applications for store operators, provided technical support, and analyzed warehouse performance using Metabase. Implemented process improvements to enhance operational efficiency and reduce bottlenecks."
+        },
+        {
+          "project_name": "E-Commerce Platform Management",
+          "role": "E-Commerce Specialist/Project Manager",
+          "duration": "0.5 years",
+          "technologies": [
+            "SEO Tools",
+            "Adobe XD",
+            "SQL Queries"
+          ],
+          "description": "Managed web operations for Vivid Ads Australia, including SEO optimization, brand guideline enforcement, inventory allocation, and quality assurance testing. Directed resource allocation, vendor coordination, and profitability management. Provided technical direction to design and dispatch teams, ensuring timely and high-quality deliverables."
+        }
+      ]
+    },
+    {
+      "name": "Aakash Nazir",
+      "email": "akash123f@outlook.com",
+      "phone": "+92-348-4356062",
+      "location": "Bahria Orchard, Lahore, Pakistan",
+      "current_position": "Manager Sales",
+      "current_company": "Softbeats International",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Sales & Marketing",
+        "university": "University of Engineering and Technology Lahore"
+      },
+      "technical_skills": [
+        "Microsoft Word",
+        "Microsoft PowerPoint",
+        "VLOOKUP",
+        "Pivot Tables",
+        "SUMIF",
+        "INDEX",
+        "SPSS",
+        "Nvivo",
+        "SAP Accounting",
+        "ERP solutions"
+      ],
+      "project_experience": [
+        {
+          "project_name": "National and International Sales Expansion",
+          "role": "Manager Sales",
+          "duration": "4.5 years",
+          "technologies": [
+            "SAP Accounting",
+            "ERP solutions",
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "VLOOKUP",
+            "Pivot Tables"
+          ],
+          "description": "Led business development initiatives at Softbeats International, expanding operations into multiple cities across Pakistan and securing one international partner. Developed annual and monthly sales forecasts, projected revenue, and ensured timely achievement of monthly sales targets. Managed lead conversion into successful contracts, renewal agreements, and strategic territory planning. Conducted face-to-face product demonstrations, monitored market trends, and aligned sales and marketing goals to meet company objectives, resulting in significant increases in company sales turnover."
+        },
+        {
+          "project_name": "University Public Relations and Revenue Growth",
+          "role": "Relationship Officer",
+          "duration": "1.25 years",
+          "technologies": [
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "SPSS",
+            "Nvivo"
+          ],
+          "description": "At The University of Lahore, developed and executed public relations strategies and campaigns, including TV commercials, to support institutional business goals and increase revenues. Provided assistance to accounts collection teams, handled bank account reconciliations, and resolved student issues in collaboration with the student affairs department. Coordinated and promoted programs aimed at enhancing the student experience, maintaining broad-based consultation and collaboration with students to improve satisfaction and engagement."
+        },
+        {
+          "project_name": "Retail Outlet Conversion and Sales Growth",
+          "role": "Marketing Officer",
+          "duration": "0.75 years",
+          "technologies": [
+            "Microsoft Word",
+            "Microsoft PowerPoint",
+            "ERP solutions"
+          ],
+          "description": "At Friesland Campina & Engro Pakistan Limited, developed creative sales tools including presentations, trend reports, and product data sheets to drive customer engagement. Successfully converted competitor outlets into exclusive Engro outlets, retained existing customers, and monitored merchandising standards. Oversaw traditional and social media marketing campaigns to boost sales turnover, conducted regular customer meetings, and maintained high standards of product display and freezer integrity."
+        }
+      ]
+    },
+    {
+      "name": "Hashaam Jamal",
+      "email": "hashaam.butt24@gmail.com",
+      "phone": "+92-302-5464456",
+      "location": "Lahore, Pakistan",
+      "current_position": "Area Sales Manager",
+      "current_company": "Healthwire PVT LTD",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration (Sales and Marketing)",
+        "university": "Superior University Lahore"
+      },
+      "technical_skills": [
+        "Sales Management",
+        "Market Development",
+        "Team Leadership",
+        "Client Relationship Management",
+        "Territory Management",
+        "Strategic Planning",
+        "Business Development",
+        "Performance Analysis",
+        "Customer Acquisition",
+        "Account Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "National Sales Expansion Strategy",
+          "role": "Area Sales Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Sales Management",
+            "Market Development",
+            "Team Leadership",
+            "Performance Analysis"
+          ],
+          "description": "As Area Sales Manager at Healthwire PVT LTD, Hashaam led sales operations across multiple regions, developing and implementing strategies to increase market share. He managed high-performing teams, optimized sales processes, and achieved top performance recognition in 2021. His leadership contributed to significant revenue growth and improved customer acquisition rates."
+        },
+        {
+          "project_name": "Territory Sales Growth Initiative",
+          "role": "Territory Sales Manager",
+          "duration": "1.6 years",
+          "technologies": [
+            "Territory Management",
+            "Client Relationship Management",
+            "Business Development",
+            "Account Management"
+          ],
+          "description": "At Oliver Skin Science, Hashaam spearheaded territory sales initiatives, managing client accounts and driving business growth. He identified new market opportunities, strengthened customer relationships, and consistently exceeded sales targets, earning recognition as Best Sales Person in 2020."
+        },
+        {
+          "project_name": "Telecom Merchandising Optimization",
+          "role": "Merchandiser Officer",
+          "duration": "1 year",
+          "technologies": [
+            "Merchandising",
+            "Sales Support",
+            "Customer Engagement"
+          ],
+          "description": "In his role at Zong Regional Office, Hashaam coordinated merchandising efforts to support sales teams. He ensured optimal product placement, enhanced brand visibility, and contributed to improved sales performance through effective customer engagement strategies."
+        }
+      ]
+    },
+    {
+      "name": "Mohsin Mumtaz",
+      "email": "mohsinmumtaz9@gmail.com",
+      "phone": "+92-304-4910502",
+      "location": "Jhang Sada, Pakistan",
+      "current_position": "Deputy Manager Accounts",
+      "current_company": "Madina Auto Industries (PVT LTD)",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Commerce",
+        "university": "Lahore Garrison University"
+      },
+      "technical_skills": [
+        "SAP Financial Accounting",
+        "SAP Cost Accounting",
+        "Advanced Excel",
+        "Tally ERP 9",
+        "Peachtree Accounting",
+        "MS Office",
+        "QuickBooks",
+        "Budget Forecasting",
+        "Data Analysis",
+        "ERP Implementation"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Financial Operations and ERP Implementation",
+          "role": "Deputy Manager Accounts",
+          "duration": "3.5 years",
+          "technologies": [
+            "SAP Financial Accounting",
+            "SAP Cost Accounting",
+            "Advanced Excel",
+            "Tally ERP 9",
+            "Peachtree Accounting",
+            "QuickBooks",
+            "MS Office"
+          ],
+          "description": "Managed comprehensive financial operations including recording payables and receivables, verifying expenses, and preparing income statements for Madina Auto Industries. Assisted in resolving financial issues and played a key role in implementing ERP systems to streamline accounting processes. Improved accuracy of financial reporting and enhanced operational efficiency through automation and process optimization."
+        },
+        {
+          "project_name": "Financial Forecasting and Budgeting Internship",
+          "role": "Intern",
+          "duration": "0.5 years",
+          "technologies": [
+            "MS Excel",
+            "MS PowerPoint"
+          ],
+          "description": "Supported the finance team at MCB Bank Limited by conducting forecasting and budgeting exercises, performing data analysis, and preparing professional presentations. Created graphical representations of financial data in Excel to aid management decision-making. Contributed to improved clarity and communication of financial insights during the internship period."
+        }
+      ]
+    },
+    {
+      "name": "Mohammad Arqam Naeem Sahgal",
+      "email": "arqamnaeemsaighol@gmail.com",
+      "phone": "+92-311-026-0910",
+      "location": "Lahore, Pakistan",
+      "current_position": "Executive-Virtual Account Management",
+      "current_company": "Foodpanda-Delivery Hero",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical Engineering",
+        "university": "FAST - National University of Computer and Emerging Sciences (NUCES)"
+      },
+      "technical_skills": [
+        "Salesforce",
+        "Tableau",
+        "Python",
+        "C++",
+        "MATLAB",
+        "Arduino",
+        "Proteus",
+        "HTML",
+        "PLC programming",
+        "MS Office"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vendor Relationship and Inventory KPI Management",
+          "role": "Executive-Virtual Account Management",
+          "duration": "2 years",
+          "technologies": [
+            "Salesforce",
+            "Tableau",
+            "Excel"
+          ],
+          "description": "Led the APAC VKAM initiative at Foodpanda, managing and expanding relationships with over 1000 long-tail vendors per quarter. Oversaw inventory KPIs using Salesforce, Tableau, and Excel, ensuring data accuracy and performance tracking. Provided technical support to vendors, resulting in improved operational efficiency and vendor satisfaction. Implemented process improvements that enhanced inventory management and reduced vendor-related issues."
+        },
+        {
+          "project_name": "Asset Recovery Operations",
+          "role": "Associate-Collection & Recovery",
+          "duration": "0.5 years",
+          "technologies": [
+            "Excel",
+            "Inventory Management Systems"
+          ],
+          "description": "Managed the recovery process for off-boarded inventory in Lahore, ensuring safe and efficient retrieval of Foodpanda assets. Coordinated with multiple stakeholders to track and recover assets, maintaining accurate records and minimizing losses. Developed streamlined reporting methods to monitor recovery progress, contributing to improved asset management practices."
+        }
+      ]
+    }
+  ]
+}

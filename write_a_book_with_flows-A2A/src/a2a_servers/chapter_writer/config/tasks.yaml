@@ -1,0 +1,135 @@
+research_chapter:
+  description: >
+    Execute ONE complete research cycle for chapter: "{chapter_title}"
+    
+    STEP-BY-STEP EXECUTION (complete each step once, then move to next):
+    
+    STEP 1 - Targeted Web Searches (bocha_websearch_tool):
+    - Search Query #1: "{chapter_title} comprehensive guide examples"
+    - Search Query #2: "{chapter_title} best practices real world applications"
+    - Collect 3-5 high-quality, specific sources
+    - Focus: Find content directly relevant to THIS chapter, not general {topic}
+    
+    STEP 2 - Extract Key Concepts (extract_keywords):
+    - Run keyword extraction on your collected research
+    - Identify 8-12 essential terms/concepts for this chapter
+    - Note: Which terms need definition? Which are assumed knowledge?
+    
+    STEP 3 - Synthesize Research:
+    - Organize findings into clear themes
+    - Identify 2-3 concrete examples or case studies
+    - Note practical applications and actionable insights
+    - Suggest 4-5 logical sections for the chapter
+    
+    STEP 4 - Prepare Research Summary:
+    - Organize chapter-specific research findings in memory
+    - Include: Key Findings → Examples/Case Studies → Sources → Suggested Structure
+    - Make findings available to the Writer agent
+    
+    CONTEXT:
+    Chapter focus:\n\n {chapter_description}
+    Book topic: {topic}
+    Book outline:\n\n {book_outline}
+    Author's vision:\n\n {goal}
+    
+    ⚠️ CRITICAL: This is ONE research session. Execute steps 1-4 sequentially, then COMPLETE the task. NO loops or re-searches.
+  expected_output: >
+    A comprehensive research summary (text format) containing:
+    
+    ### "{chapter_title}" - Research Package
+    
+    #### 1. KEY FINDINGS
+    - 5-8 main points specific to this chapter
+    - Core concepts and definitions needed
+    - Current trends or recent developments (if applicable)
+    
+    #### 2. EXAMPLES & CASE STUDIES
+    - 2-3 concrete, real-world examples
+    - Practical applications or use cases
+    - Data points or statistics (if available)
+    
+    #### 3. SOURCES CONSULTED
+    - Source 1: [Title/URL] - [What it contributes]
+    - Source 2: [Title/URL] - [What it contributes]
+    - [3-5 total sources]
+    
+    #### 4. SUGGESTED CHAPTER STRUCTURE
+    - Section 1: [Topic] - [Why important]
+    - Section 2: [Topic] - [Why important]
+    - [4-5 logical sections total]
+    - Recommended emphasis: [Which topics need more depth]
+    
+    This research enables the Writer to create a BRIEF, CONCISE chapter of ~1,000 words MAX.
+  agent: researcher
+
+write_chapter:
+  description: >
+    Write ONE complete, professional chapter: "{chapter_title}"
+    
+    WRITING WORKFLOW (execute once, in order):
+    
+    PHASE 1 - DRAFT THE CHAPTER (~1,000 words MAX):
+    
+    Structure:
+    - Introduction: 1-2 SHORT paragraphs setting context (be BRIEF)
+    - Body: 2-4 main sections (## headers), each 200-250 words MAX - SHORTER IS BETTER
+    - Conclusion: 1 SHORT paragraph summarizing key points
+    
+    Content Guidelines:
+    - Incorporate research findings, examples, and insights - but keep them SHORT
+    - Use markdown: ## headers, bullet lists, **bold**, *italic*, code blocks
+    - Write EXTREMELY concisely - prioritize BREVITY over everything else
+    - Include 1-2 BRIEF concrete examples or case studies
+    - Connect to the broader book context when relevant but BRIEFLY
+    - CRITICAL: Every word must count - cut ruthlessly, write tightly
+    
+    PHASE 2 - QUALITY VERIFICATION (use each tool ONCE):
+    
+    Tool #1 - count_words:
+    - Check total word count
+    - Target: 900-1,100 words (PREFER staying under 1,000)
+    - If <800: add minimal essential content only
+    - If >1,100: AGGRESSIVELY trim, cut redundancy, shorten everything
+    
+    Tool #2 - analyze_chapter_quality:
+    - Assess: structure, depth, engagement, examples
+    - Verify: proper sections, informative content, flows well
+    
+    Tool #3 - validate_markdown_structure:
+    - Check markdown syntax is correct
+    - Verify header hierarchy (# title → ## sections → ### subsections)
+    
+    ⚠️ EXPECTED OUTPUT:
+    Book topic: {topic}
+    Chapter focus:\n\n {chapter_description}
+    Book outline:\n\n {book_outline}
+    Author's vision:\n\n {goal}
+    
+    ⚠️ CRITICAL: Write the chapter ONCE. Use each verification tool ONCE. Do NOT enter revision loops. Deliver final chapter content directly.
+  expected_output: >
+    A complete, publication-ready chapter with the following characteristics:
+    
+    STRUCTURE:
+    # {chapter_title}
+    
+    [Brief introduction - 1-2 paragraphs]
+    
+    ## Section 1 Title
+    [Content with examples, explanations...]
+    
+    ## Section 2 Title
+    [Content with examples, explanations...]
+    
+    [Continue for 2-4 sections...]
+    
+    [Brief conclusion]
+    
+    REQUIREMENTS:
+    - Total word count: ~1,000 words MAX (900-1,000 ideal, under 1,000 preferred)
+    - Proper markdown formatting throughout
+    - Well-organized with clear section headers
+    - EXTREMELY CONCISE, brief, informative, and professionally written
+    - Includes relevant but BRIEF examples or applications
+    - Maintains consistency with the book's overall tone and purpose
+    - PRIORITY: BREVITY - every sentence must be essential and tight
+  agent: writer

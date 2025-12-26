@@ -1,0 +1,309 @@
+{
+  "candidates": [
+    {
+      "name": "Hashaam Jamal",
+      "email": "hashaam.butt24@gmail.com",
+      "phone": "+92-302-5464456",
+      "location": "Lahore, Pakistan",
+      "current_position": "Area Sales Manager",
+      "current_company": "Healthwire PVT LTD",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration (Sales and Marketing)",
+        "university": "Superior University Lahore"
+      },
+      "technical_skills": [
+        "Sales Management",
+        "Market Development",
+        "Team Leadership",
+        "Client Relationship Management",
+        "Territory Management",
+        "Promotional Campaigns",
+        "Merchandising",
+        "Performance Monitoring",
+        "Strategic Planning",
+        "Negotiation",
+        "Customer Acquisition",
+        "Business Development"
+      ],
+      "project_experience": [
+        {
+          "project_name": "National Sales Operations Expansion",
+          "role": "Area Sales Manager",
+          "duration": "2.25 years",
+          "technologies": [
+            "Sales Management",
+            "Market Development",
+            "Team Leadership",
+            "Performance Monitoring"
+          ],
+          "description": "Led sales operations across multiple regions for Healthwire PVT LTD, including Lahore and Karachi. Managed and motivated sales teams to exceed targets, implemented market development strategies, and optimized client acquisition processes. Achieved recognition as Top Performance Sales Team Lead in 2021 by increasing regional sales revenue and improving team productivity through structured training and performance tracking."
+        },
+        {
+          "project_name": "Regional Sales Strategy Implementation",
+          "role": "Area Sales Executive",
+          "duration": "1 year",
+          "technologies": [
+            "Client Relationship Management",
+            "Sales Strategy Execution",
+            "Negotiation"
+          ],
+          "description": "Executed targeted sales strategies in Gujranwala for Healthwire PVT LTD, focusing on client relationship management and market penetration. Developed strong customer networks, negotiated contracts, and consistently met monthly sales targets. Awarded Best Sales Person in 2020 for exceptional performance and contribution to regional revenue growth."
+        },
+        {
+          "project_name": "Territory Sales Development",
+          "role": "Territory Sales Manager",
+          "duration": "1.5 years",
+          "technologies": [
+            "Territory Management",
+            "Business Development",
+            "Promotional Campaigns"
+          ],
+          "description": "Managed territory sales for Oliver Skin Science, overseeing client acquisition and retention in Gujranwala. Designed and executed promotional campaigns to enhance product visibility, built long-term customer relationships, and expanded market share. Increased territory sales by implementing targeted outreach and customized marketing strategies."
+        }
+      ]
+    },
+    {
+      "name": "Sanam Abbas",
+      "email": "sanam.abbas.90210@gmail.com",
+      "phone": "+92-303-4371437",
+      "location": "Pakistan",
+      "current_position": "Sales Development Representative Technical Support",
+      "current_company": "Motive (Keeptruckin)",
+      "experience_years": 6,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science, Information Technology",
+        "university": "Unknown University"
+      },
+      "technical_skills": [
+        "GPS Devices",
+        "Dashcam Devices",
+        "Quality Assurance",
+        "Customer Support",
+        "Sales Development",
+        "Call Evaluation",
+        "Coaching Representatives",
+        "Visual Merchandising",
+        "Customer Relationship Management",
+        "Telecommunication",
+        "Technical Consulting",
+        "Vehicle Security Solutions"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vehicle Security Consultation and Technical Support",
+          "role": "Sales Development Representative Technical Support",
+          "duration": "2 years",
+          "technologies": [
+            "GPS Devices",
+            "Dashcam Devices"
+          ],
+          "description": "Provided technical consultation to firms on GPS and dashcam devices for vehicle security. Assisted clients in understanding product features, installation processes, and maintenance requirements. Delivered tailored solutions based on client needs, resulting in improved fleet safety and compliance. Collaborated with sales teams to identify potential leads and convert them into customers, contributing to increased adoption of security technologies."
+        },
+        {
+          "project_name": "Call Quality Evaluation and Sales Coaching",
+          "role": "Quality Assurance/Customer Support",
+          "duration": "1.5 years",
+          "technologies": [
+            "Call Evaluation Tools",
+            "CRM Systems"
+          ],
+          "description": "Evaluated customer service and sales calls to ensure adherence to quality standards. Provided coaching and feedback to representatives to enhance communication skills and sales effectiveness. Monitored performance metrics and implemented improvement plans, leading to measurable increases in customer satisfaction and sales conversion rates."
+        },
+        {
+          "project_name": "Customer Relationship Management in Textile Industry",
+          "role": "Customer Service/Telecommunicator",
+          "duration": "0.8 years",
+          "technologies": [
+            "CRM Systems",
+            "Telecommunication Tools"
+          ],
+          "description": "Managed customer relationships for a textile manufacturing company, handling complaints, suggestions, and promotional updates. Ensured timely resolution of customer issues and maintained high levels of satisfaction. Coordinated with internal departments to address product concerns, contributing to improved customer loyalty and repeat business."
+        }
+      ]
+    },
+    {
+      "name": "Abdul Majid",
+      "email": "majid.munawar1122@gmail.com",
+      "phone": "+92-323-047-8218",
+      "location": "Lahore, Pakistan",
+      "current_position": "Lead Generation Expert",
+      "current_company": "HD Staffing Solutions",
+      "experience_years": 10,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Arts",
+        "university": "Lahore Board"
+      },
+      "technical_skills": [
+        "Lead Generation",
+        "B2B Marketing",
+        "B2C Marketing",
+        "Data Entry",
+        "Email Generation",
+        "Web Research",
+        "Data Scraping",
+        "Data Mining",
+        "LinkedIn Sales Navigator",
+        "Quality Lead Generation",
+        "Recruitment",
+        "Excel",
+        "Contact Discovery",
+        "Database Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "B2B Lead Acquisition for Outsourcing Clients",
+          "role": "Lead Generation Expert",
+          "duration": "5 years",
+          "technologies": [
+            "Excel",
+            "LinkedIn Sales Navigator",
+            "Web Research",
+            "Data Mining"
+          ],
+          "description": "At HD Staffing Solutions, Abdul Majid spearheaded B2B lead generation initiatives targeting outsourcing clients in IT, Marketing, and Sales sectors. He identified and verified contact details of key decision-makers, maintained accurate records in Excel, and optimized lead databases for improved outreach efficiency. His work contributed to a measurable increase in qualified leads, enhancing client acquisition rates and supporting business growth."
+        },
+        {
+          "project_name": "B2C LinkedIn Lead Generation Campaigns",
+          "role": "Lead Generation Expert",
+          "duration": "4 years",
+          "technologies": [
+            "LinkedIn",
+            "Email Generation",
+            "Data Entry",
+            "Web Research"
+          ],
+          "description": "At BPO Solutions PVT LTD, Abdul Majid managed LinkedIn-based lead generation campaigns for B2C markets. He engaged with potential leads, gathered and validated contact information, and maintained communication records to support sales teams. His efforts streamlined lead pipelines, resulting in improved conversion rates and stronger customer relationships."
+        },
+        {
+          "project_name": "Corporate Data Entry and Database Management",
+          "role": "Data Entry Specialist",
+          "duration": "2 years",
+          "technologies": [
+            "Excel",
+            "Data Entry Systems",
+            "File Management"
+          ],
+          "description": "At Nielsen Pvt. Ltd., Abdul Majid was responsible for accurate data entry and maintaining organized filing systems. He ensured data integrity across corporate databases, supported reporting processes, and facilitated quick retrieval of information for internal teams. His attention to detail reduced data errors and improved operational efficiency."
+        }
+      ]
+    },
+    {
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "phone": "+92-312-484-3384",
+      "location": "Pakistan",
+      "current_position": "Client Relations Manager",
+      "current_company": "XYZ Manufacturing",
+      "experience_years": 4,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "Unknown University"
+      },
+      "technical_skills": [
+        "Python",
+        "Excel",
+        "Data Analysis",
+        "Client Relationship Management",
+        "Process Optimization",
+        "Software Development",
+        "Problem Solving",
+        "Communication",
+        "Project Management",
+        "Business Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Enterprise Software Development and Maintenance",
+          "role": "Software Engineer",
+          "duration": "4.9 years",
+          "technologies": [
+            "Python",
+            "Excel"
+          ],
+          "description": "As a Software Engineer at XYZ Corp from January 2020 to November 2024, John developed and maintained enterprise-level software solutions, leveraging Python for backend logic and Excel for data processing and reporting. He collaborated with cross-functional teams to design, implement, and optimize applications, improving operational efficiency by 20%. His responsibilities included debugging, code reviews, and integrating new features based on client requirements, ensuring high-quality deliverables and adherence to project timelines."
+        },
+        {
+          "project_name": "Client Relationship Management and Process Optimization",
+          "role": "Client Relations Manager",
+          "duration": "4.4 years",
+          "technologies": [
+            "Excel",
+            "CRM Tools"
+          ],
+          "description": "Since June 2020, John has served as Client Relations Manager at XYZ Manufacturing, overseeing client accounts and ensuring satisfaction through proactive communication and tailored solutions. He implemented process improvements using Excel-based analytics, reducing client response time by 15%. His role involved managing key accounts, resolving escalations, and coordinating with internal teams to deliver customized manufacturing solutions, resulting in increased client retention and revenue growth."
+        }
+      ]
+    },
+    {
+      "name": "Fahad Ahmed",
+      "email": "fahadahmed_49@yahoo.com",
+      "phone": "+92-323-8880780",
+      "location": "Lahore, Pakistan",
+      "current_position": "Head of Sales & Marketing",
+      "current_company": "IT Devices Online",
+      "experience_years": 6,
+      "education": {
+        "degree": "Master's",
+        "major": "Marketing & Sales",
+        "university": "University of Engineering and Technology, Lahore"
+      },
+      "technical_skills": [
+        "MS Excel",
+        "MS Word",
+        "MS PowerPoint",
+        "Oracle",
+        "Peach Tree",
+        "Sage 50",
+        "Sales Strategy Development",
+        "Marketing Campaign Management",
+        "Lead Generation",
+        "Client Relationship Management",
+        "Procurement Management",
+        "Financial Statement Preparation",
+        "Internal Auditing"
+      ],
+      "project_experience": [
+        {
+          "project_name": "IT Devices Online Sales Growth Initiative",
+          "role": "Head of Sales & Marketing",
+          "duration": "3.1 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "MS PowerPoint",
+            "Oracle"
+          ],
+          "description": "Led the sales and marketing department at IT Devices Online, focusing on generating leads, developing comprehensive marketing strategies, and managing client relationships. Implemented targeted campaigns that increased customer acquisition and retention, optimized sales processes, and improved overall revenue performance. Coordinated cross-functional teams to ensure alignment between marketing initiatives and sales objectives, resulting in measurable growth in market share."
+        },
+        {
+          "project_name": "Riaz Metals Marketing Expansion",
+          "role": "Sales and Marketing Manager",
+          "duration": "5.2 years",
+          "technologies": [
+            "MS Excel",
+            "MS Word",
+            "MS PowerPoint"
+          ],
+          "description": "Directed marketing strategy development and promotional activities for Riaz Metals (Cherry POT). Designed and executed campaigns to expand market reach, enhance brand visibility, and boost sales performance. Managed relationships with key clients and stakeholders, ensuring high levels of satisfaction and repeat business. Oversaw budget allocation for marketing initiatives and monitored campaign effectiveness through data analysis."
+        },
+        {
+          "project_name": "Black Stone IT Online Sales & Procurement Optimization",
+          "role": "Sales & Procurement Manager",
+          "duration": "2 years",
+          "technologies": [
+            "MS Excel",
+            "Oracle",
+            "Peach Tree",
+            "Sage 50"
+          ],
+          "description": "Managed online sales channels and procurement operations for IT products at Black Stone IT. Negotiated with suppliers to secure favorable terms, streamlined procurement processes, and ensured timely delivery of products. Developed strategies to enhance online sales performance, including optimizing product listings, pricing, and promotional offers. Collaborated with marketing teams to align procurement with sales campaigns, resulting in improved inventory turnover and profitability."
+        }
+      ]
+    }
+  ]
+}

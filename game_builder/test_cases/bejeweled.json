@@ -1,0 +1,4 @@
+{
+    "game_name": "Bejeweled",
+    "description": "A match-3 puzzle game on an 8x8 grid filled with colored gems. Click a gem and then an adjacent gem to swap positions. If the swap creates a horizontal or vertical line of 3 or more matching gems, they disappear and new gems fall from the top. Only swaps that create matches are allowed. Score points for each match. Create chain reactions for bonus points. Game has a 60-second time limit. Display score and remaining time. High score is saved."
+}

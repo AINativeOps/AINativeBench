@@ -1,0 +1,16 @@
+{
+  "name": "design_system_kit",
+  "description": "Starter design system for web apps",
+  "category": "design_tools",
+  "idea": "Tokens for color, type, and spacing. Prebuilt React components with a11y patterns. Docs and examples keep teams consistent.",
+  "key_features": [
+    "theming tokens",
+    "react components",
+    "a11y patterns",
+    "figma kit",
+    "dark mode",
+    "icons",
+    "guidelines",
+    "starter templates"
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "candidates": [
+    {
+      "name": "Muhammad Haris Farooq",
+      "email": "harisf98@gmail.com",
+      "phone": "+92-313-971-1001",
+      "location": "Lahore, Pakistan",
+      "current_position": "Software / AI Engineer (VoIP)",
+      "current_company": "i2c Inc.",
+      "experience_years": 2,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Electrical (Telecommunication) Engineering",
+        "university": "National University of Computer and Emerging Sciences (FAST – NUCES)"
+      },
+      "technical_skills": [
+        "Python",
+        "C++",
+        "JavaScript",
+        "MySQL",
+        "Flask",
+        "Git",
+        "Asterisk",
+        "TensorFlow",
+        "OpenCV",
+        "Pandas",
+        "NumPy",
+        "Keras",
+        "Scikit-Learn",
+        "AWS",
+        "REST"
+      ],
+      "project_experience": [
+        {
+          "project_name": "VoIP Call Volume Prediction System",
+          "role": "Software / AI Engineer (VoIP)",
+          "duration": "2.5 years",
+          "technologies": [
+            "Python",
+            "JavaScript",
+            "Java",
+            "MySQL",
+            "Asterisk",
+            "ARIMA",
+            "SARIMAX",
+            "LSTM",
+            "TensorFlow"
+          ],
+          "description": "Developed and deployed a predictive analytics system for VoIP call volumes, achieving 98% accuracy using time series models (ARIMA, SARIMAX) and neural networks (LSTM). Designed Asterisk-compatible applications in multiple languages, implemented dial plans for PBX, IVR, and call center servers, and created automated scripts for error detection. Optimized database queries in MySQL to improve system performance and reliability."
+        },
+        {
+          "project_name": "Sentiment Analysis Platform",
+          "role": "Software / AI Engineer (VoIP)",
+          "duration": "2.5 years",
+          "technologies": [
+            "Python",
+            "RNN",
+            "LSTM",
+            "TensorFlow",
+            "NLTK",
+            "Scikit-Learn"
+          ],
+          "description": "Built an advanced hybrid sentiment analysis engine leveraging RNN-LSTM architectures, achieving an F1 score of 91.7. Integrated natural language processing techniques including TF-IDF and Naive Bayes for text classification. Designed APIs for data ingestion and preprocessing, enabling real-time sentiment tracking for customer feedback and support interactions."
+        },
+        {
+          "project_name": "VoIP Monitoring and Callback Feature",
+          "role": "Software / AI Engineer (VoIP)",
+          "duration": "2.5 years",
+          "technologies": [
+            "Python",
+            "Flask",
+            "MySQL",
+            "Asterisk",
+            "OpenCV",
+            "AWS"
+          ],
+          "description": "Developed monitoring dashboards to visualize call, queue, and CPU statistics, enhancing operational oversight. Implemented a callback feature to reduce queue wait times, improving customer satisfaction. Utilized Flask APIs for data gathering and integration with machine learning models, and applied computer vision techniques with OpenCV for sensor-based automation."
+        }
+      ]
+    },
+    {
+      "name": "Shaheer Asif",
+      "email": "shaheerasif@gmail.com",
+      "phone": "+92-313-376-3333",
+      "location": "Faisalabad, Pakistan",
+      "current_position": "Project Manager",
+      "current_company": "CCJM Solutions",
+      "experience_years": 4,
+      "education": {
+        "degree": "Master's",
+        "major": "Project Management",
+        "university": "University of Management and Technology Lahore (UMT)"
+      },
+      "technical_skills": [
+        "Agile Project Management",
+        "Web Development",
+        "E-commerce Management",
+        "Project Management",
+        "Jira",
+        "Cloud Migration",
+        "Digital Marketing",
+        "Mockup Design",
+        "Resource Planning",
+        "Stakeholder Communication",
+        "Process Design",
+        "Time Management"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Client Contact Center Cloud Migration",
+          "role": "Project Manager",
+          "duration": "2.5 years",
+          "technologies": [
+            "Agile Project Management",
+            "Cloud Migration",
+            "E-commerce Development",
+            "Digital Marketing",
+            "Jira"
+          ],
+          "description": "Led cloud adoption and migration projects for client contact centers, working directly with the CEO and IT staff to assess new clients and draft mobilization plans. Oversaw IT support teams, built custom e-commerce websites tailored to client requirements, and provided ongoing support through digital marketing campaigns. Ensured timely delivery and high-quality results, improving client operational efficiency and online presence."
+        },
+        {
+          "project_name": "E-commerce Website Development and Customization",
+          "role": "Web Developer and Assistant Project Manager",
+          "duration": "0.75 years",
+          "technologies": [
+            "Web Development",
+            "E-commerce Platforms",
+            "Jira",
+            "Graphic Design Collaboration"
+          ],
+          "description": "Developed and customized multiple e-commerce websites, collaborating with the graphics team to prepare client mock-ups. Assisted the Project Manager in monitoring project progress, ensuring adherence to timelines and quality standards. Utilized Jira for task tracking and project management, resulting in improved client satisfaction and streamlined development workflows."
+        },
+        {
+          "project_name": "E-commerce Business Process Digital Transformation",
+          "role": "E-commerce Manager",
+          "duration": "2 years",
+          "technologies": [
+            "E-commerce Management",
+            "Process Design",
+            "Stakeholder Communication",
+            "Resource Planning",
+            "Time Management"
+          ],
+          "description": "Designed and implemented business processes to transition operations online, coordinating with logistics partners and platform developers. Maintained close communication with key project members and decision-makers to ensure alignment on objectives. Managed resource planning and time management effectively, enabling the company to expand its online presence and improve operational efficiency."
+        }
+      ]
+    },
+    {
+      "name": "Haroon Sarfraz",
+      "email": "haroon.sarfraz@outlook.com",
+      "phone": "+92-225-082611",
+      "location": "Rawalpindi, Pakistan",
+      "current_position": "Manager Sales Coordination",
+      "current_company": "NLC Smart Solutions Pvt. Ltd.",
+      "experience_years": 16,
+      "education": {
+        "degree": "Master's",
+        "major": "Computer Science (Multimedia & Communications)",
+        "university": "Capital University of Science & Technology (formerly Mohammad Ali Jinnah University)"
+      },
+      "technical_skills": [
+        "Windows Server",
+        "SUSE Linux",
+        "Fedora",
+        "Red Hat Linux",
+        "SSIS",
+        "KNIME",
+        "Power BI",
+        "Tableau",
+        "Oracle Data Visualization",
+        "SharePoint",
+        "MS Visio",
+        "Trello",
+        "HubSpot",
+        "Agile",
+        "SCRUM"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Vehicle Tracking Solutions Pre-Sales and Implementation",
+          "role": "Manager Sales Coordination",
+          "duration": "1.5 years",
+          "technologies": [
+            "Power BI",
+            "Tableau",
+            "Oracle DV",
+            "MS Office 365",
+            "SharePoint"
+          ],
+          "description": "Led pre-sales activities for vehicle tracking solutions, including pain point identification, solution architecture, and proof-of-concept demonstrations. Coordinated with technical teams, clients, partners, and vendors to prepare responses to EOIs and RFPs. Developed technical design documentation and implementation strategies, ensuring smooth service delivery. Managed strategic growth initiatives and operational planning, resulting in improved client satisfaction and streamlined project execution."
+        },
+        {
+          "project_name": "Enterprise Data Warehouse and BI Implementation for POF Wah",
+          "role": "Sr. Project Manager / Pre-Sales Consultant",
+          "duration": "3 years",
+          "technologies": [
+            "SSIS",
+            "Power BI",
+            "Tableau",
+            "Oracle DV",
+            "MS Visio"
+          ],
+          "description": "Managed the implementation of an enterprise data warehouse and development of dashboards and reports for senior management at POF Wah. Led pre-sales activities, requirements gathering, and project planning. Oversaw execution, team management, and successful project handover. Delivered improved data analytics capabilities, enabling better decision-making and operational efficiency for the client."
+        },
+        {
+          "project_name": "Auto Reconciliation Application Development for Mobilink",
+          "role": "Project Manager / Pre-Sales Consultant",
+          "duration": "4 years",
+          "technologies": [
+            "SSIS",
+            "Oracle DV",
+            "MS Office 365",
+            "Windows Server"
+          ],
+          "description": "Directed the development of an auto reconciliation application to automate the loading of bank flat files and Mobilink EFics files into a database, applying business rules, performing ETL processes, and executing reconciliation. Managed pre-sales, project planning, execution, change management, and team coordination. Successfully delivered a solution that reduced manual reconciliation efforts, improved accuracy, and enhanced operational efficiency."
+        }
+      ]
+    },
+    {
+      "name": "Muhammad Bilal Amin",
+      "email": "mbilal.amin@outlook.com",
+      "phone": "+92-323-321-5863",
+      "location": "Karachi, Pakistan",
+      "current_position": "Key Account Manager",
+      "current_company": "Signify Pakistan",
+      "experience_years": 3,
+      "education": {
+        "degree": "Master's",
+        "major": "Business Administration",
+        "university": "Institute of Business Administration, Karachi"
+      },
+      "technical_skills": [
+        "Sales Management",
+        "Data Analysis",
+        "Marketing Management",
+        "Planning and Forecasting",
+        "Stakeholder Management",
+        "Operations Management",
+        "Power BI",
+        "Salesforce",
+        "Vistex",
+        "Demand Planning",
+        "Product Marketing",
+        "Forecasting",
+        "Channel Sales",
+        "Commercial Operations",
+        "Dashboard Development"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Retail & Hospitality Key Account Expansion",
+          "role": "Key Account Manager",
+          "duration": "1.5 years",
+          "technologies": [
+            "Sales Management",
+            "Planning and Forecasting",
+            "Stakeholder Management"
+          ],
+          "description": "Managed 15 accounts across retail and hospitality sectors, including the largest EU account generating approximately 700K EUR in business. Initiated engagement with 10 new fashion retail accounts in line with expansion strategy. Consistently exceeded targets, achieving 120% topline attainment in Q4 2022. Oversaw strategic account planning, relationship management, and sales forecasting to drive revenue growth and market penetration."
+        },
+        {
+          "project_name": "Commercial Operations and Product Marketing Enhancement",
+          "role": "Commercial Support Specialist",
+          "duration": "1.25 years",
+          "technologies": [
+            "Vistex",
+            "Salesforce",
+            "Data Analysis",
+            "Forecasting"
+          ],
+          "description": "Supported product roadmap development and conducted training for Salesforce in Sub Sahara Africa. Improved pricing data quality by 15% and increased profitability by 10% through accurate channel sales forecasting. Collaborated with regional commercial operations to meet monthly targets and provided comprehensive weekly performance reports to enhance decision-making, resulting in a 20% improvement in operational efficiency."
+        },
+        {
+          "project_name": "Demand Planning Process Optimization",
+          "role": "Assistant Manager Sales Planning (Demand Planner)",
+          "duration": "0.1 years",
+          "technologies": [
+            "Demand Planning",
+            "Forecasting",
+            "Data Analysis"
+          ],
+          "description": "Enhanced planning cycle efficiency by 10% through timely delivery of forecasting and planning reports. Developed reconciliation and availability tools for better CBU vehicle planning, improving month-on-month CBU invoicing performance by 100%. Coordinated closely with marketing, sales, and planning teams to achieve optimal demand forecasts using an n+3 approach, contributing to improved operational alignment."
+        }
+      ]
+    },
+    {
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "phone": "+92-312-484-3384",
+      "location": "Pakistan",
+      "current_position": "Client Relations Manager",
+      "current_company": "XYZ Manufacturing",
+      "experience_years": 4,
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "Unknown University"
+      },
+      "technical_skills": [
+        "Python",
+        "Excel",
+        "Data Analysis",
+        "Client Relationship Management",
+        "Software Development",
+        "Problem Solving",
+        "Process Improvement",
+        "Communication Skills",
+        "Project Management",
+        "Business Analysis"
+      ],
+      "project_experience": [
+        {
+          "project_name": "Enterprise Software Development",
+          "role": "Software Engineer",
+          "duration": "4.9 years",
+          "technologies": [
+            "Python",
+            "Excel"
+          ],
+          "description": "As a Software Engineer at XYZ Corp from January 2020 to November 2024, John developed and maintained enterprise-level software solutions, leveraging Python for backend logic and Excel for data processing and reporting. He collaborated with cross-functional teams to gather requirements, design system architecture, and implement features that improved operational efficiency. His contributions included optimizing data workflows, automating repetitive tasks, and ensuring software quality through rigorous testing, resulting in measurable productivity gains for the organization."
+        },
+        {
+          "project_name": "Client Relationship Optimization",
+          "role": "Client Relations Manager",
+          "duration": "4.4 years",
+          "technologies": [
+            "Excel",
+            "CRM Tools"
+          ],
+          "description": "Since June 2020, John has served as Client Relations Manager at XYZ Manufacturing, overseeing client accounts and ensuring satisfaction through proactive communication and tailored solutions. He utilized Excel and CRM tools to track client interactions, analyze trends, and identify opportunities for upselling and service improvement. His efforts led to stronger client retention rates, streamlined reporting processes, and enhanced customer experience, directly contributing to revenue growth and long-term partnerships."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "photo_curation_ios",
+  "description": "Auto curation and duplicate finder",
+  "category": "ios_photography",
+  "idea": "Detects near‑duplicate shots and picks the best. Albums auto‑build around people and trips. Private on‑device processing.",
+  "key_features": [
+    "duplicate detection",
+    "best shot pick",
+    "smart albums",
+    "on‑device",
+    "share sheet",
+    "live photos",
+    "raw support",
+    "icloud photos"
+  ]
+}

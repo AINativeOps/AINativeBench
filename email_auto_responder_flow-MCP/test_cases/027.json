@@ -1,0 +1,8 @@
+{
+  "id": "email_027_5babcab1",
+  "threadId": "thread_5babcab1d99d",
+  "sender": "contact@institute.org",
+  "subject": "Skipping RPM Build Steps Using --short-circuit Option",
+  "date": "2024-10-03 18:09:00",
+  "snippet": "Matthias explains how to skip to the %install stage in rpmbuild using --short-circuit, useful for testing after fixing %files errors without rebuilding everything."
+}

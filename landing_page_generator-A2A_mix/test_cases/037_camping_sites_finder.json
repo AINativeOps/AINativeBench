@@ -1,0 +1,16 @@
+{
+  "name": "camping_sites_finder",
+  "description": "Find campsites and reviews offline",
+  "category": "travel_local",
+  "idea": "Filter by amenities and pet policy. Community photos help planning. Offline maps guide remote areas.",
+  "key_features": [
+    "amenity filters",
+    "pet friendly",
+    "offline maps",
+    "reviews",
+    "bookmarks",
+    "route planning",
+    "camp checklist",
+    "weather tips"
+  ]
+}

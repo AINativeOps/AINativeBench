@@ -1,0 +1,36 @@
+{
+  "job_title": "Senior Project Manager - Data Solutions",
+  "company_name": "TechVentures Inc.",
+  "industry": "Information Technology / Data Solutions",
+  "description": "TechVentures Inc. is a leading provider of innovative data-driven solutions, helping enterprises harness the power of information to drive strategic growth. With a focus on cutting-edge technology and client-centric delivery, we partner with organizations across industries to solve their most complex data challenges.\n\nAs a Senior Project Manager - Data Solutions, you will lead large-scale, complex data initiatives from inception to delivery, ensuring alignment with client objectives and industry best practices. You will oversee project planning, execution, and quality assurance, while coordinating solution architecture and supporting pre-sales activities to shape compelling proposals and technical approaches.\n\nYou will work closely with cross-functional teams, including data engineers, solution architects, and business analysts, fostering collaboration and ensuring projects meet both technical and business goals. Your leadership will directly impact client satisfaction, solution quality, and the company’s growth in the competitive data solutions market.",
+  "technical_requirements": [
+    "Proficiency with project management tools such as Jira or Asana",
+    "Experience with data management platforms (e.g., Snowflake, Microsoft SQL Server)",
+    "Familiarity with cloud services (AWS, Azure, or Google Cloud Platform)",
+    "Knowledge of solution architecture frameworks (TOGAF, Zachman)",
+    "Understanding of ETL tools (Informatica, Talend)",
+    "Experience with data visualization tools (Tableau, Power BI)",
+    "Competence in CRM systems (Salesforce, HubSpot)",
+    "Knowledge of Agile and Waterfall methodologies"
+  ],
+  "experience_requirements": [
+    "7+ years of project management experience in IT or data-focused projects",
+    "Proven track record in client relationship management",
+    "Strong communication and stakeholder management skills",
+    "Experience coordinating cross-functional technical teams",
+    "Background in pre-sales and proposal development",
+    "Ability to manage multiple concurrent projects",
+    "Strong analytical and problem-solving skills"
+  ],
+  "key_skills": "Project Management, Data Management, Solution Architecture, Client Relationship Management, Pre-Sales, Cloud Platforms, ETL Tools",
+  "experience_level": "Senior",
+  "salary_range": "$115,000-145,000 USD",
+  "location": "Remote / New York, NY",
+  "team_size": 10,
+  "growth_opportunities": [
+    "Lead strategic enterprise data initiatives",
+    "Opportunity to transition into a Director-level role",
+    "Access to industry conferences and certifications",
+    "Influence company solution architecture standards"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "launch_coming_soon",
+  "description": "Waitlist and hero for new products",
+  "category": "growth_tools",
+  "idea": "Collect emails and social proof while you build. A/B test headlines and track conversions. Connect with mailing tools.",
+  "key_features": [
+    "email capture",
+    "a/b headlines",
+    "social proof",
+    "analytics",
+    "integrations",
+    "countdown",
+    "custom domains",
+    "privacy"
+  ]
+}
