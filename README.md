@@ -33,11 +33,11 @@ Each benchmark lives in its own folder and is **self-contained** (its own `pypro
 
 | Benchmark | What it does | Implementations in this repo |
 |---|---|---|
-| **SQL Assistant** | Natural language to SQL with schema/tool access, compliance checking, and result interpretation | `SQLAssistant-MCP/`, `SQLAssistant-A2A/`, `SQLAssistant-A2A_mix/` |
-| **Intelligent Recruitment Platform** | Job analysis → candidate scoring/ranking → interview materials | `RecruitmentAssistant-MCP/`, `RecruitmentAssistant-A2A/`, `RecruitmentAssistant-A2A_mix/` |
-| **Landing Page Generator** | Product idea → brief → template selection → production-ready HTML + validation | `LandingPageGenerator-MCP/`, `LandingPageGenerator-A2A/`, `LandingPageGenerator-A2A_mix/` |
-| **Self Evaluation Loop Flow (Shakespeare X Post)** | Generate X posts with a self-evaluation / retry loop and tool-based validation | `SocialMediaManager-MCP/`, `SocialMediaManager-A2A/`, `SocialMediaManager-A2A_mix/` |
-| **Book Writing with Flows** | Outline planning → chapter writing → global review in a multi-agent pipeline | `BookWriter-MCP/`, `BookWriter-A2A/`, `BookWriter-A2A_mix/` |
+| **SQL Assistant** | Natural language to SQL with schema/tool access, compliance checking, and result interpretation | `SQLAssistant-MCP/`, `SQLAssistant-A2A/`, `SQLAssistant-H_A2A/` |
+| **Intelligent Recruitment Platform** | Job analysis → candidate scoring/ranking → interview materials | `RecruitmentAssistant-MCP/`, `RecruitmentAssistant-A2A/`, `RecruitmentAssistant-H_A2A/` |
+| **Landing Page Generator** | Product idea → brief → template selection → production-ready HTML + validation | `LandingPageGenerator-MCP/`, `LandingPageGenerator-A2A/`, `LandingPageGenerator-H_A2A/` |
+| **Self Evaluation Loop Flow (Shakespeare X Post)** | Generate X posts with a self-evaluation / retry loop and tool-based validation | `SocialMediaManager-MCP/`, `SocialMediaManager-A2A/`, `SocialMediaManager-H_A2A/` |
+| **Book Writing with Flows** | Outline planning → chapter writing → global review in a multi-agent pipeline | `BookWriter-MCP/`, `BookWriter-A2A/`, `BookWriter-H_A2A/` |
 | **Markdown Validator** | Detect Markdown syntax issues and provide fixes; supports scoring against ground truth | `MarkdownValidator/`, `MarkdownValidator-MCP/` |
 | **Game Builder** | Generate runnable Python games from structured requirements; includes code validation/fixing loop | `GameBuilder/`, `GameBuilder-MCP/` |
 | **Email Auto Responder Flow** | Gmail email triage + response drafting (requires Gmail OAuth credentials) | `EmailResponder/`, `EmailResponder-MCP/` |
@@ -81,7 +81,7 @@ A2A variants typically implement:
 
 This supports **fault isolation**, **independent scaling**, and **distributed debugging**.
 
-### 4) `*-A2A_mix`: Heterogeneous agent frameworks
+### 4) `*-H_A2A`: Heterogeneous agent frameworks
 
 Mixed variants demonstrate **cross-framework interoperability** under the same A2A orchestration, e.g. combining:
 
