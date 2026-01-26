@@ -173,6 +173,47 @@ Optional observability:
 
 Important: `logs/` and `test_results/` are gitignored at repo root.
 
+## Memory Features
+
+AINativeBench implements **short-term** and **long-term memory** capabilities for agentic systems to improve context retention and cross-session learning:
+
+### Short-term Memory
+
+- **Implementation**: `BufferedChatCompletionContext` with configurable buffer size (default: 30 messages)
+- **Scope**: Within a single conversation/run
+- **Purpose**: Maintains recent conversation history to prevent context loss in long interactions
+- **Frameworks**: 
+  - **LangGraph**: Uses `SqliteSaver` checkpointer for state persistence
+  - **AutoGen**: Uses `BufferedChatCompletionContext` for message buffering
+  - **CrewAI**: Built-in short-term memory via agent context
+
+### Long-term Memory
+
+- **Implementation**: Vector-based memory using ChromaDB for persistent storage
+- **Scope**: Cross-run persistence, shared across all test cases within a project
+- **Purpose**: Enables agents to learn from past interactions and retrieve relevant historical context
+- **Storage Location**: `<project_root>/.autogen/chroma/` (auto-created, gitignored)
+- **Configuration**:
+  - Collection name: `project_long_term_memory` (fixed, singleton per project)
+  - Retrieval: Top-5 similar memories with 0.4 score threshold
+  - Clear control: Set `AUTOGEN_MEMORY_CLEAR=1` to reset memory (default: preserve)
+
+### Framework-specific Implementation
+
+| Framework | Short-term Memory | Long-term Memory | Projects |
+|-----------|-------------------|------------------|----------|
+| **AutoGen** | `BufferedChatCompletionContext` | `ChromaDBVectorMemory` | BookWriter-H_A2A, LandingPageGenerator-H_A2A, RecruitmentAssistant-H_A2A, SocialMediaManager-H_A2A |
+| **LangGraph** | `SqliteSaver` checkpointer | (varies by implementation) | LandingPageGenerator-H_A2A, RecruitmentAssistant-H_A2A, SocialMediaManager-H_A2A |
+| **CrewAI** | Built-in agent memory | (varies by implementation) | Multiple benchmarks |
+
+### Dependencies
+
+Memory features require additional dependencies:
+- AutoGen projects: `autogen-ext[chromadb]>=0.4.0`
+- LangGraph projects: `langgraph-checkpoint-sqlite>=1.0.0`
+
+See each benchmark's `pyproject.toml` for complete dependency specifications.
+
 ## Reproducibility Notes
 
 - **LLM nondeterminism**: even with fixed prompts, outputs vary across model versions and sampling settings.
