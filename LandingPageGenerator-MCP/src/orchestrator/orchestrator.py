@@ -18,6 +18,7 @@ from openinference.instrumentation.litellm import LiteLLMInstrumentor
 # Crew imports
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from crews import IdeaExpansionCrew, TemplateSelectionCrew, ContentCreationCrew
+from crews.crewai_memory_tracing import setup_memory_tracing
 
 # HTML Validator
 from tools.html_validator import validate_html_file, generate_validation_report
@@ -35,7 +36,8 @@ try:
     # Enable automatic instrumentation
     CrewAIInstrumentor().instrument(skip_dep_check=True)
     LiteLLMInstrumentor().instrument()
-    print("[Langfuse] Client initialized successfully")
+    setup_memory_tracing(langfuse)
+    print("[Langfuse] Client initialized with memory tracing")
 except Exception as e:
     print(f"[Langfuse] Warning: Failed to initialize: {e}")
     langfuse = None

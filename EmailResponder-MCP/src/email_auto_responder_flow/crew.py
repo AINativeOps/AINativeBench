@@ -69,7 +69,9 @@ class EmailAutoResponderFlow:
         load_dotenv(override=True)
 
         project_root = Path(__file__).resolve().parents[2]
-        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+        crewai_storage = project_root / ".crewai"
+        crewai_storage.mkdir(parents=True, exist_ok=True)
+        os.environ["CREWAI_STORAGE_DIR"] = str(crewai_storage)
 
         self.default_llm = ChatOpenAI(
             openai_api_base=os.environ.get(

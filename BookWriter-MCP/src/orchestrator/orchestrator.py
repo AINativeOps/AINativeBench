@@ -27,6 +27,7 @@ from shared.types import Chapter, ChapterOutline, BookOutline
 from crews.outline_generator.outline_generator import OutlineGenerator
 from crews.chapter_writer.chapter_writer_crew import WriteBookChapterCrew
 from crews.book_reviewer.review_book_crew import ReviewBookCrew
+from crews.crewai_memory_tracing import setup_memory_tracing
 
 # Load environment variables
 load_dotenv(override=True)
@@ -44,7 +45,8 @@ try:
     )
     CrewAIInstrumentor().instrument(skip_dep_check=True)
     LiteLLMInstrumentor().instrument()
-    logger.info("[Langfuse] Client initialized successfully")
+    setup_memory_tracing(langfuse)
+    logger.info("[Langfuse] Client initialized with memory tracing")
 except Exception as e:
     logger.warning(f"[Langfuse] Failed to initialize: {e}")
     langfuse = None

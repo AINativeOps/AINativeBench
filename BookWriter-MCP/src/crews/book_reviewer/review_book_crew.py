@@ -24,7 +24,9 @@ class ReviewBookCrew:
         load_dotenv()
 
         project_root = Path(__file__).resolve().parents[3]
-        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+        crewai_storage = project_root / ".crewai"
+        crewai_storage.mkdir(parents=True, exist_ok=True)
+        os.environ["CREWAI_STORAGE_DIR"] = str(crewai_storage)
 
         # Configure the language model with environment variables
         self.llm = ChatOpenAI(

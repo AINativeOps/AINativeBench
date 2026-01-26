@@ -7,5 +7,7 @@ docs/
 
 test_results/
 
+# CrewAI memory storage
+.crewai/
 
 .DS_Store

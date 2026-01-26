@@ -5,7 +5,7 @@ import os
 import re
 import json
 from pathlib import Path
-from typing import Optional
+from typing import Optional, Any
 
 import yaml
 from dotenv import load_dotenv
@@ -14,8 +14,10 @@ from autogen_agentchat.messages import TextMessage
 from autogen_ext.models.openai import OpenAIChatCompletionClient
 from autogen_ext.models.openai._openai_client import ModelInfo
 from autogen_core.model_context import BufferedChatCompletionContext
+from autogen_core.memory import MemoryContent, MemoryMimeType
 from autogen_ext.memory.chromadb import ChromaDBVectorMemory, PersistentChromaDBVectorMemoryConfig
 from autogen_ext.tools.mcp import mcp_server_tools, SseServerParams
+from langfuse import Langfuse
 from openai.types.chat.chat_completion_message_tool_call import (
     ChatCompletionMessageToolCall,
     Function,
@@ -23,8 +25,23 @@ from openai.types.chat.chat_completion_message_tool_call import (
 from opentelemetry import trace
 from opentelemetry.trace import Status, StatusCode
 
+from ..autogen_memory_tracing import create_traced_memory
+
 load_dotenv()
 logger = logging.getLogger(__name__)
+
+# Initialize Langfuse client for memory tracing
+_langfuse_client = None
+try:
+    _langfuse_client = Langfuse(
+        secret_key=os.environ.get("LANGFUSE_SECRET_KEY"),
+        public_key=os.environ.get("LANGFUSE_PUBLIC_KEY"),
+        host=os.environ.get("LANGFUSE_HOST", "http://localhost:3000"),
+    )
+    logger.info("[Langfuse] AutoGen memory tracing client initialized")
+except Exception as e:
+    logger.warning(f"[Langfuse] Failed to initialize for memory tracing: {e}")
+    _langfuse_client = None
 
 
 # ============ Project Root & Long-term Memory Utilities ============
@@ -60,11 +77,12 @@ def get_chroma_persistence_path() -> Path:
 
 
 # Module-level cache for long-term memory singleton
-_long_term_memory_instance: ChromaDBVectorMemory | None = None
+_long_term_memory_base: ChromaDBVectorMemory | None = None
+_long_term_memory_traced: Any = None
 _long_term_memory_initialized: bool = False
 
 
-async def get_long_term_memory() -> ChromaDBVectorMemory:
+async def get_long_term_memory(agent_name: str = "template_selection") -> Any:
     """Get or create the shared long-term memory instance.
     
     This ensures all test cases share the same ChromaDB collection.
@@ -73,13 +91,13 @@ async def get_long_term_memory() -> ChromaDBVectorMemory:
     Returns:
         ChromaDBVectorMemory instance (singleton)
     """
-    global _long_term_memory_instance, _long_term_memory_initialized
+    global _long_term_memory_base, _long_term_memory_traced, _long_term_memory_initialized
     
-    if _long_term_memory_instance is None:
+    if _long_term_memory_base is None:
         persistence_path = str(get_chroma_persistence_path())
         logger.info(f"Initializing long-term memory at: {persistence_path}")
         
-        _long_term_memory_instance = ChromaDBVectorMemory(
+        _long_term_memory_base = ChromaDBVectorMemory(
             config=PersistentChromaDBVectorMemoryConfig(
                 collection_name="project_long_term_memory",
                 persistence_path=persistence_path,
@@ -91,26 +109,36 @@ async def get_long_term_memory() -> ChromaDBVectorMemory:
         # Only clear memory if explicitly requested via environment variable
         if os.getenv("AUTOGEN_MEMORY_CLEAR", "0") == "1":
             logger.info("AUTOGEN_MEMORY_CLEAR=1 detected, clearing long-term memory")
-            await _long_term_memory_instance.clear()
+            await _long_term_memory_base.clear()
+
+        _long_term_memory_traced = create_traced_memory(
+            base_memory=_long_term_memory_base,
+            langfuse_client=_langfuse_client,
+            agent_name=agent_name,
+            memory_type="chromadb",
+        )
         
         _long_term_memory_initialized = True
-        logger.info("Long-term memory initialized successfully")
+        logger.info(
+            f"Long-term memory initialized with Langfuse tracing (agent={agent_name})"
+        )
     
-    return _long_term_memory_instance
+    return _long_term_memory_traced
 
 
 async def close_long_term_memory() -> None:
     """Close the long-term memory instance and release resources."""
-    global _long_term_memory_instance, _long_term_memory_initialized
+    global _long_term_memory_base, _long_term_memory_traced, _long_term_memory_initialized
     
-    if _long_term_memory_instance is not None:
+    if _long_term_memory_base is not None:
         try:
-            await _long_term_memory_instance.close()
+            await _long_term_memory_base.close()
             logger.info("Long-term memory closed successfully")
         except Exception as e:
             logger.warning(f"Error closing long-term memory: {e}")
         finally:
-            _long_term_memory_instance = None
+            _long_term_memory_base = None
+            _long_term_memory_traced = None
             _long_term_memory_initialized = False
 
 
@@ -381,7 +409,9 @@ Backstory: {agent_config['backstory']}"""
 
         # Get long-term memory (shared singleton)
         if self._long_term_memory is None:
-            self._long_term_memory = await get_long_term_memory()
+            self._long_term_memory = await get_long_term_memory(
+                agent_name="senior_react_engineer"
+            )
 
         # Map max_iter to AutoGen's max_tool_iterations (native parameter)
         # Reference: MULTI_FRAMEWORK_RETRY_GUIDE.md Section 3.3
@@ -457,6 +487,26 @@ Backstory: {agent_config['backstory']}"""
 
         # Extract template name from result
         template_name = self._extract_template_name(result)
+
+        # Save selection to long-term memory for future reference
+        if self._long_term_memory and template_name:
+            try:
+                selection_memory = MemoryContent(
+                    content=(
+                        f"[Template Selection] Idea: {idea[:500]}\n"
+                        f"Selected Template: {template_name}"
+                    ),
+                    mime_type=MemoryMimeType.TEXT,
+                    metadata={
+                        "type": "template_selection",
+                        "template": template_name,
+                        "idea": idea[:200],
+                    },
+                )
+                await self._long_term_memory.add(selection_memory)
+                logger.info("Saved template selection to long-term memory")
+            except Exception as e:
+                logger.warning(f"Failed to save template selection to memory: {e}")
 
         logger.info(f"Template selected: {template_name}")
         return template_name

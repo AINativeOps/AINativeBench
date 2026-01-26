@@ -18,7 +18,9 @@ class ContentCreationCrew:
 
     def __init__(self, llm=None):
         project_root = Path(__file__).resolve().parents[3]
-        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+        crewai_storage = project_root / ".crewai"
+        crewai_storage.mkdir(parents=True, exist_ok=True)
+        os.environ["CREWAI_STORAGE_DIR"] = str(crewai_storage)
 
         self.default_llm = ChatOpenAI(
             openai_api_base=os.environ.get(

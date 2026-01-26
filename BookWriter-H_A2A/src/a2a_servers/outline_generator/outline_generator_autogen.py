@@ -9,7 +9,7 @@ import logging
 import json
 import re
 from pathlib import Path
-from typing import List
+from typing import Any, List
 
 from dotenv import load_dotenv
 from pydantic import ValidationError
@@ -22,7 +22,11 @@ from autogen_ext.models.openai._openai_client import ModelInfo
 from autogen_core.tools import FunctionTool
 from autogen_core.model_context import BufferedChatCompletionContext
 from autogen_ext.memory.chromadb import ChromaDBVectorMemory, PersistentChromaDBVectorMemoryConfig
+from autogen_core.memory import MemoryContent, MemoryMimeType
 from autogen_ext.tools.mcp import mcp_server_tools, SseServerParams
+from langfuse import Langfuse
+
+from ..autogen_memory_tracing import create_traced_memory
 
 # Add parent directories to path for imports
 import sys
@@ -32,6 +36,19 @@ sys.path.insert(0, str(Path(__file__).parent.parent.parent.parent))
 from shared.types import BookOutline, ChapterOutline
 
 logger = logging.getLogger(__name__)
+
+# Initialize Langfuse client for memory tracing
+_langfuse_client = None
+try:
+    _langfuse_client = Langfuse(
+        secret_key=os.environ.get("LANGFUSE_SECRET_KEY"),
+        public_key=os.environ.get("LANGFUSE_PUBLIC_KEY"),
+        host=os.environ.get("LANGFUSE_HOST", "http://localhost:3000"),
+    )
+    logger.info("[Langfuse] AutoGen memory tracing client initialized")
+except Exception as e:
+    logger.warning(f"[Langfuse] Failed to initialize for memory tracing: {e}")
+    _langfuse_client = None
 
 
 # ============ Project Root & Long-term Memory Utilities ============
@@ -67,26 +84,31 @@ def get_chroma_persistence_path() -> Path:
 
 
 # Module-level cache for long-term memory singleton
-_long_term_memory_instance: ChromaDBVectorMemory | None = None
+_long_term_memory_base: ChromaDBVectorMemory | None = None
+_long_term_memory_traced: Any = None  # TracedMemory or base memory
 _long_term_memory_initialized: bool = False
 
 
-async def get_long_term_memory() -> ChromaDBVectorMemory:
-    """Get or create the shared long-term memory instance.
+async def get_long_term_memory(agent_name: str = "outline_generator") -> Any:
+    """Get or create the shared long-term memory instance with Langfuse tracing.
     
     This ensures all test cases share the same ChromaDB collection.
     Memory is only cleared if AUTOGEN_MEMORY_CLEAR=1 environment variable is set.
+    The memory is wrapped with TracedMemory for Langfuse observability.
+    
+    Args:
+        agent_name: Name of the agent using this memory (for tracing context)
     
     Returns:
-        ChromaDBVectorMemory instance (singleton)
+        TracedMemory wrapping ChromaDBVectorMemory (singleton)
     """
-    global _long_term_memory_instance, _long_term_memory_initialized
+    global _long_term_memory_base, _long_term_memory_traced, _long_term_memory_initialized
     
-    if _long_term_memory_instance is None:
+    if _long_term_memory_base is None:
         persistence_path = str(get_chroma_persistence_path())
         logger.info(f"Initializing long-term memory at: {persistence_path}")
         
-        _long_term_memory_instance = ChromaDBVectorMemory(
+        _long_term_memory_base = ChromaDBVectorMemory(
             config=PersistentChromaDBVectorMemoryConfig(
                 collection_name="project_long_term_memory",
                 persistence_path=persistence_path,
@@ -98,26 +120,35 @@ async def get_long_term_memory() -> ChromaDBVectorMemory:
         # Only clear memory if explicitly requested via environment variable
         if os.getenv("AUTOGEN_MEMORY_CLEAR", "0") == "1":
             logger.info("AUTOGEN_MEMORY_CLEAR=1 detected, clearing long-term memory")
-            await _long_term_memory_instance.clear()
+            await _long_term_memory_base.clear()
+        
+        # Wrap with TracedMemory for Langfuse tracing
+        _long_term_memory_traced = create_traced_memory(
+            base_memory=_long_term_memory_base,
+            langfuse_client=_langfuse_client,
+            agent_name=agent_name,
+            memory_type="chromadb",
+        )
         
         _long_term_memory_initialized = True
-        logger.info("Long-term memory initialized successfully")
+        logger.info(f"Long-term memory initialized with Langfuse tracing (agent={agent_name})")
     
-    return _long_term_memory_instance
+    return _long_term_memory_traced
 
 
 async def close_long_term_memory() -> None:
     """Close the long-term memory instance and release resources."""
-    global _long_term_memory_instance, _long_term_memory_initialized
+    global _long_term_memory_base, _long_term_memory_traced, _long_term_memory_initialized
     
-    if _long_term_memory_instance is not None:
+    if _long_term_memory_base is not None:
         try:
-            await _long_term_memory_instance.close()
+            await _long_term_memory_base.close()
             logger.info("Long-term memory closed successfully")
         except Exception as e:
             logger.warning(f"Error closing long-term memory: {e}")
         finally:
-            _long_term_memory_instance = None
+            _long_term_memory_base = None
+            _long_term_memory_traced = None
             _long_term_memory_initialized = False
 
 
@@ -334,6 +365,7 @@ class OutlineGeneratorAutogen:
             json_output=True,
             structured_output=False,
             family="unknown",
+            multiple_system_messages=True,  # Required when using long-term memory
         )
 
         # Initialize base OpenAI model client with processed model name and model_info
@@ -530,6 +562,19 @@ Output ONLY the JSON structure, wrapped in triple backticks with 'json' marker.
                 if isinstance(msg, TextMessage) and msg.source == "researcher":
                     research_summary += msg.content + "\n\n"
 
+            # Save research findings to long-term memory for future reference
+            if research_summary.strip() and self._long_term_memory:
+                try:
+                    research_memory_content = MemoryContent(
+                        content=f"[Research on '{topic[:100]}'] {research_summary[:3000]}",
+                        mime_type=MemoryMimeType.TEXT,
+                        metadata={"type": "research", "topic": topic[:200], "goal": goal[:200]},
+                    )
+                    await self._long_term_memory.add(research_memory_content)
+                    logger.info(f"Saved research summary to long-term memory ({len(research_summary)} chars)")
+                except Exception as e:
+                    logger.warning(f"Failed to save research to memory: {e}")
+
             # Task 2: Generate Outline (based on research)
             outline_task_config = self.tasks_config["generate_outline"]
             outline_description = outline_task_config["description"].format(
@@ -585,6 +630,23 @@ Output ONLY the JSON structure, wrapped in triple backticks with 'json' marker.
 
                         outline = BookOutline(chapters=chapters)
                         logger.info(f"Generated outline with {len(chapters)} chapters")
+                        
+                        # Save generated outline to long-term memory for future reference
+                        if self._long_term_memory and chapters:
+                            try:
+                                outline_text = "\n".join([
+                                    f"- {ch.title}: {ch.description}" for ch in chapters
+                                ])
+                                outline_memory_content = MemoryContent(
+                                    content=f"[Book Outline for '{topic[:100]}'] Chapters:\n{outline_text[:2500]}",
+                                    mime_type=MemoryMimeType.TEXT,
+                                    metadata={"type": "outline", "topic": topic[:200], "chapter_count": len(chapters)},
+                                )
+                                await self._long_term_memory.add(outline_memory_content)
+                                logger.info(f"Saved outline to long-term memory ({len(chapters)} chapters)")
+                            except Exception as e:
+                                logger.warning(f"Failed to save outline to memory: {e}")
+                        
                         return outline
 
                     except (json.JSONDecodeError, ValidationError) as e:

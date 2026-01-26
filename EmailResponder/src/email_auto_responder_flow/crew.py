@@ -67,7 +67,9 @@ class EmailAutoResponderFlow:
 
     def __init__(self):
         project_root = Path(__file__).resolve().parents[2]
-        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+        crewai_storage = project_root / ".crewai"
+        crewai_storage.mkdir(parents=True, exist_ok=True)
+        os.environ["CREWAI_STORAGE_DIR"] = str(crewai_storage)
 
         self.default_llm = ChatOpenAI(openai_api_base=os.environ.get('OPENAI_API_BASE', 'https://api.openai.com/v1'), openai_api_key=os.environ.get('OPENAI_API_KEY'), temperature=os.environ.get('TEMPERATURE', 0.7), model_name=os.environ.get('MODEL_NAME', 'gpt-4'), top_p=os.environ.get('TOP_P', 0.3))
 

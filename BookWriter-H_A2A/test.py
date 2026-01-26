@@ -31,15 +31,15 @@ SERVICES = {
         "name": "MCP Server",
     },
     "outline": {
-        "cmd": ["uv", "run", "outline_generator", "--no-update-env"],
+        "cmd": ["uv", "run", "outline_server", "--no-update-env"],
         "name": "Outline Crew",
     },
     "chapter": {
-        "cmd": ["uv", "run", "chapter_writer", "--no-update-env"],
+        "cmd": ["uv", "run", "chapter_server", "--no-update-env"],
         "name": "Chapter Writer",
     },
     "reviewer": {
-        "cmd": ["uv", "run", "book_reviewer", "--no-update-env"],
+        "cmd": ["uv", "run", "reviewer_server", "--no-update-env"],
         "name": "Book Reviewer",
     },
 }
@@ -364,8 +364,11 @@ def start_service(key):
             stdout_file = subprocess.DEVNULL
             stderr_file = subprocess.DEVNULL
 
+        # Build command with port parameter
+        cmd = cfg["cmd"] + ["--port", str(cfg["port"])]
+        
         proc = subprocess.Popen(
-            cfg["cmd"],
+            cmd,
             cwd=ROOT_DIR,
             stdout=stdout_file,
             stderr=stderr_file,

@@ -28,6 +28,7 @@ from a2a.utils import (
 from a2a.utils.errors import ServerError
 
 from .agent import BookReviewerAgent
+from ..crewai_memory_tracing import setup_memory_tracing
 
 logger = logging.getLogger(__name__)
 
@@ -42,7 +43,9 @@ try:
     # This allows tracing of tool calls and LLM interactions
     CrewAIInstrumentor().instrument(skip_dep_check=True)
     LiteLLMInstrumentor().instrument()
-    logger.info("[Langfuse] Book Reviewer Executor client initialized with instrumentation")
+    # Setup memory tracing for CrewAI memory operations
+    setup_memory_tracing(langfuse)
+    logger.info("[Langfuse] Book Reviewer Executor client initialized with instrumentation and memory tracing")
 except Exception as e:
     logger.warning(f"[Langfuse] Failed to initialize: {e}")
     langfuse = None

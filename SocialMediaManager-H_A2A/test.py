@@ -238,8 +238,11 @@ def start_service(key):
             stdout = subprocess.DEVNULL
             stderr = subprocess.DEVNULL
 
+        # Build command with port parameter
+        cmd = cfg["cmd"] + ["--port", str(cfg["port"])]
+        
         proc = subprocess.Popen(
-            cfg["cmd"],
+            cmd,
             cwd=ROOT_DIR,
             stdout=stdout,
             stderr=stderr,

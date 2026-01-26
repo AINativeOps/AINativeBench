@@ -21,6 +21,7 @@ dependencies = [
     # LangGraph dependencies (for topic_analyzer)
     "langgraph>=0.2.0",
     "langgraph-checkpoint-sqlite>=1.0.0",  # SqliteSaver for short-term memory
+    "aiosqlite>=0.19.0,<0.22.0",  # Required for AsyncSqliteSaver; v0.22+ has breaking changes
     "langchain>=0.3.0",
     "langchain-core>=0.3.0",
     "langchain-mcp-adapters>=0.1.0",

@@ -23,6 +23,7 @@ from test_cases.test_case_loader import TestCaseLoader
 from crews.job_analysis_server.job_analysis_crew import JobAnalysisCrew
 from crews.candidate_evaluation_server.candidate_evaluation_crew import CandidateEvaluationCrew
 from crews.interview_communication_server.interview_communication_crew import InterviewCommunicationCrew
+from crews.crewai_memory_tracing import setup_memory_tracing
 
 # Langfuse Tracing imports
 from langfuse import Langfuse, get_client
@@ -45,7 +46,8 @@ try:
     )
     CrewAIInstrumentor().instrument(skip_dep_check=True)
     LiteLLMInstrumentor().instrument()
-    logger.info("[Langfuse] Client initialized successfully")
+    setup_memory_tracing(langfuse)
+    logger.info("[Langfuse] Client initialized with memory tracing")
 except Exception as e:
     logger.warning(f"[Langfuse] Failed to initialize: {e}")
     langfuse = None

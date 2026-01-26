@@ -19,6 +19,7 @@ from .persistence import (
     get_store,
     MEMORY_NAMESPACE,
 )
+from ..langgraph_memory_tracing import create_traced_store
 
 load_dotenv()
 logger = logging.getLogger(__name__)
@@ -81,11 +82,19 @@ class IdeaExpansionGraph:
         # Graph will be built after tools are loaded
         self.graph = None
 
-        # Initialize persistence components for short-term and long-term memory
-        self.checkpointer = get_checkpointer()
-        self.store = get_store()
+        # Persistence components will be initialized asynchronously
+        # get_checkpointer() is now an async context manager
+        self.checkpointer = None
+        
+        # Get base store and wrap with TracedStore for Langfuse tracing
+        base_store = get_store()
+        self.store = create_traced_store(
+            base_store=base_store,
+            agent_name="idea_expansion",
+            store_type="sqlite",
+        )
         if self.store:
-            logger.info("Long-term memory store initialized")
+            logger.info("Long-term memory store initialized with Langfuse tracing")
         else:
             logger.warning("Long-term memory store not available")
 
@@ -394,49 +403,56 @@ Expected Output: {task_config['expected_output']}"""
             Result object with the expanded idea
         """
         # Load MCP tools if not already loaded
-        if self.graph is None:
+        if self.llm_with_tools == self.llm and self.mcp_tools == []:
             await self._load_mcp_tools()
-            self.graph = self._build_graph()
 
         idea = inputs.get("idea", "")
 
-        # Create initial state (must include iteration_count: 0)
-        initial_state = {
-            "messages": [],
-            "idea": idea,
-            "final_output": None,
-            "iteration_count": 0,  # Initialize to 0 (langgraph_iteration_limit_guide.md)
-            "memories": [],  # Long-term memories will be populated by agent node
-        }
+        # Use async context manager for checkpointer to keep connection alive
+        async with get_checkpointer() as checkpointer:
+            self.checkpointer = checkpointer
+            logger.info("Async checkpointer initialized")
 
-        # Invoke graph
-        logger.info(f"Executing graph for idea: {idea[:100]}...")
+            # Build graph with current checkpointer
+            self.graph = self._build_graph()
 
-        # Set recursion_limit with safety margin (langgraph_iteration_limit_guide.md)
-        # Formula: max_iter * 2 + 10 (as fallback protection)
-        recursion_limit = self.max_iter * 2 + 10
-        config = {
-            "configurable": {"thread_id": f"idea_{hash(idea) % 10000}"},
-            "recursion_limit": recursion_limit,  # Safety net, normally won't trigger
-        }
+            # Create initial state (must include iteration_count: 0)
+            initial_state = {
+                "messages": [],
+                "idea": idea,
+                "final_output": None,
+                "iteration_count": 0,  # Initialize to 0 (langgraph_iteration_limit_guide.md)
+                "memories": [],  # Long-term memories will be populated by agent node
+            }
 
-        logger.info(
-            f"LangGraph iteration control: max_iter={self.max_iter}, "
-            f"recursion_limit={recursion_limit} (safety margin)"
-        )
-        final_state = await self.graph.ainvoke(initial_state, config)
+            # Invoke graph
+            logger.info(f"Executing graph for idea: {idea[:100]}...")
 
-        # Create result object
-        class Result:
-            def __init__(self, output):
-                self.pydantic = output
-                self.output = output
+            # Set recursion_limit with safety margin (langgraph_iteration_limit_guide.md)
+            # Formula: max_iter * 2 + 10 (as fallback protection)
+            recursion_limit = self.max_iter * 2 + 10
+            config = {
+                "configurable": {"thread_id": f"idea_{hash(idea) % 10000}"},
+                "recursion_limit": recursion_limit,  # Safety net, normally won't trigger
+            }
 
-            def __str__(self):
-                return str(self.output)
+            logger.info(
+                f"LangGraph iteration control: max_iter={self.max_iter}, "
+                f"recursion_limit={recursion_limit} (safety margin)"
+            )
+            final_state = await self.graph.ainvoke(initial_state, config)
 
-        expanded_idea = final_state.get("final_output", "")
-        return Result(expanded_idea)
+            # Create result object
+            class Result:
+                def __init__(self, output):
+                    self.pydantic = output
+                    self.output = output
+
+                def __str__(self):
+                    return str(self.output)
+
+            expanded_idea = final_state.get("final_output", "")
+            return Result(expanded_idea)
 
     def stop(self):
         """Clean up resources"""

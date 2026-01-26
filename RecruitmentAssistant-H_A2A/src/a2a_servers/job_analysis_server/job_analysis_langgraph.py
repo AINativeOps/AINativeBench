@@ -25,6 +25,7 @@ from .persistence import (
     get_store,
     MEMORY_NAMESPACE,
 )
+from ..langgraph_memory_tracing import create_traced_store
 import yaml
 
 load_dotenv()
@@ -90,11 +91,19 @@ class JobAnalysisGraph:
         # Graph instance
         self.graph = None
 
-        # Initialize persistence components for short-term and long-term memory
-        self.checkpointer = get_checkpointer()
-        self.store = get_store()
+        # Persistence components will be initialized asynchronously
+        # get_checkpointer() is now an async context manager
+        self.checkpointer = None
+        
+        # Get base store and wrap with TracedStore for Langfuse tracing
+        base_store = get_store()
+        self.store = create_traced_store(
+            base_store=base_store,
+            agent_name="job_analysis",
+            store_type="sqlite",
+        )
         if self.store:
-            logger.info("Long-term memory store initialized")
+            logger.info("Long-term memory store initialized with Langfuse tracing")
         else:
             logger.warning("Long-term memory store not available")
 
@@ -402,38 +411,42 @@ Please conduct the analysis now using the unified_web_search tool for market res
         if self.mcp_client is None:
             await self._load_mcp_tools()
 
-        # Build graph if not already built
-        if self.graph is None:
+        # Use async context manager for checkpointer to keep connection alive
+        async with get_checkpointer() as checkpointer:
+            self.checkpointer = checkpointer
+            logger.info("Async checkpointer initialized")
+
+            # Build graph with current checkpointer
             self.graph = self._build_graph()
             logger.info("Graph built successfully")
 
-        # Prepare initial state
-        initial_state = {
-            "messages": [],
-            "job_data": inputs,
-            "final_result": None,
-            "iteration_count": 0,
-            "memories": [],  # Long-term memories will be populated by agent node
-        }
-
-        # Execute graph with recursion_limit (mapped from max_iter)
-        try:
-            # Note: recursion_limit is kept as a safety net (2x max_iter)
-            # Primary control is via iteration_count in _should_continue
-            graph_config = {
-                "configurable": {"thread_id": "job_analysis"},
-                "recursion_limit": self.max_iter * 2 + 10,  # Safety margin
+            # Prepare initial state
+            initial_state = {
+                "messages": [],
+                "job_data": inputs,
+                "final_result": None,
+                "iteration_count": 0,
+                "memories": [],  # Long-term memories will be populated by agent node
             }
 
-            final_state = await self.graph.ainvoke(initial_state, config=graph_config)
+            # Execute graph with recursion_limit (mapped from max_iter)
+            try:
+                # Note: recursion_limit is kept as a safety net (2x max_iter)
+                # Primary control is via iteration_count in _should_continue
+                graph_config = {
+                    "configurable": {"thread_id": "job_analysis"},
+                    "recursion_limit": self.max_iter * 2 + 10,  # Safety margin
+                }
 
-            result_text = final_state.get("final_result", "Analysis failed")
+                final_state = await self.graph.ainvoke(initial_state, config=graph_config)
 
-            return JobAnalysisResult(result=result_text)
+                result_text = final_state.get("final_result", "Analysis failed")
 
-        except Exception as e:
-            logger.error(f"Graph execution failed: {e}", exc_info=True)
-            raise
+                return JobAnalysisResult(result=result_text)
+
+            except Exception as e:
+                logger.error(f"Graph execution failed: {e}", exc_info=True)
+                raise
 
     def stop(self):
         """Clean up MCP client connections"""

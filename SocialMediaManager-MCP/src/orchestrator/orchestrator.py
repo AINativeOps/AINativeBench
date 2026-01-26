@@ -24,6 +24,7 @@ from shared.types import XPostMetadata
 from crews.topic_analyzer.topic_analyzer_crew import TopicAnalyzerCrew
 from crews.content_generator.shakespeare_generator_crew import ShakespeareGeneratorCrew
 from crews.post_reviewer.post_review_crew import PostReviewCrew
+from crews.crewai_memory_tracing import setup_memory_tracing
 
 # Load environment variables
 load_dotenv()
@@ -44,7 +45,8 @@ try:
     )
     CrewAIInstrumentor().instrument(skip_dep_check=True)
     LiteLLMInstrumentor().instrument()
-    logger.info("[Langfuse] Client initialized successfully")
+    setup_memory_tracing(langfuse)
+    logger.info("[Langfuse] Client initialized with memory tracing")
 except Exception as e:
     logger.warning(f"[Langfuse] Failed to initialize: {e}")
     langfuse = None

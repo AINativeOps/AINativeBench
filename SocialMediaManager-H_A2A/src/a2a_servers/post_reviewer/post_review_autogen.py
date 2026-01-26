@@ -6,7 +6,7 @@ import logging
 import os
 import re
 from pathlib import Path
-from typing import List, Optional
+from typing import List, Optional, Any
 
 import yaml
 from autogen_agentchat.agents import AssistantAgent
@@ -15,13 +15,30 @@ from autogen_ext.models.openai import OpenAIChatCompletionClient
 from autogen_core.models import CreateResult
 from autogen_ext.models.openai._openai_client import ModelInfo
 from autogen_core.model_context import BufferedChatCompletionContext
+from autogen_core.memory import MemoryContent, MemoryMimeType
 from autogen_ext.memory.chromadb import ChromaDBVectorMemory, PersistentChromaDBVectorMemoryConfig
 from autogen_ext.tools.mcp import mcp_server_tools, SseServerParams
 from dotenv import load_dotenv
+from langfuse import Langfuse
 from pydantic import BaseModel, ValidationError
+
+from ..autogen_memory_tracing import create_traced_memory
 
 logger = logging.getLogger(__name__)
 load_dotenv()
+
+# Initialize Langfuse client for memory tracing
+_langfuse_client = None
+try:
+    _langfuse_client = Langfuse(
+        secret_key=os.environ.get("LANGFUSE_SECRET_KEY"),
+        public_key=os.environ.get("LANGFUSE_PUBLIC_KEY"),
+        host=os.environ.get("LANGFUSE_HOST", "http://localhost:3000"),
+    )
+    logger.info("[Langfuse] AutoGen memory tracing client initialized")
+except Exception as e:
+    logger.warning(f"[Langfuse] Failed to initialize for memory tracing: {e}")
+    _langfuse_client = None
 
 
 # ============ Project Root & Long-term Memory Utilities ============
@@ -57,11 +74,12 @@ def get_chroma_persistence_path() -> Path:
 
 
 # Module-level cache for long-term memory singleton
-_long_term_memory_instance: ChromaDBVectorMemory | None = None
+_long_term_memory_base: ChromaDBVectorMemory | None = None
+_long_term_memory_traced: Any = None
 _long_term_memory_initialized: bool = False
 
 
-async def get_long_term_memory() -> ChromaDBVectorMemory:
+async def get_long_term_memory(agent_name: str = "x_post_verifier") -> Any:
     """Get or create the shared long-term memory instance.
     
     This ensures all test cases share the same ChromaDB collection.
@@ -70,13 +88,13 @@ async def get_long_term_memory() -> ChromaDBVectorMemory:
     Returns:
         ChromaDBVectorMemory instance (singleton)
     """
-    global _long_term_memory_instance, _long_term_memory_initialized
+    global _long_term_memory_base, _long_term_memory_traced, _long_term_memory_initialized
     
-    if _long_term_memory_instance is None:
+    if _long_term_memory_base is None:
         persistence_path = str(get_chroma_persistence_path())
         logger.info(f"Initializing long-term memory at: {persistence_path}")
         
-        _long_term_memory_instance = ChromaDBVectorMemory(
+        _long_term_memory_base = ChromaDBVectorMemory(
             config=PersistentChromaDBVectorMemoryConfig(
                 collection_name="project_long_term_memory",
                 persistence_path=persistence_path,
@@ -88,26 +106,36 @@ async def get_long_term_memory() -> ChromaDBVectorMemory:
         # Only clear memory if explicitly requested via environment variable
         if os.getenv("AUTOGEN_MEMORY_CLEAR", "0") == "1":
             logger.info("AUTOGEN_MEMORY_CLEAR=1 detected, clearing long-term memory")
-            await _long_term_memory_instance.clear()
+            await _long_term_memory_base.clear()
+
+        _long_term_memory_traced = create_traced_memory(
+            base_memory=_long_term_memory_base,
+            langfuse_client=_langfuse_client,
+            agent_name=agent_name,
+            memory_type="chromadb",
+        )
         
         _long_term_memory_initialized = True
-        logger.info("Long-term memory initialized successfully")
+        logger.info(
+            f"Long-term memory initialized with Langfuse tracing (agent={agent_name})"
+        )
     
-    return _long_term_memory_instance
+    return _long_term_memory_traced
 
 
 async def close_long_term_memory() -> None:
     """Close the long-term memory instance and release resources."""
-    global _long_term_memory_instance, _long_term_memory_initialized
+    global _long_term_memory_base, _long_term_memory_traced, _long_term_memory_initialized
     
-    if _long_term_memory_instance is not None:
+    if _long_term_memory_base is not None:
         try:
-            await _long_term_memory_instance.close()
+            await _long_term_memory_base.close()
             logger.info("Long-term memory closed successfully")
         except Exception as e:
             logger.warning(f"Error closing long-term memory: {e}")
         finally:
-            _long_term_memory_instance = None
+            _long_term_memory_base = None
+            _long_term_memory_traced = None
             _long_term_memory_initialized = False
 
 
@@ -338,7 +366,9 @@ Base your decision on tool results, not assumptions."""
 
         # Get long-term memory (shared singleton)
         if self._long_term_memory is None:
-            self._long_term_memory = await get_long_term_memory()
+            self._long_term_memory = await get_long_term_memory(
+                agent_name="x_post_verifier"
+            )
 
         # Create AssistantAgent with max_tool_iterations (AutoGen native parameter)
         # + short-term and long-term memory
@@ -440,6 +470,26 @@ Base your decision on tool results, not assumptions."""
 
             # Parse the verification result
             verification = self._parse_verification_result(result)
+
+            if self._long_term_memory and x_post:
+                try:
+                    feedback_text = verification.feedback or ""
+                    verification_memory = MemoryContent(
+                        content=(
+                            f"[Post Verification] Valid={verification.valid}\n"
+                            f"Post: {x_post[:1000]}\n"
+                            f"Feedback: {feedback_text[:2000]}"
+                        ),
+                        mime_type=MemoryMimeType.TEXT,
+                        metadata={
+                            "type": "post_verification",
+                            "valid": bool(verification.valid),
+                        },
+                    )
+                    await self._long_term_memory.add(verification_memory)
+                    logger.info("Saved verification result to long-term memory")
+                except Exception as e:
+                    logger.warning(f"Failed to save verification to memory: {e}")
 
             logger.info(f"Verification complete: valid={verification.valid}")
             return verification

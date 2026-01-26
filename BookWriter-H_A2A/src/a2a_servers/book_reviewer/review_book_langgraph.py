@@ -24,6 +24,7 @@ from .persistence import (
     get_memory_namespace,
     MEMORY_NAMESPACE,
 )
+from ..langgraph_memory_tracing import create_traced_store
 
 # Add parent directories to path for imports
 sys.path.insert(0, str(Path(__file__).parent.parent.parent.parent))
@@ -90,11 +91,19 @@ class ReviewBookGraph:
         # Graph will be built after tools are loaded
         self.graph = None
 
-        # Initialize persistence components for short-term and long-term memory
-        self.checkpointer = get_checkpointer()
-        self.store = get_store()
+        # Persistence components will be initialized asynchronously
+        # get_checkpointer() is now an async context manager
+        self.checkpointer = None
+        
+        # Get base store and wrap with TracedStore for Langfuse tracing
+        base_store = get_store()
+        self.store = create_traced_store(
+            base_store=base_store,
+            agent_name="book_reviewer",
+            store_type="sqlite",
+        )
         if self.store:
-            logger.info("Long-term memory store initialized")
+            logger.info("Long-term memory store initialized with Langfuse tracing")
         else:
             logger.warning("Long-term memory store not available")
 
@@ -478,45 +487,50 @@ Please execute the book review systematically following the protocol described a
         if self.llm_with_tools is None:
             await self._load_mcp_tools()
 
-        # Build graph if not already built
-        if self.graph is None:
-            self.graph = self._build_graph()
+        # Use async context manager for checkpointer to keep connection alive
+        async with get_checkpointer() as checkpointer:
+            self.checkpointer = checkpointer
+            logger.info("Async checkpointer initialized")
 
-        # Create initial state
-        initial_state = {
-            "messages": [],
-            "book_data": inputs,
-            "final_review": None,
-            "iteration_count": 0,
-            "memories": [],  # Long-term memories will be populated by agent node
-        }
+            # Build graph if not already built
+            if self.graph is None:
+                self.graph = self._build_graph()
 
-        # Configure thread for checkpointing and recursion limit
-        # Note: recursion_limit is kept as a safety net (2x max_iter)
-        # Primary control is via iteration_count in _should_continue
-        config = {
-            "configurable": {
-                "thread_id": f"book_review_{inputs.get('title', 'unknown')}"
-            },
-            "recursion_limit": self.max_iter * 2
-            + 10,  # Safety margin (won't normally hit this)
-        }
+            # Create initial state
+            initial_state = {
+                "messages": [],
+                "book_data": inputs,
+                "final_review": None,
+                "iteration_count": 0,
+                "memories": [],  # Long-term memories will be populated by agent node
+            }
 
-        logger.info(f"Starting book review for: {inputs.get('title', 'Unknown')}")
+            # Configure thread for checkpointing and recursion limit
+            # Note: recursion_limit is kept as a safety net (2x max_iter)
+            # Primary control is via iteration_count in _should_continue
+            config = {
+                "configurable": {
+                    "thread_id": f"book_review_{inputs.get('title', 'unknown')}"
+                },
+                "recursion_limit": self.max_iter * 2
+                + 10,  # Safety margin (won't normally hit this)
+            }
 
-        # Execute the graph
-        final_state = await self.graph.ainvoke(initial_state, config)
+            logger.info(f"Starting book review for: {inputs.get('title', 'Unknown')}")
 
-        # Create result object compatible with CrewAI return format
-        class ReviewResult:
-            def __init__(self, review_text):
-                self.raw = review_text
-                self.final_review = review_text
+            # Execute the graph
+            final_state = await self.graph.ainvoke(initial_state, config)
 
-        result = ReviewResult(final_state.get("final_review", ""))
+            # Create result object compatible with CrewAI return format
+            class ReviewResult:
+                def __init__(self, review_text):
+                    self.raw = review_text
+                    self.final_review = review_text
 
-        logger.info("Book review completed")
-        return result
+            result = ReviewResult(final_state.get("final_review", ""))
+
+            logger.info("Book review completed")
+            return result
 
     def stop(self) -> None:
         """Clean up resources."""

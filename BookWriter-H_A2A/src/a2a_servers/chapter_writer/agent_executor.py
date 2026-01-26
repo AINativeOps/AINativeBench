@@ -26,6 +26,7 @@ from a2a.utils import (
 from a2a.utils.errors import ServerError
 
 from .agent import ChapterWriterAgent
+from ..crewai_memory_tracing import setup_memory_tracing
 
 logger = logging.getLogger(__name__)
 
@@ -39,8 +40,9 @@ try:
     # Enable auto-instrumentation for CrewAI and LiteLLM
     CrewAIInstrumentor().instrument(skip_dep_check=True)
     LiteLLMInstrumentor().instrument()
+    setup_memory_tracing(langfuse)
     logger.info(
-        "[Langfuse] Chapter Writer Executor client initialized with instrumentation"
+        "[Langfuse] Chapter Writer Executor client initialized with instrumentation and memory tracing"
     )
 except Exception as e:
     logger.warning(f"[Langfuse] Failed to initialize: {e}")

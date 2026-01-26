@@ -14,6 +14,7 @@ from dotenv import load_dotenv
 from langfuse import Langfuse, get_client
 from openinference.instrumentation.crewai import CrewAIInstrumentor
 from openinference.instrumentation.litellm import LiteLLMInstrumentor
+from email_auto_responder_flow.crewai_memory_tracing import setup_memory_tracing
 
 load_dotenv()
 warnings.filterwarnings("ignore", category=SyntaxWarning, module="pysbd")
@@ -28,6 +29,7 @@ langfuse = Langfuse(
 # Enable auto-instrumentation
 CrewAIInstrumentor().instrument(skip_dep_check=True)
 LiteLLMInstrumentor().instrument()
+setup_memory_tracing(langfuse)
 
 
 def run(email_index: int, mock_mode: bool = False):

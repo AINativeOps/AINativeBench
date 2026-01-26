@@ -19,6 +19,7 @@ from .persistence import (
     get_store,
     MEMORY_NAMESPACE,
 )
+from ..langgraph_memory_tracing import create_traced_store
 from starlette.middleware.base import BaseHTTPMiddleware
 from opentelemetry import context as otel_context
 from opentelemetry.propagate import extract
@@ -75,11 +76,19 @@ class TopicAnalyzerGraph:
         self.llm_with_tools = None
         self.graph = None
 
-        # Initialize persistence components for short-term and long-term memory
-        self.checkpointer = get_checkpointer()
-        self.store = get_store()
+        # Persistence components will be initialized asynchronously
+        # get_checkpointer() is now an async context manager
+        self.checkpointer = None
+        
+        # Get base store and wrap with TracedStore for Langfuse tracing
+        base_store = get_store()
+        self.store = create_traced_store(
+            base_store=base_store,
+            agent_name="topic_analyzer",
+            store_type="sqlite",
+        )
         if self.store:
-            logger.info("Long-term memory store initialized")
+            logger.info("Long-term memory store initialized with Langfuse tracing")
         else:
             logger.warning("Long-term memory store not available")
         logger.info("TopicAnalyzerGraph initialized")
@@ -322,44 +331,54 @@ class TopicAnalyzerGraph:
         topic = inputs.get("topic", "")
         if not topic:
             raise ValueError("'topic' is required in inputs")
-        if not self.graph:
-            self.graph = await self._build_graph()
         
-        initial_state = {
-            "messages": [],
-            "topic": topic,
-            "analysis_result": None,
-            "iteration_count": 0,
-            "memories": [],  # Long-term memories will be populated by agent node
-        }
-        # Note: recursion_limit is kept as a safety net (2x max_iter)
-        # Primary control is via iteration_count in _should_continue
-        config = {
-            "configurable": {"thread_id": f"topic_{hash(topic)}"},
-            "recursion_limit": self.max_iter * 2 + 10,  # Safety margin
-        }
-        try:
-            logger.info(f"Executing graph for topic: {topic[:50]}... (recursion_limit={self.max_iter * 2 + 10})")
-            final_state = None
-            async for state in self.graph.astream(initial_state, config):
-                final_state = state
-            if final_state:
-                last_key = list(final_state.keys())[-1]
-                result_state = final_state[last_key]
-                analysis_result = result_state.get("analysis_result")
-                if analysis_result:
+        # Load MCP tools if not already loaded
+        if self.llm_with_tools is None:
+            await self._load_mcp_tools()
 
-                    class GraphResult:
+        # Use async context manager for checkpointer to keep connection alive
+        async with get_checkpointer() as checkpointer:
+            self.checkpointer = checkpointer
+            logger.info("Async checkpointer initialized")
 
-                        def __init__(self, data):
-                            self.pydantic = data
-                            self.raw = data.get("insights", "")
+            # Build graph with current checkpointer
+            self.graph = await self._build_graph()
+            
+            initial_state = {
+                "messages": [],
+                "topic": topic,
+                "analysis_result": None,
+                "iteration_count": 0,
+                "memories": [],  # Long-term memories will be populated by agent node
+            }
+            # Note: recursion_limit is kept as a safety net (2x max_iter)
+            # Primary control is via iteration_count in _should_continue
+            config = {
+                "configurable": {"thread_id": f"topic_{hash(topic)}"},
+                "recursion_limit": self.max_iter * 2 + 10,  # Safety margin
+            }
+            try:
+                logger.info(f"Executing graph for topic: {topic[:50]}... (recursion_limit={self.max_iter * 2 + 10})")
+                final_state = None
+                async for state in self.graph.astream(initial_state, config):
+                    final_state = state
+                if final_state:
+                    last_key = list(final_state.keys())[-1]
+                    result_state = final_state[last_key]
+                    analysis_result = result_state.get("analysis_result")
+                    if analysis_result:
 
-                    return GraphResult(analysis_result)
-            raise RuntimeError("Graph execution completed but no result found")
-        except Exception as e:
-            logger.error(f"Graph execution failed: {e}", exc_info=True)
-            raise
+                        class GraphResult:
+
+                            def __init__(self, data):
+                                self.pydantic = data
+                                self.raw = data.get("insights", "")
+
+                        return GraphResult(analysis_result)
+                raise RuntimeError("Graph execution completed but no result found")
+            except Exception as e:
+                logger.error(f"Graph execution failed: {e}", exc_info=True)
+                raise
 
     def stop(self):
         """Clean up resources"""

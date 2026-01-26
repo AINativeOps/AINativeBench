@@ -13,6 +13,7 @@ from openinference.instrumentation.crewai import CrewAIInstrumentor
 from openinference.instrumentation.litellm import LiteLLMInstrumentor
 
 from .agent import PostReviewerAgent
+from ..crewai_memory_tracing import setup_memory_tracing
 
 logger = logging.getLogger(__name__)
 
@@ -25,7 +26,8 @@ try:
     )
     CrewAIInstrumentor().instrument(skip_dep_check=True)
     LiteLLMInstrumentor().instrument()
-    logger.info("[Langfuse] PostReviewerExecutor initialized with instrumentation")
+    setup_memory_tracing(langfuse)
+    logger.info("[Langfuse] PostReviewerExecutor initialized with instrumentation and memory tracing")
 except Exception as e:
     logger.warning(f"[Langfuse] Failed to initialize: {e}")
     langfuse = None

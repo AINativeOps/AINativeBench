@@ -10,4 +10,7 @@ test_results/
 # LangGraph memory databases (short-term and long-term)
 .langgraph/
 
+# CrewAI memory storage
+.crewai/
+
 .DS_Store

@@ -15,7 +15,9 @@ from pathlib import Path
 from typing import Optional
 
 from langchain_openai import OpenAIEmbeddings
-from langgraph.checkpoint.sqlite import SqliteSaver
+from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
+from contextlib import asynccontextmanager
+from typing import AsyncIterator
 from langgraph.store.base import BaseStore
 
 # Try to import SqliteStore - it may be in different locations depending on version
@@ -73,15 +75,24 @@ LONG_TERM_DB = DATA_DIR / "long_term_memory.sqlite"
 # All tests and sessions use this namespace to share memories
 MEMORY_NAMESPACE = ("project_memory", "job_analysis")
 
+# Module-level cache to keep context managers alive and prevent connection closure
+_store_ctx_mgr = None
+_store_instance = None
 
-def get_checkpointer() -> SqliteSaver:
-    """Create a SqliteSaver checkpointer for short-term memory.
+
+@asynccontextmanager
+async def get_checkpointer() -> AsyncIterator[AsyncSqliteSaver]:
+    """Create an AsyncSqliteSaver checkpointer for short-term memory.
     
-    Returns:
-        SqliteSaver instance connected to CHECKPOINT_DB
+    Yields:
+        AsyncSqliteSaver instance connected to CHECKPOINT_DB
+        
+    Usage:
+        async with get_checkpointer() as checkpointer:
+            # use checkpointer here
     """
-    conn = sqlite3.connect(str(CHECKPOINT_DB), check_same_thread=False)
-    return SqliteSaver(conn)
+    async with AsyncSqliteSaver.from_conn_string(str(CHECKPOINT_DB)) as checkpointer:
+        yield checkpointer
 
 
 def get_embeddings() -> OpenAIEmbeddings:
@@ -105,7 +116,17 @@ def get_store() -> Optional[BaseStore]:
     Returns:
         SqliteStore instance connected to LONG_TERM_DB with embeddings configured,
         or None if SqliteStore is not available
+        
+    Note:
+        SqliteStore.from_conn_string() returns a context manager.
+        We store it in module-level variable to prevent garbage collection.
     """
+    global _store_ctx_mgr, _store_instance
+    
+    # Return cached instance if available
+    if _store_instance is not None:
+        return _store_instance
+    
     if not _SQLITE_STORE_AVAILABLE or SqliteStore is None:
         return None
     
@@ -114,21 +135,23 @@ def get_store() -> Optional[BaseStore]:
         
         # Try different initialization methods based on SqliteStore version
         try:
-            # Newer API: from_conn_string
-            store = SqliteStore.from_conn_string(
+            # Newer API: from_conn_string returns Iterator[SqliteStore]
+            # Store context manager at module level to prevent garbage collection
+            _store_ctx_mgr = SqliteStore.from_conn_string(
                 str(LONG_TERM_DB),
                 index={"embed": embed, "dims": 1536}
             )
+            _store_instance = _store_ctx_mgr.__enter__()
         except (AttributeError, TypeError):
             # Older API: direct constructor
             conn = sqlite3.connect(str(LONG_TERM_DB), check_same_thread=False)
-            store = SqliteStore(conn, index={"embed": embed, "dims": 1536})
+            _store_instance = SqliteStore(conn, index={"embed": embed, "dims": 1536})
         
         # Setup tables - MUST be called before any operations
-        if hasattr(store, 'setup'):
-            store.setup()
+        if hasattr(_store_instance, 'setup'):
+            _store_instance.setup()
         
-        return store
+        return _store_instance
     except Exception as e:
         import logging
         logging.getLogger(__name__).warning(f"Failed to create SqliteStore: {e}")
