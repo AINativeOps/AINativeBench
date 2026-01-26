@@ -33,14 +33,14 @@ Each benchmark lives in its own folder and is **self-contained** (its own `pypro
 
 | Benchmark | What it does | Implementations in this repo |
 |---|---|---|
-| **SQL Assistant** | Natural language to SQL with schema/tool access, compliance checking, and result interpretation | `SQLAssistant-MCP/`, `SQLAssistant-A2A/`, `SQLAssistant-H_A2A/` |
-| **Intelligent Recruitment Platform** | Job analysis → candidate scoring/ranking → interview materials | `RecruitmentAssistant-MCP/`, `RecruitmentAssistant-A2A/`, `RecruitmentAssistant-H_A2A/` |
-| **Landing Page Generator** | Product idea → brief → template selection → production-ready HTML + validation | `LandingPageGenerator-MCP/`, `LandingPageGenerator-A2A/`, `LandingPageGenerator-H_A2A/` |
-| **Self Evaluation Loop Flow (Shakespeare X Post)** | Generate X posts with a self-evaluation / retry loop and tool-based validation | `SocialMediaManager-MCP/`, `SocialMediaManager-A2A/`, `SocialMediaManager-H_A2A/` |
-| **Book Writing with Flows** | Outline planning → chapter writing → global review in a multi-agent pipeline | `BookWriter-MCP/`, `BookWriter-A2A/`, `BookWriter-H_A2A/` |
-| **Markdown Validator** | Detect Markdown syntax issues and provide fixes; supports scoring against ground truth | `MarkdownValidator/`, `MarkdownValidator-MCP/` |
-| **Game Builder** | Generate runnable Python games from structured requirements; includes code validation/fixing loop | `GameBuilder/`, `GameBuilder-MCP/` |
-| **Email Auto Responder Flow** | Gmail email triage + response drafting (requires Gmail OAuth credentials) | `EmailResponder/`, `EmailResponder-MCP/` |
+| **SQLAssistant** | Natural language to SQL with schema/tool access, compliance checking, and result interpretation | `SQLAssistant-MCP/`, `SQLAssistant-A2A/`, `SQLAssistant-H_A2A/` |
+| **RecruitmentAssistant** | Job analysis → candidate scoring/ranking → interview materials | `RecruitmentAssistant-MCP/`, `RecruitmentAssistant-A2A/`, `RecruitmentAssistant-H_A2A/` |
+| **LandingPageGenerator** | Product idea → brief → template selection → production-ready HTML + validation | `LandingPageGenerator-MCP/`, `LandingPageGenerator-A2A/`, `LandingPageGenerator-H_A2A/` |
+| **SocialMediaManager** | Generate X posts with a self-evaluation / retry loop and tool-based validation | `SocialMediaManager-MCP/`, `SocialMediaManager-A2A/`, `SocialMediaManager-H_A2A/` |
+| **BookWriter** | Outline planning → chapter writing → global review in a multi-agent pipeline | `BookWriter-MCP/`, `BookWriter-A2A/`, `BookWriter-H_A2A/` |
+| **MarkdownValidator** | Detect Markdown syntax issues and provide fixes; supports scoring against ground truth | `MarkdownValidator/`, `MarkdownValidator-MCP/` |
+| **GameBuilder** | Generate runnable Python games from structured requirements; includes code validation/fixing loop | `GameBuilder/`, `GameBuilder-MCP/` |
+| **EmailResponder** | Gmail email triage + response drafting (requires Gmail OAuth credentials) | `EmailResponder/`, `EmailResponder-MCP/` |
 
 Notes:
 

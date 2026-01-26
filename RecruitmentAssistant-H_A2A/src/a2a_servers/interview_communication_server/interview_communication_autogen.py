@@ -20,10 +20,99 @@ from autogen_agentchat.messages import (
 )
 from autogen_ext.models.openai import OpenAIChatCompletionClient
 from autogen_ext.models.openai._openai_client import ModelInfo
+from autogen_core.model_context import BufferedChatCompletionContext
+from autogen_ext.memory.chromadb import ChromaDBVectorMemory, PersistentChromaDBVectorMemoryConfig
 from autogen_ext.tools.mcp import mcp_server_tools, SseServerParams
 
 load_dotenv()
 logger = logging.getLogger(__name__)
+
+
+# ============ Project Root & Long-term Memory Utilities ============
+
+def get_project_root(start: Path | None = None) -> Path:
+    """Locate project root by searching for marker files.
+    
+    Args:
+        start: Starting path for search (defaults to current file)
+        
+    Returns:
+        Path to project root directory
+    """
+    start = start or Path(__file__).resolve()
+    p = start if start.is_dir() else start.parent
+    markers = ("pyproject.toml", ".git", "requirements.txt")
+    for parent in [p, *p.parents]:
+        if any((parent / m).exists() for m in markers):
+            return parent
+    return p
+
+
+def get_chroma_persistence_path() -> Path:
+    """Get the ChromaDB persistence path under project root.
+    
+    Returns:
+        Path to .autogen/chroma directory (created if not exists)
+    """
+    root = get_project_root()
+    path = root / ".autogen" / "chroma"
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+# Module-level cache for long-term memory singleton
+_long_term_memory_instance: ChromaDBVectorMemory | None = None
+_long_term_memory_initialized: bool = False
+
+
+async def get_long_term_memory() -> ChromaDBVectorMemory:
+    """Get or create the shared long-term memory instance.
+    
+    This ensures all test cases share the same ChromaDB collection.
+    Memory is only cleared if AUTOGEN_MEMORY_CLEAR=1 environment variable is set.
+    
+    Returns:
+        ChromaDBVectorMemory instance (singleton)
+    """
+    global _long_term_memory_instance, _long_term_memory_initialized
+    
+    if _long_term_memory_instance is None:
+        persistence_path = str(get_chroma_persistence_path())
+        logger.info(f"Initializing long-term memory at: {persistence_path}")
+        
+        _long_term_memory_instance = ChromaDBVectorMemory(
+            config=PersistentChromaDBVectorMemoryConfig(
+                collection_name="project_long_term_memory",
+                persistence_path=persistence_path,
+                k=5,
+                score_threshold=0.4,
+            )
+        )
+        
+        # Only clear memory if explicitly requested via environment variable
+        if os.getenv("AUTOGEN_MEMORY_CLEAR", "0") == "1":
+            logger.info("AUTOGEN_MEMORY_CLEAR=1 detected, clearing long-term memory")
+            await _long_term_memory_instance.clear()
+        
+        _long_term_memory_initialized = True
+        logger.info("Long-term memory initialized successfully")
+    
+    return _long_term_memory_instance
+
+
+async def close_long_term_memory() -> None:
+    """Close the long-term memory instance and release resources."""
+    global _long_term_memory_instance, _long_term_memory_initialized
+    
+    if _long_term_memory_instance is not None:
+        try:
+            await _long_term_memory_instance.close()
+            logger.info("Long-term memory closed successfully")
+        except Exception as e:
+            logger.warning(f"Error closing long-term memory: {e}")
+        finally:
+            _long_term_memory_instance = None
+            _long_term_memory_initialized = False
 
 
 class ToolCallFormatFixerClient:
@@ -289,6 +378,7 @@ class InterviewCommunicationAutogen:
 
         # Delayed agent initialization
         self._coordinator_agent = None
+        self._long_term_memory = None
 
         logger.info("InterviewCommunicationAutogen initialized")
 
@@ -311,11 +401,15 @@ Backstory: {agent_config['backstory']}
         # Load MCP tools asynchronously
         tools = await self._create_interview_tools()
 
+        # Get long-term memory (shared singleton)
+        if self._long_term_memory is None:
+            self._long_term_memory = await get_long_term_memory()
+
         # Extract max_iter and map to max_tool_iterations (AutoGen native parameter)
         # Default: 10 (recommended per MULTI_FRAMEWORK_RETRY_GUIDE)
         max_iter = agent_config.get("max_iter", 6)
 
-        # Create AssistantAgent instance
+        # Create AssistantAgent instance with short-term and long-term memory
         agent = AssistantAgent(
             name="interview_coordinator",
             model_client=self.model_client,
@@ -323,10 +417,12 @@ Backstory: {agent_config['backstory']}
             system_message=system_message,
             description=agent_config["role"],
             max_tool_iterations=max_iter,  # Map max_iter to AutoGen's max_tool_iterations
+            model_context=BufferedChatCompletionContext(buffer_size=30),  # Short-term memory
+            memory=[self._long_term_memory],  # Long-term memory
         )
 
         logger.info(
-            f"Interview coordinator agent created (max_tool_iterations={max_iter})"
+            f"Interview coordinator agent created (max_tool_iterations={max_iter}, short-term buffer=30, long-term memory enabled)"
         )
         return agent
 
@@ -559,7 +655,10 @@ Backstory: {agent_config['backstory']}
         """
         try:
             if self.model_client:
-                # OpenAI client cleanup if needed
-                pass
+                await self.model_client.close()
+                logger.info("Model client resources cleaned up successfully")
         except Exception as e:
             logger.warning(f"Error during cleanup: {e}")
+        
+        # Close long-term memory (module-level singleton)
+        await close_long_term_memory()

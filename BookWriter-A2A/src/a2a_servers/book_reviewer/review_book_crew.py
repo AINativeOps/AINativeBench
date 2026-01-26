@@ -23,6 +23,9 @@ class ReviewBookCrew:
         # Load environment variables for API keys and configurations
         load_dotenv()
 
+        project_root = Path(__file__).resolve().parents[3]
+        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+
         # Configure the language model with environment variables
         self.llm = ChatOpenAI(
             openai_api_base=os.environ.get(
@@ -101,6 +104,7 @@ class ReviewBookCrew:
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
+            memory=True,
             verbose=True,
             max_rpm=None,
         )

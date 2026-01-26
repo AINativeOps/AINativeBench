@@ -20,12 +20,13 @@ dependencies = [
     "requests>=2.32.0",
     # LangGraph dependencies (for topic_analyzer)
     "langgraph>=0.2.0",
+    "langgraph-checkpoint-sqlite>=1.0.0",  # SqliteSaver for short-term memory
     "langchain>=0.3.0",
     "langchain-core>=0.3.0",
     "langchain-mcp-adapters>=0.1.0",
     # AutoGen dependencies (for post_reviewer)
     "autogen-agentchat>=0.4.0",
-    "autogen-ext>=0.4.0",
+    "autogen-ext[openai,chromadb]>=0.4.0",
     "openlit>=1.33.23",
 ]
 

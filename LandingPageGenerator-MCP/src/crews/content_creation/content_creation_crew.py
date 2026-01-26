@@ -3,6 +3,7 @@ from crewai.project import CrewBase, agent, crew, task
 from crewai_tools import MCPServerAdapter
 from langchain_openai import ChatOpenAI
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -16,6 +17,9 @@ class ContentCreationCrew:
     tasks_config = "config/tasks.yaml"
 
     def __init__(self, llm=None):
+        project_root = Path(__file__).resolve().parents[3]
+        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+
         self.default_llm = ChatOpenAI(
             openai_api_base=os.environ.get(
                 "OPENAI_API_BASE", "https://api.openai.com/v1"
@@ -67,6 +71,7 @@ class ContentCreationCrew:
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
+            memory=True,
             verbose=True,
         )
 

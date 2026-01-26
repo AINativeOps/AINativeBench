@@ -9,10 +9,16 @@ import yaml
 from dotenv import load_dotenv
 from langchain_core.messages import AIMessage, AnyMessage, HumanMessage, ToolMessage
 from langchain_openai import ChatOpenAI
-from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import StateGraph, START, END
 from langgraph.graph.message import add_messages
 from langgraph.prebuilt import ToolNode
+from langgraph.store.base import BaseStore
+
+from .persistence import (
+    get_checkpointer,
+    get_store,
+    MEMORY_NAMESPACE,
+)
 
 load_dotenv()
 logger = logging.getLogger(__name__)
@@ -25,6 +31,7 @@ class GraphState(TypedDict):
     idea: str
     final_output: str | None
     iteration_count: int  # Track iteration count to prevent RecursionError
+    memories: list[dict]  # Long-term memories retrieved from store
 
 
 class IdeaExpansionGraph:
@@ -73,6 +80,14 @@ class IdeaExpansionGraph:
 
         # Graph will be built after tools are loaded
         self.graph = None
+
+        # Initialize persistence components for short-term and long-term memory
+        self.checkpointer = get_checkpointer()
+        self.store = get_store()
+        if self.store:
+            logger.info("Long-term memory store initialized")
+        else:
+            logger.warning("Long-term memory store not available")
 
     def _load_config(self) -> dict:
         """Load agent and task configurations from YAML files"""
@@ -133,12 +148,13 @@ Expected Output: {task_config['expected_output']}"""
 
         return prompt
 
-    def _agent_node(self, state: GraphState) -> dict:
+    def _agent_node(self, state: GraphState, store: BaseStore) -> dict:
         """
         Agent node: Invokes the LLM to expand the idea
 
         Args:
             state: Current graph state
+            store: Long-term memory store (injected by LangGraph)
 
         Returns:
             Updated state with new messages and incremented iteration_count
@@ -147,20 +163,27 @@ Expected Output: {task_config['expected_output']}"""
         current_iteration = state.get("iteration_count", 0) + 1
         logger.info(f"Processing iteration {current_iteration}/{self.max_iter}")
 
-        # First call: create the initial prompt
+        # First call: create the initial prompt and read long-term memory
         if not state.get("messages"):
             idea = state["idea"]
+            memories = self._read_long_term_memory(state, store)
             prompt = self._create_evaluation_prompt(idea)
+            if memories:
+                memory_context = "\n\n# Previous Insights (Long-term Memory)\n"
+                for mem in memories:
+                    memory_context += f"- {mem.get('value', {}).get('expansion_summary', '')[:200]}...\n"
+                prompt = memory_context + "\n" + prompt
             messages = [HumanMessage(content=prompt)]
         else:
             # Subsequent calls: use existing messages
             messages = state["messages"]
+            memories = state.get("memories", [])
 
         # Invoke LLM with tools
         response = self.llm_with_tools.invoke(messages)
 
         # CRITICAL: Must return iteration_count to update state
-        return {"messages": [response], "iteration_count": current_iteration}
+        return {"messages": [response], "iteration_count": current_iteration, "memories": memories if 'memories' in dir() else []}
 
     def _should_continue(self, state: GraphState) -> Literal["tools", "format_output"]:
         """
@@ -198,12 +221,13 @@ Expected Output: {task_config['expected_output']}"""
         logger.info("No tool calls, proceeding to format output")
         return "format_output"
 
-    def _format_output_node(self, state: GraphState) -> dict:
+    def _format_output_node(self, state: GraphState, store: BaseStore) -> dict:
         """
-        Format output node: Extract the final expanded idea
+        Format output node: Extract the final expanded idea and write to long-term memory
 
         Args:
             state: Current graph state
+            store: Long-term memory store (injected by LangGraph)
 
         Returns:
             Updated state with final output
@@ -220,7 +244,13 @@ Expected Output: {task_config['expected_output']}"""
         content = last_message.content
 
         logger.info(f"Final output extracted: {len(content)} characters")
-        return {"final_output": content}
+        
+        # Write to long-term memory
+        updated_state = {"final_output": content}
+        full_state = {**state, **updated_state}
+        self._write_long_term_memory(full_state, store)
+        
+        return updated_state
 
     async def _load_mcp_tools(self):
         """Load MCP tools from the server"""
@@ -270,6 +300,41 @@ Expected Output: {task_config['expected_output']}"""
             logger.warning("No tools available, LLM will work without tools")
             self.llm_with_tools = self.llm
 
+    def _read_long_term_memory(self, state: GraphState, store: BaseStore) -> list[dict]:
+        """Read long-term memories from the store."""
+        if not store:
+            return []
+        try:
+            idea = state.get("idea", "")
+            results = store.search(MEMORY_NAMESPACE, query=idea, limit=5)
+            memories = [{"key": item.key, "value": item.value} for item in results]
+            if memories:
+                logger.info(f"Retrieved {len(memories)} long-term memories")
+            return memories
+        except Exception as e:
+            logger.warning(f"Error reading long-term memory: {e}")
+            return []
+
+    def _write_long_term_memory(self, state: GraphState, store: BaseStore) -> None:
+        """Write important information to long-term memory."""
+        if not store:
+            return
+        try:
+            idea = state.get("idea", "")
+            final_output = state.get("final_output", "")
+            if not final_output:
+                return
+            memory_key = f"idea:{idea[:50].replace(' ', '_').lower()}"
+            memory_value = {
+                "type": "idea_expansion",
+                "idea": idea[:200],
+                "expansion_summary": final_output[:500] if len(final_output) > 500 else final_output,
+            }
+            store.put(MEMORY_NAMESPACE, memory_key, memory_value)
+            logger.info(f"Stored idea expansion memory")
+        except Exception as e:
+            logger.warning(f"Error writing long-term memory: {e}")
+
     def _build_graph(self) -> StateGraph:
         """
         Build the LangGraph state graph
@@ -307,11 +372,15 @@ Expected Output: {task_config['expected_output']}"""
         # format_output goes to END
         graph_builder.add_edge("format_output", END)
 
-        # Compile with checkpointer for memory
-        checkpointer = InMemorySaver()
-        compiled_graph = graph_builder.compile(checkpointer=checkpointer)
+        # Compile with:
+        # - checkpointer: Short-term memory (thread-scoped state persistence)
+        # - store: Long-term memory (cross-thread shared memory with embeddings)
+        compiled_graph = graph_builder.compile(
+            checkpointer=self.checkpointer,
+            store=self.store,
+        )
 
-        logger.info("Graph compiled successfully")
+        logger.info("Graph built with short-term (checkpointer) and long-term (store) memory")
         return compiled_graph
 
     async def kickoff_async(self, inputs: dict) -> Any:
@@ -337,6 +406,7 @@ Expected Output: {task_config['expected_output']}"""
             "idea": idea,
             "final_output": None,
             "iteration_count": 0,  # Initialize to 0 (langgraph_iteration_limit_guide.md)
+            "memories": [],  # Long-term memories will be populated by agent node
         }
 
         # Invoke graph

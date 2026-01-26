@@ -12,6 +12,7 @@ from langchain_openai import ChatOpenAI
 from crewai_tools import MCPServerAdapter
 from dotenv import load_dotenv
 import os
+from pathlib import Path
 
 load_dotenv()
 
@@ -67,6 +68,9 @@ class EmailAutoResponderFlow:
         # Reload .env to get latest MCP_SERVER_URL (in case mcp_server updated it)
         load_dotenv(override=True)
 
+        project_root = Path(__file__).resolve().parents[2]
+        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+
         self.default_llm = ChatOpenAI(
             openai_api_base=os.environ.get(
                 "OPENAI_API_BASE", "https://api.openai.com/v1"
@@ -100,7 +104,7 @@ class EmailAutoResponderFlow:
             config=self.agents_config["email_filter_agent"],
             tools=self.mcp_adapter.tools,
             verbose=True,
-            memory=False,
+            memory=True,
             llm=self.default_llm,
         )
 
@@ -111,7 +115,7 @@ class EmailAutoResponderFlow:
             config=self.agents_config["email_responder_agent"],
             tools=self.mcp_adapter.tools,
             verbose=True,
-            memory=False,
+            memory=True,
             llm=self.default_llm,
         )
 
@@ -150,6 +154,7 @@ class EmailAutoResponderFlow:
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
+            memory=True,
             verbose=True,
         )
 

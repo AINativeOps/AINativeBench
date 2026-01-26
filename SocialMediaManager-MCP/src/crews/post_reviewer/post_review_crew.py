@@ -5,6 +5,7 @@ from pydantic import BaseModel
 from langchain_openai import ChatOpenAI
 from dotenv import load_dotenv
 import os
+from pathlib import Path
 from crewai_tools import MCPServerAdapter
 
 
@@ -24,6 +25,9 @@ class PostReviewCrew:
 
     def __init__(self, llm=None):
         load_dotenv()
+        project_root = Path(__file__).resolve().parents[3]
+        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+
         self.default_llm = ChatOpenAI(
             openai_api_base=os.environ.get(
                 "OPENAI_API_BASE", "https://api.openai.com/v1"
@@ -57,7 +61,7 @@ class PostReviewCrew:
             config=self.agents_config["x_post_verifier"],
             tools=filtered_tools,
             verbose=True,
-            memory=False,
+            memory=True,
             llm=self.default_llm,
         )
 
@@ -76,6 +80,7 @@ class PostReviewCrew:
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
+            memory=True,
             verbose=True,
         )
 

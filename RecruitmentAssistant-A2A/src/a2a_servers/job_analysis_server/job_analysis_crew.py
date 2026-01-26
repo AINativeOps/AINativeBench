@@ -15,6 +15,9 @@ class JobAnalysisCrew:
 
     def __init__(self, llm=None):
         """Initialize Job Analysis Crew"""
+        project_root = Path(__file__).resolve().parents[3]
+        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+
         self.default_llm = llm or ChatOpenAI(
             openai_api_base=os.environ.get(
                 "OPENAI_API_BASE", "https://api.openai.com/v1"
@@ -60,6 +63,7 @@ class JobAnalysisCrew:
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
+            memory=True,
             verbose=True,
         )
 

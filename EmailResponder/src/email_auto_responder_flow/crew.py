@@ -11,6 +11,7 @@ from pydantic import BaseModel, Field
 from langchain_openai import ChatOpenAI
 from dotenv import load_dotenv
 import os
+from pathlib import Path
 
 from email_auto_responder_flow.tools.email_tool import (
     fetch_new_emails,
@@ -65,6 +66,9 @@ class EmailAutoResponderFlow:
     tasks: List[Task]
 
     def __init__(self):
+        project_root = Path(__file__).resolve().parents[2]
+        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+
         self.default_llm = ChatOpenAI(openai_api_base=os.environ.get('OPENAI_API_BASE', 'https://api.openai.com/v1'), openai_api_key=os.environ.get('OPENAI_API_KEY'), temperature=os.environ.get('TEMPERATURE', 0.7), model_name=os.environ.get('MODEL_NAME', 'gpt-4'), top_p=os.environ.get('TOP_P', 0.3))
 
         print(f"🤖 Email Auto Responder initialized with LLM: gpt-4o-mini")
@@ -76,7 +80,7 @@ class EmailAutoResponderFlow:
             config=self.agents_config["email_filter_agent"],
             tools=[fetch_new_emails, get_gmail_thread],
             verbose=True,
-            memory=False,
+            memory=True,
             llm=self.default_llm,
         )
 
@@ -87,7 +91,7 @@ class EmailAutoResponderFlow:
             config=self.agents_config["email_responder_agent"],
             tools=[create_email_draft, get_gmail_thread],
             verbose=True,
-            memory=False,
+            memory=True,
             llm=self.default_llm,
         )
 
@@ -126,5 +130,6 @@ class EmailAutoResponderFlow:
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
+            memory=True,
             verbose=True,
         )

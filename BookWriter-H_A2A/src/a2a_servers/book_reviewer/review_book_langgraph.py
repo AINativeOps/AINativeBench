@@ -16,7 +16,14 @@ from langchain_openai import ChatOpenAI
 from langgraph.graph import StateGraph, START, END
 from langgraph.graph.message import add_messages
 from langgraph.prebuilt import ToolNode
-from langgraph.checkpoint.memory import MemorySaver
+from langgraph.store.base import BaseStore
+
+from .persistence import (
+    get_checkpointer,
+    get_store,
+    get_memory_namespace,
+    MEMORY_NAMESPACE,
+)
 
 # Add parent directories to path for imports
 sys.path.insert(0, str(Path(__file__).parent.parent.parent.parent))
@@ -32,6 +39,7 @@ class GraphState(TypedDict):
     book_data: dict[str, Any]
     final_review: str | None
     iteration_count: int  # Track loop iterations to prevent infinite loops
+    memories: list[dict]  # Long-term memories retrieved from store
 
 
 class ReviewBookGraph:
@@ -81,6 +89,14 @@ class ReviewBookGraph:
 
         # Graph will be built after tools are loaded
         self.graph = None
+
+        # Initialize persistence components for short-term and long-term memory
+        self.checkpointer = get_checkpointer()
+        self.store = get_store()
+        if self.store:
+            logger.info("Long-term memory store initialized")
+        else:
+            logger.warning("Long-term memory store not available")
 
     def _load_config(self) -> dict:
         """Load agent and task configuration from YAML files."""
@@ -151,6 +167,71 @@ class ReviewBookGraph:
         logger.info(
             f"Filtered to {len(self.mcp_tools)} tools: {[t.name for t in self.mcp_tools]}"
         )
+
+    def _read_long_term_memory(self, state: GraphState, store: BaseStore) -> list[dict]:
+        """Read long-term memories from the store.
+        
+        Args:
+            state: Current graph state
+            store: The memory store
+            
+        Returns:
+            List of memory items
+        """
+        if not store:
+            return []
+        
+        try:
+            # Search for relevant memories based on book topic/title
+            book_data = state.get("book_data", {})
+            query = f"{book_data.get('topic', '')} {book_data.get('title', '')}"
+            
+            # Search in the project-wide namespace
+            results = store.search(MEMORY_NAMESPACE, query=query, limit=5)
+            memories = [{"key": item.key, "value": item.value} for item in results]
+            
+            if memories:
+                logger.info(f"Retrieved {len(memories)} long-term memories")
+            return memories
+        except Exception as e:
+            logger.warning(f"Error reading long-term memory: {e}")
+            return []
+
+    def _write_long_term_memory(self, state: GraphState, store: BaseStore) -> None:
+        """Write important information to long-term memory.
+        
+        Extracts key insights from the review and stores them for future use.
+        
+        Args:
+            state: Current graph state containing the final review
+            store: The memory store
+        """
+        if not store:
+            return
+        
+        try:
+            book_data = state.get("book_data", {})
+            final_review = state.get("final_review", "")
+            
+            if not final_review:
+                return
+            
+            # Store review summary as a memory
+            title = book_data.get("title", "unknown")
+            memory_key = f"review:{title.replace(' ', '_').lower()}"
+            
+            memory_value = {
+                "type": "book_review",
+                "title": title,
+                "topic": book_data.get("topic", ""),
+                "review_summary": final_review[:500] if len(final_review) > 500 else final_review,
+                "chapter_count": book_data.get("chapter_count", 0),
+            }
+            
+            store.put(MEMORY_NAMESPACE, memory_key, memory_value)
+            logger.info(f"Stored review memory for: {title}")
+        except Exception as e:
+            logger.warning(f"Error writing long-term memory: {e}")
 
     def _create_review_prompt(self, book_data: dict) -> str:
         """Create the review prompt from configuration and book data.
@@ -226,11 +307,12 @@ Please execute the book review systematically following the protocol described a
 
         return prompt
 
-    def _agent_node(self, state: GraphState) -> dict:
+    def _agent_node(self, state: GraphState, store: BaseStore) -> dict:
         """Agent node: Calls LLM to execute the review or process tool results.
 
         Args:
             state: Current graph state
+            store: Long-term memory store (injected by LangGraph)
 
         Returns:
             Updated state with new messages
@@ -238,15 +320,29 @@ Please execute the book review systematically following the protocol described a
         # Increment iteration count
         current_iteration = state.get("iteration_count", 0) + 1
 
-        # First call: create the review prompt
+        # First call: create the review prompt and read long-term memory
         if not state.get("messages"):
             book_data = state["book_data"]
+            
+            # Read long-term memories
+            memories = self._read_long_term_memory(state, store)
+            
+            # Create prompt with memory context
             prompt = self._create_review_prompt(book_data)
+            
+            # Add memory context to prompt if available
+            if memories:
+                memory_context = "\n\n# Previous Review Insights (Long-term Memory)\n"
+                for mem in memories:
+                    memory_context += f"- {mem.get('key', '')}: {mem.get('value', {}).get('review_summary', '')[:200]}...\n"
+                prompt = memory_context + "\n" + prompt
+            
             messages = [HumanMessage(content=prompt)]
-            logger.info("Created initial review prompt")
+            logger.info(f"Created initial review prompt with {len(memories)} memories")
         else:
             # Subsequent calls: use existing messages
             messages = state["messages"]
+            memories = state.get("memories", [])
             logger.info(
                 f"Processing with {len(messages)} messages (iteration {current_iteration})"
             )
@@ -257,7 +353,7 @@ Please execute the book review systematically following the protocol described a
             f"LLM response received, has_tool_calls={hasattr(response, 'tool_calls') and bool(response.tool_calls)}"
         )
 
-        return {"messages": [response], "iteration_count": current_iteration}
+        return {"messages": [response], "iteration_count": current_iteration, "memories": memories if 'memories' in dir() else []}
 
     def _should_continue(self, state: GraphState) -> Literal["tools", "format_output"]:
         """Decide whether to call tools or format output.
@@ -291,11 +387,12 @@ Please execute the book review systematically following the protocol described a
         logger.info("No tool calls, going to format_output")
         return "format_output"
 
-    def _format_output_node(self, state: GraphState) -> dict:
-        """Format the final output from agent's response.
+    def _format_output_node(self, state: GraphState, store: BaseStore) -> dict:
+        """Format the final output from agent's response and write to long-term memory.
 
         Args:
             state: Current graph state
+            store: Long-term memory store (injected by LangGraph)
 
         Returns:
             Updated state with final review
@@ -313,13 +410,20 @@ Please execute the book review systematically following the protocol described a
 
         logger.info(f"Formatted review output ({len(review_content)} characters)")
 
-        return {"final_review": review_content}
+        # Create updated state with final review
+        updated_state = {"final_review": review_content}
+        
+        # Write to long-term memory
+        full_state = {**state, **updated_state}
+        self._write_long_term_memory(full_state, store)
+
+        return updated_state
 
     def _build_graph(self) -> StateGraph:
         """Build the LangGraph state machine.
 
         Returns:
-            Compiled StateGraph
+            Compiled StateGraph with short-term (checkpointer) and long-term (store) memory
         """
         graph_builder = StateGraph(GraphState)
 
@@ -350,11 +454,15 @@ Please execute the book review systematically following the protocol described a
 
         graph_builder.add_edge("format_output", END)
 
-        # Compile with checkpointer
-        checkpointer = MemorySaver()
-        graph = graph_builder.compile(checkpointer=checkpointer)
+        # Compile with:
+        # - checkpointer: Short-term memory (thread-scoped state persistence)
+        # - store: Long-term memory (cross-thread shared memory with embeddings)
+        graph = graph_builder.compile(
+            checkpointer=self.checkpointer,
+            store=self.store,
+        )
 
-        logger.info("Graph built successfully")
+        logger.info("Graph built with short-term (checkpointer) and long-term (store) memory")
         return graph
 
     async def kickoff_async(self, inputs: dict) -> Any:
@@ -380,6 +488,7 @@ Please execute the book review systematically following the protocol described a
             "book_data": inputs,
             "final_review": None,
             "iteration_count": 0,
+            "memories": [],  # Long-term memories will be populated by agent node
         }
 
         # Configure thread for checkpointing and recursion limit

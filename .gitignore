@@ -9,3 +9,8 @@ test_results/
 
 
 .DS_Store
+
+# Prompt files
+prompt_autogen.md
+prompt_crewai.md
+prompt_langGraph.md

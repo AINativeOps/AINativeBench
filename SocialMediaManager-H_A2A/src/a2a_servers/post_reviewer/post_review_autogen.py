@@ -14,12 +14,101 @@ from autogen_agentchat.messages import TextMessage
 from autogen_ext.models.openai import OpenAIChatCompletionClient
 from autogen_core.models import CreateResult
 from autogen_ext.models.openai._openai_client import ModelInfo
+from autogen_core.model_context import BufferedChatCompletionContext
+from autogen_ext.memory.chromadb import ChromaDBVectorMemory, PersistentChromaDBVectorMemoryConfig
 from autogen_ext.tools.mcp import mcp_server_tools, SseServerParams
 from dotenv import load_dotenv
 from pydantic import BaseModel, ValidationError
 
 logger = logging.getLogger(__name__)
 load_dotenv()
+
+
+# ============ Project Root & Long-term Memory Utilities ============
+
+def get_project_root(start: Path | None = None) -> Path:
+    """Locate project root by searching for marker files.
+    
+    Args:
+        start: Starting path for search (defaults to current file)
+        
+    Returns:
+        Path to project root directory
+    """
+    start = start or Path(__file__).resolve()
+    p = start if start.is_dir() else start.parent
+    markers = ("pyproject.toml", ".git", "requirements.txt")
+    for parent in [p, *p.parents]:
+        if any((parent / m).exists() for m in markers):
+            return parent
+    return p
+
+
+def get_chroma_persistence_path() -> Path:
+    """Get the ChromaDB persistence path under project root.
+    
+    Returns:
+        Path to .autogen/chroma directory (created if not exists)
+    """
+    root = get_project_root()
+    path = root / ".autogen" / "chroma"
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+# Module-level cache for long-term memory singleton
+_long_term_memory_instance: ChromaDBVectorMemory | None = None
+_long_term_memory_initialized: bool = False
+
+
+async def get_long_term_memory() -> ChromaDBVectorMemory:
+    """Get or create the shared long-term memory instance.
+    
+    This ensures all test cases share the same ChromaDB collection.
+    Memory is only cleared if AUTOGEN_MEMORY_CLEAR=1 environment variable is set.
+    
+    Returns:
+        ChromaDBVectorMemory instance (singleton)
+    """
+    global _long_term_memory_instance, _long_term_memory_initialized
+    
+    if _long_term_memory_instance is None:
+        persistence_path = str(get_chroma_persistence_path())
+        logger.info(f"Initializing long-term memory at: {persistence_path}")
+        
+        _long_term_memory_instance = ChromaDBVectorMemory(
+            config=PersistentChromaDBVectorMemoryConfig(
+                collection_name="project_long_term_memory",
+                persistence_path=persistence_path,
+                k=5,
+                score_threshold=0.4,
+            )
+        )
+        
+        # Only clear memory if explicitly requested via environment variable
+        if os.getenv("AUTOGEN_MEMORY_CLEAR", "0") == "1":
+            logger.info("AUTOGEN_MEMORY_CLEAR=1 detected, clearing long-term memory")
+            await _long_term_memory_instance.clear()
+        
+        _long_term_memory_initialized = True
+        logger.info("Long-term memory initialized successfully")
+    
+    return _long_term_memory_instance
+
+
+async def close_long_term_memory() -> None:
+    """Close the long-term memory instance and release resources."""
+    global _long_term_memory_instance, _long_term_memory_initialized
+    
+    if _long_term_memory_instance is not None:
+        try:
+            await _long_term_memory_instance.close()
+            logger.info("Long-term memory closed successfully")
+        except Exception as e:
+            logger.warning(f"Error closing long-term memory: {e}")
+        finally:
+            _long_term_memory_instance = None
+            _long_term_memory_initialized = False
 
 
 class ToolCallFormatFixerClient:
@@ -222,6 +311,7 @@ class PostReviewAutogen:
 
         # Agent instance (lazy initialization)
         self._verifier_agent = None
+        self._long_term_memory = None
         
         # Get max_iter from config (used for tool call monitoring)
         agent_config = self.agents_config["x_post_verifier"]
@@ -246,7 +336,12 @@ Base your decision on tool results, not assumptions."""
         # Load validation tools asynchronously
         tools = await self._create_validation_tools()
 
+        # Get long-term memory (shared singleton)
+        if self._long_term_memory is None:
+            self._long_term_memory = await get_long_term_memory()
+
         # Create AssistantAgent with max_tool_iterations (AutoGen native parameter)
+        # + short-term and long-term memory
         agent = AssistantAgent(
             name="x_post_verifier",
             model_client=self.model_client,
@@ -254,9 +349,11 @@ Base your decision on tool results, not assumptions."""
             system_message=system_message,
             description=agent_config["role"],
             max_tool_iterations=self.max_iter,  # AutoGen native iteration limit!
+            model_context=BufferedChatCompletionContext(buffer_size=30),  # Short-term memory
+            memory=[self._long_term_memory],  # Long-term memory
         )
 
-        logger.info(f"Created verifier agent with {len(tools)} tools and max_tool_iterations={self.max_iter}")
+        logger.info(f"Created verifier agent with {len(tools)} tools, max_tool_iterations={self.max_iter}, short-term buffer=30, long-term memory enabled")
         return agent
 
     async def _create_validation_tools(self) -> List:
@@ -467,3 +564,6 @@ Base your decision on tool results, not assumptions."""
                 logger.info("AutoGen model client closed")
         except Exception as e:
             logger.warning(f"Error during cleanup: {e}")
+        
+        # Close long-term memory (module-level singleton)
+        await close_long_term_memory()

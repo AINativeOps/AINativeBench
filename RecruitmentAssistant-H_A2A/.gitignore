@@ -7,5 +7,7 @@ docs/
 
 test_results/
 
+# LangGraph memory databases (short-term and long-term)
+.langgraph/
 
 .DS_Store

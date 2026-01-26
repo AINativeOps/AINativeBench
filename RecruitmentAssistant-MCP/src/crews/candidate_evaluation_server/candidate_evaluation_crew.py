@@ -2,6 +2,7 @@ import os
 from crewai import Agent, Crew, Process, Task
 from crewai.project import CrewBase, agent, crew, task
 from langchain_openai import ChatOpenAI
+from pathlib import Path
 from crewai_tools import MCPServerAdapter
 
 
@@ -14,6 +15,9 @@ class CandidateEvaluationCrew:
 
     def __init__(self, llm=None):
         """Initialize Candidate Evaluation Crew"""
+        project_root = Path(__file__).resolve().parents[3]
+        os.environ["CREWAI_STORAGE_DIR"] = str(project_root)
+
         self.default_llm = llm or ChatOpenAI(
             openai_api_base=os.environ.get(
                 "OPENAI_API_BASE", "https://api.openai.com/v1"
@@ -62,6 +66,7 @@ class CandidateEvaluationCrew:
             agents=self.agents,
             tasks=self.tasks,
             process=Process.sequential,
+            memory=True,
             verbose=True,
         )
 

@@ -11,8 +11,14 @@ from langchain_openai import ChatOpenAI
 from langgraph.graph import StateGraph, START, END
 from langgraph.graph.message import add_messages
 from langgraph.prebuilt import ToolNode
-from langgraph.checkpoint.memory import MemorySaver
+from langgraph.store.base import BaseStore
 from langchain_mcp_adapters.client import MultiServerMCPClient
+
+from .persistence import (
+    get_checkpointer,
+    get_store,
+    MEMORY_NAMESPACE,
+)
 from starlette.middleware.base import BaseHTTPMiddleware
 from opentelemetry import context as otel_context
 from opentelemetry.propagate import extract
@@ -29,6 +35,7 @@ class GraphState(TypedDict):
     topic: str
     analysis_result: dict[str, Any] | None
     iteration_count: int  # Track loop iterations to prevent infinite loops
+    memories: list[dict]  # Long-term memories retrieved from store
 
 
 class TopicAnalyzerGraph:
@@ -67,6 +74,14 @@ class TopicAnalyzerGraph:
         self.mcp_tools = []
         self.llm_with_tools = None
         self.graph = None
+
+        # Initialize persistence components for short-term and long-term memory
+        self.checkpointer = get_checkpointer()
+        self.store = get_store()
+        if self.store:
+            logger.info("Long-term memory store initialized")
+        else:
+            logger.warning("Long-term memory store not available")
         logger.info("TopicAnalyzerGraph initialized")
 
     def _load_config(self) -> dict:
@@ -119,6 +134,42 @@ class TopicAnalyzerGraph:
             f"Filtered to {len(self.mcp_tools)} tools: {[t.name for t in self.mcp_tools]}"
         )
 
+    def _read_long_term_memory(self, state: GraphState, store: BaseStore) -> list[dict]:
+        """Read long-term memories from the store."""
+        if not store:
+            return []
+        try:
+            topic = state.get("topic", "")
+            results = store.search(MEMORY_NAMESPACE, query=topic, limit=5)
+            memories = [{"key": item.key, "value": item.value} for item in results]
+            if memories:
+                logger.info(f"Retrieved {len(memories)} long-term memories")
+            return memories
+        except Exception as e:
+            logger.warning(f"Error reading long-term memory: {e}")
+            return []
+
+    def _write_long_term_memory(self, state: GraphState, store: BaseStore) -> None:
+        """Write important information to long-term memory."""
+        if not store:
+            return
+        try:
+            topic = state.get("topic", "")
+            analysis_result = state.get("analysis_result", {})
+            if not analysis_result:
+                return
+            memory_key = f"topic:{topic[:50].replace(' ', '_').lower()}"
+            memory_value = {
+                "type": "topic_analysis",
+                "topic": topic[:200],
+                "insights_summary": analysis_result.get("insights", "")[:500],
+                "complexity": analysis_result.get("complexity", ""),
+            }
+            store.put(MEMORY_NAMESPACE, memory_key, memory_value)
+            logger.info(f"Stored topic analysis memory")
+        except Exception as e:
+            logger.warning(f"Error writing long-term memory: {e}")
+
     def _create_analysis_prompt(self, topic: str) -> str:
         """Create the analysis prompt from configuration and topic"""
         agent_role = self.config["agent"].get("role", "").strip()
@@ -129,23 +180,30 @@ class TopicAnalyzerGraph:
         prompt = f"You are a {agent_role}.\n\n{agent_backstory}\n\nYour goal: {agent_goal}\n\nTask:\n{formatted_task}\n\nBegin your analysis of the topic: {topic}"
         return prompt
 
-    def _agent_node(self, state: GraphState) -> dict:
+    def _agent_node(self, state: GraphState, store: BaseStore) -> dict:
         """Agent node: Invokes the LLM to analyze the topic"""
         # Increment iteration count
         current_iteration = state.get("iteration_count", 0) + 1
         
         if not state.get("messages"):
             topic = state["topic"]
+            memories = self._read_long_term_memory(state, store)
             prompt = self._create_analysis_prompt(topic)
+            if memories:
+                memory_context = "\n\n# Previous Analysis Insights (Long-term Memory)\n"
+                for mem in memories:
+                    memory_context += f"- {mem.get('value', {}).get('insights_summary', '')[:200]}...\n"
+                prompt = memory_context + "\n" + prompt
             messages = [HumanMessage(content=prompt)]
-            logger.info("Created initial analysis prompt")
+            logger.info(f"Created initial analysis prompt with {len(memories)} memories")
         else:
             messages = state["messages"]
+            memories = state.get("memories", [])
             logger.info(
                 f"Processing with {len(messages)} messages (iteration {current_iteration})"
             )
         response = self.llm_with_tools.invoke(messages)
-        return {"messages": [response], "iteration_count": current_iteration}
+        return {"messages": [response], "iteration_count": current_iteration, "memories": memories if 'memories' in dir() else []}
 
     def _should_continue(self, state: GraphState) -> Literal["tools", "format_output"]:
         """Determine whether to call tools or format output"""
@@ -170,8 +228,8 @@ class TopicAnalyzerGraph:
         logger.info("No tool calls, proceeding to format output")
         return "format_output"
 
-    def _format_output_node(self, state: GraphState) -> dict:
-        """Format the final output from the agent's analysis"""
+    def _format_output_node(self, state: GraphState, store: BaseStore) -> dict:
+        """Format the final output from the agent's analysis and write to long-term memory"""
         messages = state.get("messages", [])
         topic = state["topic"]
         ai_messages = [m for m in messages if isinstance(m, AIMessage)]
@@ -193,7 +251,13 @@ class TopicAnalyzerGraph:
         logger.info(
             f"Analysis completed with {len(keywords)} keywords, complexity: {complexity}"
         )
-        return {"analysis_result": result}
+        
+        # Write to long-term memory
+        updated_state = {"analysis_result": result}
+        full_state = {**state, **updated_state}
+        self._write_long_term_memory(full_state, store)
+        
+        return updated_state
 
     def _extract_keywords_from_analysis(self, insights: str) -> list[str]:
         """Extract potential keywords from the analysis text"""
@@ -235,10 +299,15 @@ class TopicAnalyzerGraph:
         else:
             graph_builder.add_edge("agent", "format_output")
         graph_builder.add_edge("format_output", END)
-        checkpointer = MemorySaver()
         
-        compiled_graph = graph_builder.compile(checkpointer=checkpointer)
-        logger.info(f"Graph built successfully with max_iter={self.max_iter} (for recursion_limit)")
+        # Compile with:
+        # - checkpointer: Short-term memory (thread-scoped state persistence)
+        # - store: Long-term memory (cross-thread shared memory with embeddings)
+        compiled_graph = graph_builder.compile(
+            checkpointer=self.checkpointer,
+            store=self.store,
+        )
+        logger.info("Graph built with short-term (checkpointer) and long-term (store) memory")
         return compiled_graph
 
     async def kickoff_async(self, inputs: dict) -> Any:
@@ -261,6 +330,7 @@ class TopicAnalyzerGraph:
             "topic": topic,
             "analysis_result": None,
             "iteration_count": 0,
+            "memories": [],  # Long-term memories will be populated by agent node
         }
         # Note: recursion_limit is kept as a safety net (2x max_iter)
         # Primary control is via iteration_count in _should_continue

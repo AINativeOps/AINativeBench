@@ -11,6 +11,7 @@ dependencies = [
     "crewai[tools]>=0.130.0,<1.0.0",
     # LangGraph dependencies (for idea_expansion)
     "langgraph>=0.2.0",
+    "langgraph-checkpoint-sqlite>=1.0.0",  # SqliteSaver for short-term memory
     "langchain>=0.3.0",
     "langchain-core>=0.3.0",
     "langchain-mcp-adapters>=0.1.0",
@@ -18,7 +19,7 @@ dependencies = [
     "langchain-openai>=0.2.0",
     # AutoGen dependencies (for template_selection)
     "autogen-agentchat>=0.4.0",
-    "autogen-ext[openai]>=0.4.0",
+    "autogen-ext[openai,chromadb]>=0.4.0",
     # Common dependencies
     "flask>=3.1.1",
     "httpx>=0.27.0",

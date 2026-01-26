@@ -17,8 +17,14 @@ from langchain_mcp_adapters.client import MultiServerMCPClient
 from langgraph.graph import StateGraph, START, END
 from langgraph.graph.message import add_messages
 from langgraph.prebuilt import ToolNode
-from langgraph.checkpoint.memory import InMemorySaver
+from langgraph.store.base import BaseStore
 from langchain_core.messages import HumanMessage, AIMessage, AnyMessage
+
+from .persistence import (
+    get_checkpointer,
+    get_store,
+    MEMORY_NAMESPACE,
+)
 import yaml
 
 load_dotenv()
@@ -32,6 +38,7 @@ class GraphState(TypedDict):
     job_data: dict[str, Any]
     final_result: str | None
     iteration_count: int  # Track loop iterations to prevent infinite loops
+    memories: list[dict]  # Long-term memories retrieved from store
 
 
 class JobAnalysisGraph:
@@ -82,6 +89,14 @@ class JobAnalysisGraph:
 
         # Graph instance
         self.graph = None
+
+        # Initialize persistence components for short-term and long-term memory
+        self.checkpointer = get_checkpointer()
+        self.store = get_store()
+        if self.store:
+            logger.info("Long-term memory store initialized")
+        else:
+            logger.warning("Long-term memory store not available")
 
     def _load_config(self):
         """Load agent and task configurations from YAML files"""
@@ -144,6 +159,44 @@ class JobAnalysisGraph:
             f"Filtered to {len(self.mcp_tools)} tools: {[t.name for t in self.mcp_tools]}"
         )
 
+    def _read_long_term_memory(self, state: GraphState, store: BaseStore) -> list[dict]:
+        """Read long-term memories from the store."""
+        if not store:
+            return []
+        try:
+            job_data = state.get("job_data", {})
+            query = f"{job_data.get('job_title', '')} {job_data.get('company_name', '')}"
+            results = store.search(MEMORY_NAMESPACE, query=query, limit=5)
+            memories = [{"key": item.key, "value": item.value} for item in results]
+            if memories:
+                logger.info(f"Retrieved {len(memories)} long-term memories")
+            return memories
+        except Exception as e:
+            logger.warning(f"Error reading long-term memory: {e}")
+            return []
+
+    def _write_long_term_memory(self, state: GraphState, store: BaseStore) -> None:
+        """Write important information to long-term memory."""
+        if not store:
+            return
+        try:
+            job_data = state.get("job_data", {})
+            final_result = state.get("final_result", "")
+            if not final_result:
+                return
+            job_title = job_data.get("job_title", "unknown")
+            memory_key = f"job:{job_title.replace(' ', '_').lower()}"
+            memory_value = {
+                "type": "job_analysis",
+                "job_title": job_title,
+                "company": job_data.get("company_name", ""),
+                "analysis_summary": final_result[:500] if len(final_result) > 500 else final_result,
+            }
+            store.put(MEMORY_NAMESPACE, memory_key, memory_value)
+            logger.info(f"Stored job analysis memory for: {job_title}")
+        except Exception as e:
+            logger.warning(f"Error writing long-term memory: {e}")
+
     def _create_analysis_prompt(self, job_data: dict) -> str:
         """Create evaluation prompt from YAML config and job data
 
@@ -197,11 +250,12 @@ Please conduct the analysis now using the unified_web_search tool for market res
 
         return prompt
 
-    def _agent_node(self, state: GraphState) -> dict:
+    def _agent_node(self, state: GraphState, store: BaseStore) -> dict:
         """Agent node: Invoke LLM for job analysis
 
         Args:
             state: Current graph state
+            store: Long-term memory store (injected by LangGraph)
 
         Returns:
             Updated state with new messages
@@ -209,15 +263,22 @@ Please conduct the analysis now using the unified_web_search tool for market res
         # Increment iteration count
         current_iteration = state.get("iteration_count", 0) + 1
 
-        # First call: create initial prompt
+        # First call: create initial prompt and read long-term memory
         if not state.get("messages"):
             job_data = state["job_data"]
+            memories = self._read_long_term_memory(state, store)
             prompt = self._create_analysis_prompt(job_data)
+            if memories:
+                memory_context = "\n\n# Previous Analysis Insights (Long-term Memory)\n"
+                for mem in memories:
+                    memory_context += f"- {mem.get('value', {}).get('analysis_summary', '')[:200]}...\n"
+                prompt = memory_context + "\n" + prompt
             messages = [HumanMessage(content=prompt)]
-            logger.info("Created initial analysis prompt")
+            logger.info(f"Created initial analysis prompt with {len(memories)} memories")
         else:
             # Subsequent calls: use message history
             messages = state["messages"]
+            memories = state.get("memories", [])
             logger.info(
                 f"Processing with {len(messages)} messages (iteration {current_iteration})"
             )
@@ -225,7 +286,7 @@ Please conduct the analysis now using the unified_web_search tool for market res
         # Invoke LLM with tools
         response = self.llm_with_tools.invoke(messages)
 
-        return {"messages": [response], "iteration_count": current_iteration}
+        return {"messages": [response], "iteration_count": current_iteration, "memories": memories if 'memories' in dir() else []}
 
     def _should_continue(self, state: GraphState) -> Literal["tools", "format_output"]:
         """Determine whether to call tools or format output
@@ -259,11 +320,12 @@ Please conduct the analysis now using the unified_web_search tool for market res
         logger.debug("No tool calls, proceeding to format output")
         return "format_output"
 
-    def _format_output_node(self, state: GraphState) -> dict:
-        """Format the final output from agent response
+    def _format_output_node(self, state: GraphState, store: BaseStore) -> dict:
+        """Format the final output from agent response and write to long-term memory
 
         Args:
             state: Current graph state
+            store: Long-term memory store (injected by LangGraph)
 
         Returns:
             Updated state with final result
@@ -280,7 +342,12 @@ Please conduct the analysis now using the unified_web_search tool for market res
 
         logger.info("Job analysis completed successfully")
 
-        return {"final_result": result}
+        # Write to long-term memory
+        updated_state = {"final_result": result}
+        full_state = {**state, **updated_state}
+        self._write_long_term_memory(full_state, store)
+
+        return updated_state
 
     def _build_graph(self) -> StateGraph:
         """Build the LangGraph state graph
@@ -314,9 +381,13 @@ Please conduct the analysis now using the unified_web_search tool for market res
 
         graph_builder.add_edge("format_output", END)
 
-        # Compile graph with checkpointer
-        checkpointer = InMemorySaver()
-        return graph_builder.compile(checkpointer=checkpointer)
+        # Compile with:
+        # - checkpointer: Short-term memory (thread-scoped state persistence)
+        # - store: Long-term memory (cross-thread shared memory with embeddings)
+        return graph_builder.compile(
+            checkpointer=self.checkpointer,
+            store=self.store,
+        )
 
     async def kickoff_async(self, inputs: dict) -> "JobAnalysisResult":
         """Execute job analysis asynchronously
@@ -342,6 +413,7 @@ Please conduct the analysis now using the unified_web_search tool for market res
             "job_data": inputs,
             "final_result": None,
             "iteration_count": 0,
+            "memories": [],  # Long-term memories will be populated by agent node
         }
 
         # Execute graph with recursion_limit (mapped from max_iter)
