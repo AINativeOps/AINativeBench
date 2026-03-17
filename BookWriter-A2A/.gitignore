@@ -11,3 +11,5 @@ test_results/
 .crewai/
 
 .DS_Store
+
+.env
