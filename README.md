@@ -42,6 +42,19 @@ Each benchmark lives in its own folder and is **self-contained** (its own `pypro
 | **GameBuilder** | Generate runnable Python games from structured requirements; includes code validation/fixing loop | `GameBuilder/`, `GameBuilder-MCP/` |
 | **EmailResponder** | Gmail email triage + response drafting (requires Gmail OAuth credentials) | `EmailResponder/`, `EmailResponder-MCP/` |
 
+Test case counts by series (across all variants):
+
+| Series | Test Cases |
+|---|---|
+| **BookWriter** | 60 |
+| **EmailResponder** | 100 |
+| **GameBuilder** | 25 |
+| **LandingPageGenerator** | 60 |
+| **MarkdownValidator** | 60 |
+| **RecruitmentAssistant** | 60 |
+| **SQLAssistant** | 60 |
+| **SocialMediaManager** | 60 |
+
 Notes:
 
 - Each folder contains a dedicated README with task-specific details.
