@@ -1,0 +1,40 @@
+# Version control
+.git
+.gitignore
+
+# Python artifacts
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+.venv
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Runtime outputs (will be mounted as volumes)
+test_results/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker files (no need to copy into image)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Docs (not needed at runtime)
+docs/
+zzz*/
+
+# Prompt files
+prompt_autogen.md
+prompt_crewai.md
+prompt_langGraph.md
+
+# Large lock files are kept (needed for uv sync --frozen)

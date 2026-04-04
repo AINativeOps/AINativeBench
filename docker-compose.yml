@@ -1,0 +1,37 @@
+# =============================================================================
+# AINativeBench - Docker Compose
+# =============================================================================
+# Usage:
+#   # Run a specific benchmark:
+#   PROJECT=SQLAssistant-MCP docker compose run --rm bench
+#
+#   # Run with custom command:
+#   PROJECT=SQLAssistant-A2A docker compose run --rm bench uv run python test.py --log
+#
+#   # Run scoring:
+#   PROJECT=SQLAssistant-MCP docker compose run --rm bench uv run python scoring.py
+# =============================================================================
+
+services:
+  bench:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      - PROJECT=${PROJECT:-}
+    entrypoint: ["/app/entrypoint.sh"]
+    command: ["${PROJECT:-SQLAssistant-MCP}"]
+    volumes:
+      # Persist test results and logs to host
+      - ./test_results:/app/test_results
+      - ./logs:/app/logs
+      # Uncomment below for EmailResponder (Gmail OAuth credentials)
+      # - ./credentials.json:/app/credentials.json:ro
+      # - ./token.json:/app/token.json:ro
+    # Network mode: host simplifies A2A inter-process communication
+    # (MCP server + A2A servers + orchestrator all on localhost ports)
+    network_mode: host
+    stdin_open: true
+    tty: true
