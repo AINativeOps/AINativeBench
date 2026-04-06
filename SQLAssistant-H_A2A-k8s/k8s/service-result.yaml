@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: result-interpreter-service
+  namespace: sql-assistant
+  labels:
+    app: result-interpreter
+spec:
+  ports:
+  - port: 11003
+    targetPort: 11003
+    name: http
+  selector:
+    app: result-interpreter
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

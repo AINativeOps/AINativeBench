@@ -1,4 +1,4 @@
-[project]
+zh[project]
 name = "sql-assistant-crew"
 version = "0.1.0"
 description = "Multi-agent SQL Assistant powered by CrewAI for natural language to SQL conversion"

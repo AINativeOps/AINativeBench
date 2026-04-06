@@ -1,0 +1,52 @@
+# Multi-stage Dockerfile for Result Interpreter Service (AutoGen)
+FROM python:3.11-slim AS builder
+
+WORKDIR /app
+
+# Install build dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install uv for faster dependency installation
+RUN pip install --no-cache-dir uv
+
+# Copy dependency files and source code
+COPY pyproject.toml ./
+COPY src/ ./src/
+
+# Install dependencies using uv
+RUN uv pip install --system --no-cache -e .
+
+# Final stage
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install runtime dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy installed packages from builder
+COPY --from=builder /usr/local/lib/python3.11/site-packages /usr/local/lib/python3.11/site-packages
+COPY --from=builder /usr/local/bin /usr/local/bin
+
+# Copy source code
+COPY pyproject.toml ./
+COPY src/ ./src/
+
+# Set environment variables
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV XDG_DATA_HOME=/tmp/xdg-data
+
+# Expose port
+EXPOSE 11003
+
+# Health check via TCP socket because the A2A app does not expose /health
+HEALTHCHECK --interval=30s --timeout=10s --start-period=10s --retries=3 \
+    CMD python -c "import socket; s = socket.create_connection(('127.0.0.1', 11003), 5); s.close()"
+
+# Run the result interpreter server
+CMD ["a2a_result_interpreter"]

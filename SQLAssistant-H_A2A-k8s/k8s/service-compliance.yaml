@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: compliance-checker-service
+  namespace: sql-assistant
+  labels:
+    app: compliance-checker
+spec:
+  ports:
+  - port: 11002
+    targetPort: 11002
+    name: http
+  selector:
+    app: compliance-checker
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

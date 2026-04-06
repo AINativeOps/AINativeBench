@@ -1,0 +1,43 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sql-assistant-config
+  namespace: sql-assistant
+data:
+  # Database Type
+  DB_TYPE: "mysql"
+
+  # MySQL Configuration
+  MYSQL_HOST: "mysql-service"
+  MYSQL_PORT: "3306"
+  MYSQL_DATABASE: "sql_assistant"
+  MYSQL_USER: "sql_user"
+
+  # OpenAI Configuration
+  OPENAI_API_BASE: "https://api.chatanywhere.tech/v1"
+  # Per-agent model selection
+  SQL_GENERATOR_MODEL: "gpt-4o-mini"
+  SQL_REVIEWER_MODEL: "gpt-4o-mini"
+  COMPLIANCE_CHECKER_MODEL: "gpt-4o-mini"
+  RESULT_INTERPRETER_MODEL: "gpt-4o-mini"
+  TEMPERATURE: "0.85"
+  TOP_P: "0.90"
+
+  # Langfuse Configuration
+  # For local Langfuse deployment: use host IP or host.docker.internal
+  LANGFUSE_BASE_URL: "http://192.168.0.205:3000"
+
+  # A2A Server URLs (internal service names)
+  SQL_GENERATION_A2A_URL: "http://sql-generation-service:11001"
+  COMPLIANCE_CHECKER_A2A_URL: "http://compliance-checker-service:11002"
+  RESULT_INTERPRETER_A2A_URL: "http://result-interpreter-service:11003"
+
+  # Retry Configuration
+  MAX_CREW_RETRIES: "2"
+
+  # MCP Server URL
+  MCP_SERVER_URL: "http://mcp-server-service:8123/sse"
+
+  # Writable runtime directories for CrewAI / AutoGen caches
+  XDG_DATA_HOME: "/tmp/xdg-data"
+  HOME: "/tmp"

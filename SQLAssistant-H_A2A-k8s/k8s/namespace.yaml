@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: sql-assistant
+  labels:
+    name: sql-assistant
+    app: sql-assistant
