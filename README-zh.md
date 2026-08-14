@@ -167,6 +167,42 @@ Agentic AI 系统的分布式特性（多 Agent 服务 + MCP 工具 + A2A 通信
 
 每条 Trace 的完整数据通过 `langfuse_trace.json` 保存到本地，支持离线分析和二次计算。K8s 环境中同时通过 OTLP 上报到 Langfuse Server，提供实时可视化。
 
+### 运行 Trace 示例
+
+以下为 8 个项目实际运行产生的 Langfuse Trace 截图，展示全链路 Span 层级、框架自动插桩与每次 LLM 调用的 token/成本统计。
+
+**BookWriter** — `outline`(49.8s) → `chapter_writer_server_execution` → Crew kickoff → `Specialized Chapter Research Agent`(33.7s，调 `bocha_websearch_tool` + `extract_keywords`) → `Professional Chapter Content Writer`(25.1s，5145+2256 tokens)。展示 Chapter Writer 内部"先调研后写作"的双 Agent 模式。
+
+![BookWriter Trace](./assets/bookwriter-trace.png)
+
+**EmailResponder** — `email_auto_responder`(13.6s) → `crew_execution` → `Senior Email Analysis and Classification Specialist`(调 `fetch_new_emails`) → `create_email_draft` → `Expert Professional Email Response Composer`。展示 MCP 拉取邮件 → 分析 → 起草 → 润色的完整链路。
+
+![EmailResponder Trace](./assets/emailresponder-trace.png)
+
+**GameBuilder** — `game_builder_generation`(1m10s) → `Senior Software Engineer`(14.1s) → `Software Quality Control Engineer`(29.8s，调 `validate_python_code`) → `Chief Software Quality Control Engineer`(26.6s)。展示生成 → 校验 → 总工复核的闭环。
+
+![GameBuilder Trace](./assets/gamebuilder-trace.png)
+
+**LandingPageGenerator** — `expand_ideas`(14.1s，LangGraph agent + `langgraph_store_put/sqlite`) → `select_template`(1.9s，AutoGen `senior_react_engineer`) → `create_content`(26.3s，CrewAI `Landing Page Content Generator`)。展示 LangGraph → AutoGen → CrewAI 三框架混合的 Span 层级。
+
+![LandingPage Trace](./assets/landingpage-trace.png)
+
+**MarkdownValidator** — `markdown_validation`(8.7s，$0.05745) → `crew_execution` → `Requirements Manager`(调 `markdown_validation_tool`)。展示单 Agent + MCP 工具的简洁链路与成本归因。
+
+![MarkdownValidator Trace](./assets/markdownvalidator-trace.png)
+
+**RecruitmentAssistant** — `Recruitment`(45.7s) → `execute` → `job_analysis`(34.3s，LangGraph agent + `ChatOpenAI` + `unified_web_search` + `_should_continue` 路由)。展示 LangGraph 带条件路由与 web 搜索工具的 Agent 执行。
+
+![Recruitment Trace](./assets/recruitment-trace.png)
+
+**SocialMediaManager** — `SocialMedia`(32.1s) → `execute` → `topic_analysis`(22.1s，LangGraph agent + `keyword_extractor` + `topic_complexity_analyzer` + `_should_continue`)。展示 LangGraph 话题分析的自定义工具与路由。
+
+![SocialMedia Trace](./assets/socialmedia-trace.png)
+
+**SQLAssistant** — `test_case_001`(1m21s) → `generate_sql`(12.5s，Crew `Expert SQL Query Generator` + `get_database_schema`/`get_table_sample`/`get_column_stats` + `Senior SQL Code Reviewer`) → `check_compliance`(19.9s) → **business retry 1/2**(`generate_sql` / `check_compliance` 重试)。清晰展示双层重试机制在同一 Trace 内的记录。
+
+![SQLAssistant Trace](./assets/sqlassistant-trace.png)
+
 ## 技术指标体系
 
 本 Benchmark 建立多维技术指标体系，覆盖端到端效能、资源效率与成本、协议开销三个维度。

@@ -167,6 +167,42 @@ Each test case produces one complete Langfuse Trace, with Span hierarchy coverin
 
 Each Trace is persisted locally via `langfuse_trace.json` for offline analysis and recomputation. In K8s, traces are also reported to the Langfuse server via OTLP for real-time visualization.
 
+### Runtime Trace Examples
+
+The following are Langfuse Trace screenshots from actual runs of the 8 projects, showing the full-chain Span hierarchy, framework auto-instrumentation, and per-LLM-call token/cost statistics.
+
+**BookWriter** — `outline` (49.8s) → `chapter_writer_server_execution` → Crew kickoff → `Specialized Chapter Research Agent` (33.7s, calls `bocha_websearch_tool` + `extract_keywords`) → `Professional Chapter Content Writer` (25.1s, 5145+2256 tokens). Shows the research-then-write two-agent pattern inside Chapter Writer.
+
+![BookWriter Trace](./assets/bookwriter-trace.png)
+
+**EmailResponder** — `email_auto_responder` (13.6s) → `crew_execution` → `Senior Email Analysis and Classification Specialist` (calls `fetch_new_emails`) → `create_email_draft` → `Expert Professional Email Response Composer`. Shows the MCP fetch → analyze → draft → compose pipeline.
+
+![EmailResponder Trace](./assets/emailresponder-trace.png)
+
+**GameBuilder** — `game_builder_generation` (1m10s) → `Senior Software Engineer` (14.1s) → `Software Quality Control Engineer` (29.8s, calls `validate_python_code`) → `Chief Software Quality Control Engineer` (26.6s). Shows the generate → validate → chief-review loop.
+
+![GameBuilder Trace](./assets/gamebuilder-trace.png)
+
+**LandingPageGenerator** — `expand_ideas` (14.1s, LangGraph agent + `langgraph_store_put/sqlite`) → `select_template` (1.9s, AutoGen `senior_react_engineer`) → `create_content` (26.3s, CrewAI `Landing Page Content Generator`). Shows the LangGraph → AutoGen → CrewAI mixed-framework Span hierarchy.
+
+![LandingPage Trace](./assets/landingpage-trace.png)
+
+**MarkdownValidator** — `markdown_validation` (8.7s, $0.05745) → `crew_execution` → `Requirements Manager` (calls `markdown_validation_tool`). Shows the single-agent + MCP-tool chain with cost attribution.
+
+![MarkdownValidator Trace](./assets/markdownvalidator-trace.png)
+
+**RecruitmentAssistant** — `Recruitment` (45.7s) → `execute` → `job_analysis` (34.3s, LangGraph agent + `ChatOpenAI` + `unified_web_search` + `_should_continue` routing). Shows a LangGraph agent with conditional routing and web-search tools.
+
+![Recruitment Trace](./assets/recruitment-trace.png)
+
+**SocialMediaManager** — `SocialMedia` (32.1s) → `execute` → `topic_analysis` (22.1s, LangGraph agent + `keyword_extractor` + `topic_complexity_analyzer` + `_should_continue`). Shows LangGraph topic analysis with custom tools and routing.
+
+![SocialMedia Trace](./assets/socialmedia-trace.png)
+
+**SQLAssistant** — `test_case_001` (1m21s) → `generate_sql` (12.5s, Crew `Expert SQL Query Generator` + `get_database_schema`/`get_table_sample`/`get_column_stats` + `Senior SQL Code Reviewer`) → `check_compliance` (19.9s) → **business retry 1/2** (`generate_sql` / `check_compliance` retries). Clearly shows the two-layer retry mechanism recorded within a single Trace.
+
+![SQLAssistant Trace](./assets/sqlassistant-trace.png)
+
 ## Metrics
 
 This benchmark establishes a multi-dimensional metrics system covering end-to-end efficiency, resource efficiency & cost, and protocol overhead.
