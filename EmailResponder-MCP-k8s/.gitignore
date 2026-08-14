@@ -1,0 +1,14 @@
+.venv
+__pycache__/
+logs/
+.vscode/
+zzz*/
+docs/
+
+test_results/
+
+# CrewAI memory storage
+.crewai/
+
+.DS_Store
+k8s/secret.yaml

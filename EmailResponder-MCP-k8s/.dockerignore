@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+*.pyo
+.venv
+.env
+.git
+.claude
+logs
+test_results
+*.sqlite
+*.db
+README.md
+README-zh.md
+k8s/

@@ -1,4 +1,0 @@
-{
-    "game_name": "Centipede",
-    "description": "A shooter game where a centipede moves down from the top in a zigzag pattern through a field of mushrooms. Player controls a shooter at the bottom. Move with arrow keys and shoot with spacebar. When a centipede segment is hit, it splits into two independent centipedes. Shooting a mushroom takes 4 hits to destroy it. Spiders and fleas occasionally appear as additional enemies. Player has 3 lives. Clear all centipede segments to advance to next level with faster movement."
-}

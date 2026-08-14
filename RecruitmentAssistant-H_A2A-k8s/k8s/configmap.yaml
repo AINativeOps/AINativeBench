@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: recruitment-config
+  namespace: recruitment
+data:
+  CANDIDATE_EVALUATION_A2A_URL: "http://candidate-evaluation-service:11001"
+  HOME: "/tmp"
+  INTERVIEW_COMMUNICATION_A2A_URL: "http://interview-communication-service:11002"
+  JOB_ANALYSIS_A2A_URL: "http://job-analysis-service:11003"
+  LANGFUSE_BASE_URL: "http://<langfuse-host>:3000"
+  MCP_SERVER_URL: "http://mcp-server-service:8123/sse"
+  MODEL_NAME: "openai/deepseek-chat"
+  OPENAI_API_BASE: "https://api.deepseek.com"
+  OPENAI_MODEL: "deepseek-chat"
+  TEMPERATURE: "0.85"
+  TOP_P: "0.90"
+  XDG_DATA_HOME: "/tmp/xdg-data"

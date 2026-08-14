@@ -1,0 +1,27 @@
+# Shared base image for SQL Assistant - all dependencies installed once
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN pip install --no-cache-dir uv
+
+COPY pyproject.toml uv.lock ./
+RUN uv export --frozen --no-dev --no-emit-project --format requirements-txt | uv pip install --system -r /dev/stdin
+COPY src/ ./src/
+COPY scripts/ ./scripts/
+COPY test_cases/ ./test_cases/
+COPY scoring.py ./
+RUN uv pip install --system --no-cache --no-deps -e .
+RUN pip install --no-cache-dir "openai>=1.55,<1.80"
+
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONPATH=/app/src
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV XDG_DATA_HOME=/tmp/xdg-data
+COPY patch_autogen.py /tmp/patch_autogen.py
+RUN python3 /tmp/patch_autogen.py
+

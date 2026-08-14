@@ -1,4 +1,0 @@
-{
-    "game_name": "Frogger",
-    "description": "Guide a frog from the bottom to the top of the screen. The bottom half has roads with cars moving horizontally at different speeds. The top half has a river with moving logs and turtles. Use arrow keys to move the frog one step at a time. Frog must avoid cars and jump on logs/turtles to cross the river. Reach one of the 5 safe spots at the top to score points. Fill all 5 spots to win the level. If hit by a car, fall in water, or run out of time (60 seconds), lose a life. 3 lives total."
-}

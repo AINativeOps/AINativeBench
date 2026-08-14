@@ -16,20 +16,30 @@ import yaml
 from dotenv import load_dotenv
 from autogen_agentchat.agents import AssistantAgent
 from autogen_agentchat.messages import TextMessage
-from autogen_ext.models.openai import OpenAIChatCompletionClient
-from autogen_ext.models.openai._openai_client import ModelInfo
 from autogen_ext.tools.mcp import SseServerParams, mcp_server_tools
+from ..shared.deepseek_model_client import DeepSeekModelClient
 from pydantic import ValidationError
 
 from shared import QueryInterpretation
-from shared.langfuse_compat import (
-    get_current_otel_trace_context,
-    init_langfuse_client,
-    start_langfuse_span,
-)
+from langfuse import Langfuse
 
 logger = logging.getLogger(__name__)
 load_dotenv()
+def _get_otel_trace_context():
+    """Extract OpenTelemetry trace context for Langfuse."""
+    try:
+        from opentelemetry import trace
+        span = trace.get_current_span()
+        ctx = span.get_span_context()
+        if not ctx or not ctx.is_valid:
+            return None
+        return {
+            "trace_id": format(ctx.trace_id, "032x"),
+            "parent_span_id": format(ctx.span_id, "016x"),
+        }
+    except Exception:
+        return None
+
 
 
 class ToolCallFormatFixerClient:
@@ -47,12 +57,8 @@ class ToolCallFormatFixerClient:
 
     async def _wrapped_create(self, *args, **kwargs):
         """Wrap OpenAI create() to add tracing and format fixes"""
-        trace_context = get_current_otel_trace_context()
-        with start_langfuse_span(
-            self._langfuse_client,
-            "result_interpreter_llm_call",
-            trace_context=trace_context,
-        ):
+        trace_context = _get_otel_trace_context()
+        with self._langfuse_client.start_as_current_observation(as_type="span", name="result_interpreter_llm_call", trace_context=trace_context):
             # Keep one explicit Langfuse parent span here and let OpenLit attach
             # its OpenAI generation spans beneath the active context.
             response = await self._original_create(*args, **kwargs)
@@ -144,7 +150,11 @@ class ResultInterpreterAutogen:
     def __init__(self):
         """Initialize the Result Interpreter with AutoGen agents."""
         logger.info("Initializing ResultInterpreterAutogen")
-        self.langfuse_client = init_langfuse_client()
+        self.langfuse_client = Langfuse(
+            secret_key=os.environ.get("LANGFUSE_SECRET_KEY"),
+            public_key=os.environ.get("LANGFUSE_PUBLIC_KEY"),
+            host=os.environ.get("LANGFUSE_HOST", "http://localhost:3000"),
+        )
 
         # Load configuration files
         config_dir = Path(__file__).parent / "config"
@@ -157,29 +167,22 @@ class ResultInterpreterAutogen:
         if "/" in self.model_name:
             self.model_name = self.model_name.split("/", 1)[1]
 
-        # Provide model_info unconditionally (simplest solution for compatibility)
-        model_info = ModelInfo(
-            vision=False,
-            function_calling=True,
-            json_output=True,
-            structured_output=False,
-            family="unknown",
-        )
-
-        # Initialize OpenAI client with processed model name and model_info
-        base_client = OpenAIChatCompletionClient(
+        # Initialize DeepSeek model client with raw AsyncOpenAI SDK
+        # (bypasses autogen_ext OpenAIChatCompletionClient which has
+        #  APIConnectionError issues with DeepSeek API)
+        self.model_client = DeepSeekModelClient(
             model=self.model_name,
             api_key=os.environ.get("OPENAI_API_KEY"),
             base_url=os.environ.get("OPENAI_API_BASE"),
             temperature=0.1,
-            model_info=model_info,
-        )
-
-        # Wrap with ToolCallFormatFixerClient for tracing and format fixing
-        self.model_client = ToolCallFormatFixerClient(
-            base_client,
-            self.model_name,
-            langfuse_client=self.langfuse_client,
+            model_info={
+                "vision": False,
+                "function_calling": True,
+                "json_output": False,
+                "structured_output": False,
+                "family": "unknown",
+                "multiple_system_messages": False,
+            },
         )
 
         # MCP server configuration
@@ -219,6 +222,7 @@ Backstory: {agent_config['backstory']}
             system_message=system_message,
             description=agent_config["role"],
             max_tool_iterations=max_tool_iterations,  # AutoGen native parameter (default=1)
+            memory=None,  # Explicitly disable memory to prevent ChromaDBVectorMemory injection of extra system messages
         )
 
         return agent
@@ -300,11 +304,7 @@ Please analyze the results and provide your interpretation in the following JSON
 """
 
         logger.info("Executing interpretation task with AutoGen")
-        with start_langfuse_span(
-            self.langfuse_client,
-            "result_interpreter_agent_run",
-            trace_context=get_current_otel_trace_context(),
-        ):
+        with self.langfuse_client.start_as_current_observation(as_type="span", name="result_interpreter_agent_run", trace_context=_get_otel_trace_context()):
             result = await self._interpreter_agent.run(task=task_description)
 
         # Extract interpretation from agent response

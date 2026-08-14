@@ -1,4 +1,0 @@
-{
-    "game_name": "Bubble Shooter",
-    "description": "A puzzle game with colored bubbles arranged at the top of the screen. Player controls a shooter at the bottom that aims and shoots bubbles. Click or use arrow keys to aim, spacebar to shoot. When a shot bubble connects with 2 or more bubbles of the same color, they pop and disappear. Bubbles not connected to the top fall down. Clear all bubbles to win. New rows of bubbles slowly descend. If bubbles reach the bottom, game over. Display score and level."
-}

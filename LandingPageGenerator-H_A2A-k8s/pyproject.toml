@@ -1,0 +1,61 @@
+[project]
+name = "landing_page_generator"
+version = "0.1.0"
+description = "AI-powered landing page generator using CrewAI multi-agent system"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "a2a-sdk>=0.2.0",
+    # CrewAI dependencies (for content_creation)
+    "crewai-tools[mcp]>=0.47.1",
+    "crewai[tools]>=0.130.0,<1.0.0",
+    # LangGraph dependencies (for idea_expansion)
+    "langgraph>=0.2.0",
+    "langgraph-checkpoint-sqlite>=1.0.0",  # SqliteSaver for short-term memory
+    "aiosqlite>=0.19.0,<0.22.0",  # Required for AsyncSqliteSaver; v0.22+ has breaking changes
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-mcp-adapters>=0.1.0",
+    "langchain-community>=0.3.25",
+    "langchain-openai>=0.2.0",
+    # AutoGen dependencies (for template_selection)
+    "autogen-agentchat>=0.4.0",
+    "autogen-ext[openai,chromadb]>=0.4.0",
+    # Common dependencies
+    "flask>=3.1.1",
+    "httpx>=0.27.0",
+    "langfuse>=2.0.0",
+    "mcp>=1.14.0",
+    # Observability instrumentation for all frameworks
+    "openinference-instrumentation-crewai",
+    "openinference-instrumentation-langchain",
+    "openinference-instrumentation-litellm",
+    "openlit>=1.33.23",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "streamlit>=1.45.1",
+    "selenium>=4.15.0",
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "uvicorn>=0.30.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+landing_page_generator = "landing_page_generator.main:run"
+run_crew = "landing_page_generator.main:run"
+mcp_server = "tools.mcp_server:main"
+idea_expansion_server = "a2a_servers.idea_expansion.__main__:main"
+template_selection_server = "a2a_servers.template_selection.__main__:main"
+content_creation_server = "a2a_servers.content_creation.__main__:main"
+orchestrator = "orchestrator.orchestrator:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.crewai]
+type = "crew"

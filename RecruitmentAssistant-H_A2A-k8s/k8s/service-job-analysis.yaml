@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: job-analysis-service
+  namespace: recruitment
+  labels:
+    app: job-analysis
+spec:
+  ports:
+  - port: 11003
+    targetPort: 11003
+    name: http
+  selector:
+    app: job-analysis
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

@@ -1,0 +1,4 @@
+{
+  "issues": [],
+  "summary": "Error during validation: BadPluginError encountered while scanning '/<workspace-path>/Selected/markdown_validator/test_cases/45_blockquotes_lists_emphasis.md':\n(17,4): Plugin id 'MD007' had a critical failure during the 'next_token' action."
+}

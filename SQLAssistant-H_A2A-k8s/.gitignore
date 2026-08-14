@@ -11,3 +11,4 @@ test_results/
 .DS_Store
 
 k8s/secret.yaml
+k8s/secret.yaml

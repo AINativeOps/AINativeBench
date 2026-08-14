@@ -1,4 +1,0 @@
-{
-  "topic": "Web Development, Image Optimization, Video Optimization",
-  "description": "Optimized images and videos in Nuxt with Cloudinary  - Hey there! I recently published a new version of Cloudinary module for Nuxt and that is also why I decided to write an article about the recent changes. You may think that the module only comes with an optimized image component but the reality is that it comes with several cool features out of the b... + tags: nuxt, performance, javascript, vue"
-}

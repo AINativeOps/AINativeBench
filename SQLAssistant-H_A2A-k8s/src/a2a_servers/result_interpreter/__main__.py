@@ -5,9 +5,12 @@ This module initializes and starts the A2A HTTP server that wraps
 the Result Interpreter Crew, making it accessible via JSONRPC protocol.
 """
 
+import argparse
 import os
 import uvicorn
-from a2a.server.apps import A2AStarletteApplication
+from shared import otel_filter  # noqa: F401 - suppress noisy dequeue_event spans
+
+from a2a.server.apps.jsonrpc.starlette_app import A2AStarletteApplication
 from a2a.server.request_handlers import DefaultRequestHandler
 from a2a.server.tasks import InMemoryTaskStore
 from a2a.types import AgentCard, AgentCapabilities, AgentSkill
@@ -16,11 +19,10 @@ from opentelemetry import context as otel_context
 from opentelemetry.propagate import extract
 
 from .agent_executor import ResultInterpreterExecutor
-from shared.langfuse_compat import (
-    LANGFUSE_PARENT_OBSERVATION_HEADER,
-    reset_upstream_parent_observation_id,
-    set_upstream_parent_observation_id,
-)
+from contextvars import ContextVar
+_UPSTREAM_PARENT_OBS_ID: ContextVar = ContextVar("langfuse_upstream_parent_obs_id", default=None)
+def _set_upstream_parent_obs_id(val): return _UPSTREAM_PARENT_OBS_ID.set(val)
+def _reset_upstream_parent_obs_id(tok): _UPSTREAM_PARENT_OBS_ID.reset(tok)
 
 
 def get_server_config():
@@ -38,15 +40,15 @@ class OpenTelemetryMiddleware(BaseHTTPMiddleware):
         carrier = dict(request.headers)
         extracted_context = extract(carrier)
         parent_observation_id = request.headers.get(
-            LANGFUSE_PARENT_OBSERVATION_HEADER
+            "x-langfuse-parent-observation-id"
         )
         token = otel_context.attach(extracted_context)
-        parent_token = set_upstream_parent_observation_id(parent_observation_id)
+        parent_token = _set_upstream_parent_obs_id(parent_observation_id)
         try:
             response = await call_next(request)
             return response
         finally:
-            reset_upstream_parent_observation_id(parent_token)
+            _UPSTREAM_PARENT_OBS_ID.set(None)
             otel_context.detach(token)
 
 
@@ -56,7 +58,16 @@ def main():
 
     Server runs on http://0.0.0.0:11003/ (configurable via A2A_HOST and A2A_PORT)
     """
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--host", type=str, default=None, help="Host to bind to")
+    parser.add_argument("--port", type=int, default=None, help="Port to listen on")
+    args = parser.parse_args()
+
     host, port = get_server_config()
+    if args.host:
+        host = args.host
+    if args.port:
+        port = args.port
 
     # 1. Define agent capabilities
     capabilities = AgentCapabilities(

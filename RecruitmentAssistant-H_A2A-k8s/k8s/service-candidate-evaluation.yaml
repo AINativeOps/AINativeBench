@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: candidate-evaluation-service
+  namespace: recruitment
+  labels:
+    app: candidate-evaluation
+spec:
+  ports:
+  - port: 11001
+    targetPort: 11001
+    name: http
+  selector:
+    app: candidate-evaluation
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

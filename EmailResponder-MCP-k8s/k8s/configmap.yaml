@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: email-responder-config
+  namespace: email-responder
+data:
+  OPENAI_API_BASE: "https://api.deepseek.com/v1"
+  OPENAI_MODEL: "deepseek-chat"
+  MODEL_NAME: "openai/deepseek-chat"
+  TEMPERATURE: "0.85"
+  LANGFUSE_BASE_URL: "http://<langfuse-host>:3000"
+  XDG_DATA_HOME: "/tmp/xdg-data"
+  HOME: "/tmp"

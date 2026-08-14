@@ -1,4 +1,0 @@
-{
-    "game_name": "Galaga",
-    "description": "A space shooter where player controls a spaceship at the bottom. Move left and right with arrow keys, shoot with spacebar. Enemy spaceships appear at the top in formation, then dive down in patterns while shooting at the player. Destroy all enemies to advance to the next wave. Each enemy destroyed awards points. Player has 3 lives. If hit by enemy fire or collision, lose a life. Display score and current wave number."
-}

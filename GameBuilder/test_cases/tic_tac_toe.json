@@ -1,4 +1,0 @@
-{
-    "game_name": "Tic-Tac-Toe",
-    "description": "A two-player game on a 3x3 grid. Players take turns clicking squares to place their symbol (X or O). First player to get 3 of their symbols in a row (horizontal, vertical, or diagonal) wins. If all 9 squares are filled with no winner, it's a draw. Display current player's turn. After game ends, show winner or draw message and a 'Play Again' button. Keep track of wins for X, O, and draws."
-}

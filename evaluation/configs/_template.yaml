@@ -1,0 +1,46 @@
+# 轨迹评分配置模板
+# 复制此文件为 <project_key>.yaml，填入项目实际的 Agent 和 Tool 名称
+#
+# 规则：
+#   1. 只定义 AGENT 和 TOOL 步骤，LLM 节点自动跳过
+#   2. name_pattern 支持部分匹配（子串匹配，大小写不敏感）
+#   3. 顺序 = Ground Truth 期望的执行顺序
+#   4. focused_tools = 必须被调用的关键工具
+
+task_name: "your_project_name"
+
+matching:
+  name_match:
+    case_sensitive: false
+    whitespace_normalize: true
+    partial_match: true       # pattern 是实际名称的子串即可
+  parent_constraint:
+    enabled: false            # 通常不需要父节点约束
+
+ground_truth:
+  steps:
+    # ── Stage 1 ──
+    - type: "AGENT"
+      name_pattern: "Agent Name Pattern Here"
+
+    - type: "TOOL"
+      name_pattern: "Tool Name Pattern Here"
+
+    # ── Stage 2 ──
+    - type: "AGENT"
+      name_pattern: "Another Agent"
+
+    - type: "TOOL"
+      name_pattern: "Another Tool"
+
+focused_tools:
+  - name: "Tool Name Pattern Here"
+  - name: "Another Tool"
+
+weights:
+  in_order: 0.30      # 顺序覆盖
+  precision: 0.20     # 精确率
+  recall: 0.20        # 召回率
+  any_order: 0.10     # 无序覆盖
+  exact: 0.10         # 完全匹配
+  single_tool: 0.10   # 关键工具覆盖

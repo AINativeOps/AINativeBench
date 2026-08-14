@@ -1,4 +1,0 @@
-{
-    "game_name": "Flappy Bird",
-    "description": "A side-scrolling game where a bird continuously moves right and falls due to gravity. Player taps spacebar to make the bird flap and fly upward. Pipes with gaps appear from the right side at random heights. Player must navigate the bird through the gaps. Each successful pass through pipes adds 1 point. If the bird hits a pipe or the ground, game over. Display current score and high score."
-}

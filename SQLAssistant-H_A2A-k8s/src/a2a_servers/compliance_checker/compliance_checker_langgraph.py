@@ -59,11 +59,13 @@ class ComplianceCheckerGraph:
         model_name = os.environ.get("COMPLIANCE_CHECKER_MODEL", "gpt-4o-mini")
         if "/" in model_name:
             model_name = model_name.split("/", 1)[1]
-        
-        # Setup LLM
+
+        # Setup LLM (uses litellm for openai/ or deepseek/ prefixes, direct otherwise)
         self.llm = llm if llm else ChatOpenAI(
             model=model_name,
             temperature=0.0,
+            openai_api_base=os.environ.get("OPENAI_API_BASE", "https://api.openai.com/v1"),
+            openai_api_key=os.environ.get("OPENAI_API_KEY"),
         )
         
         # Setup MCP
@@ -308,15 +310,29 @@ Please perform your compliance check and provide your report."""
         Returns:
             ComplianceReport object
         """
-        structured_llm = self.llm.with_structured_output(ComplianceReport)
-        
-        structured_prompt = HumanMessage(
-            content="Please provide your compliance report in the required format. "
-            "Include a clear VERDICT (PASS or FAIL) and specific findings."
+        # Use a fresh LLM instance without any tool bindings to avoid
+        # the LLM calling tools instead of populating the structured output schema.
+        from langchain_openai import ChatOpenAI
+        clean_llm = ChatOpenAI(
+            model=self.llm.model_name,
+            temperature=0.0,
+            openai_api_base=self.llm.openai_api_base,
+            openai_api_key=self.llm.openai_api_key,
         )
-        
-        updated_messages = messages + [structured_prompt]
-        result = structured_llm.invoke(updated_messages)
+        structured_llm = clean_llm.with_structured_output(ComplianceReport)
+
+        # Extract reasoning text from conversation, skipping tool-call messages
+        reasoning_text = ""
+        for m in messages:
+            if isinstance(m, AIMessage) and m.content and not getattr(m, 'tool_calls', None):
+                reasoning_text = m.content[-3000:]
+
+        prompt = (
+            f"Compliance check results:\n{reasoning_text}\n\n"
+            f"SQL: {reviewed_sqlquery[:500]}\n\n"
+            "Provide a structured compliance report with a clear VERDICT (PASS or FAIL)."
+        )
+        result = structured_llm.invoke(prompt)
         
         logger.info("Generated structured compliance report")
         return result

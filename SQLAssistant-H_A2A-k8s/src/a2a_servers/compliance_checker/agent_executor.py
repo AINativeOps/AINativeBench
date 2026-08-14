@@ -31,13 +31,22 @@ from openinference.instrumentation.langchain import LangChainInstrumentor
 from openinference.instrumentation.litellm import LiteLLMInstrumentor
 
 from .agent import ComplianceCheckerAgent
-from shared.langfuse_compat import (
-    get_current_otel_trace_context,
-    init_langfuse_client,
-    start_langfuse_span,
-)
+from langfuse import Langfuse
+from shared.trace_io import record_span_io
 
 logger = logging.getLogger(__name__)
+
+def _get_otel_trace_context():
+    """Extract OpenTelemetry trace context for Langfuse."""
+    try:
+        from opentelemetry import trace
+        span = trace.get_current_span()
+        ctx = span.get_span_context()
+        if not ctx or not ctx.is_valid:
+            return None
+        return {"trace_id": format(ctx.trace_id, "032x"), "parent_span_id": format(ctx.span_id, "016x")}
+    except Exception:
+        return None
 
 # ═══════════════════════════════════════════════════════════════
 # Module-level initialization: Langfuse + LangChain Instrumentation
@@ -45,7 +54,11 @@ logger = logging.getLogger(__name__)
 
 try:
     # Step 1: Initialize Langfuse client
-    langfuse = init_langfuse_client()
+    langfuse = Langfuse(
+        secret_key=os.environ.get("LANGFUSE_SECRET_KEY"),
+        public_key=os.environ.get("LANGFUSE_PUBLIC_KEY"),
+        host=os.environ.get("LANGFUSE_HOST", "http://localhost:3000"),
+    )
     
     # Step 2: Enable LangChain instrumentation (includes LangGraph)
     # ⚠️ LangGraph Key: Use LangChainInstrumentor
@@ -109,11 +122,7 @@ class ComplianceCheckerExecutor(AgentExecutor):
         # Step 3: Invoke the Compliance Checker agent with tracing
         try:
             if langfuse:
-                with start_langfuse_span(
-                    langfuse,
-                    "compliance_checker_server_execution",
-                    trace_context=get_current_otel_trace_context(),
-                ) as span:
+                with langfuse.start_as_current_observation(as_type="span", name="compliance", trace_context=_get_otel_trace_context()) as span:
                     span.update(
                         metadata={
                             "task_id": context.task_id,
@@ -128,6 +137,7 @@ class ComplianceCheckerExecutor(AgentExecutor):
                             "completed": True
                         }
                     )
+                    record_span_io(span, input_data=request_data, output_data=result)
                     logger.info(f"[Langfuse] Compliance check traced")
             else:
                 result = await self.agent.invoke(request_data, context.context_id)

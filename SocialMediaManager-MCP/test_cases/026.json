@@ -1,4 +1,0 @@
-{
-  "topic": "IoT Development, Zigbee Integration",
-  "description": "zigbee-herdsman-converters - Collection of device converters to be used with zigbee-herdsman - zigbee-herdsman-converters Collection of device converters to be used with zigbee-herdsman. Breaking changes 15.0.0 OTA isUpdateAvailable now returns an object instead of a boolean  OTA updateToLatest now returns a number  instead of a void Contributing See Zigbee2MQTT how to support new devices . Submitting a pull request If you'd like to submit + topics:"
-}

@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: idea-expansion-service
+  namespace: landing-page
+  labels:
+    app: idea-expansion
+spec:
+  ports:
+  - port: 11002
+    targetPort: 11002
+    name: http
+  selector:
+    app: idea-expansion
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

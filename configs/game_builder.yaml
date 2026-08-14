@@ -1,0 +1,32 @@
+# 轨迹评分配置 — Game Builder
+task_name: "game_builder"
+matching:
+  name_match:
+    case_sensitive: false
+    whitespace_normalize: true
+    partial_match: true
+  parent_constraint:
+    enabled: false
+ground_truth:
+  steps:
+    - type: "AGENT"
+      name_pattern: "Senior Software Engineer"
+    - type: "TOOL"
+      name_pattern: "Python Code Validator"
+    - type: "AGENT"
+      name_pattern: "Software Quality Control"
+    - type: "TOOL"
+      name_pattern: "Python Code Validator"
+    - type: "AGENT"
+      name_pattern: "Chief Software Quality"
+    - type: "TOOL"
+      name_pattern: "Python Code Validator"
+focused_tools:
+  - name: "Python Code Validator"
+weights:
+  in_order: 0.30
+  precision: 0.20
+  recall: 0.20
+  any_order: 0.10
+  exact: 0.10
+  single_tool: 0.10

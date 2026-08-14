@@ -1,4 +1,0 @@
-{
-  "topic": "Machine Learning Examples, PyTorch Usage",
-  "description": "examples - A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc. - PyTorch Examples  pytorch/examples is a repository showcasing examples of using PyTorch . The goal is to have curated, short, few/no dependencies high quality examples that are substantially different from each other that can be emulated in your existing work. For tutorials:  For changes to pytorch.org:  For a general model hub:  + topics: "
-}

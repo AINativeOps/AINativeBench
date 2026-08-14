@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: outline-generator-service
+  namespace: book-writer
+  labels:
+    app: outline-generator
+spec:
+  ports:
+  - port: 11001
+    targetPort: 11001
+    name: http
+  selector:
+    app: outline-generator
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

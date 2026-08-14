@@ -1,8 +1,0 @@
-{
-  "id": "email_086_12b7f26a",
-  "threadId": "thread_12b7f26a8896",
-  "sender": "info@group.org",
-  "subject": "Discussion on ALSA Support and Dependencies in Freshrpms Packages",
-  "date": "2024-10-08 23:02:00",
-  "snippet": "Matthias addresses concerns about ALSA support in mplayer, ogle, and xine, asking if adding a 250k alsa-lib dependency would be an issue for freshrpms.net users."
-}

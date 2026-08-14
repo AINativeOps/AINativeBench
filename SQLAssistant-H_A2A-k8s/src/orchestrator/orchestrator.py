@@ -21,7 +21,9 @@ import argparse
 import datetime
 import time
 import re
-import httpx
+import urllib.request
+import urllib.error
+from concurrent.futures import ThreadPoolExecutor
 from uuid import uuid4
 
 # Add src directory to Python path if not already there
@@ -36,20 +38,14 @@ from openinference.instrumentation.crewai import CrewAIInstrumentor
 from openinference.instrumentation.litellm import LiteLLMInstrumentor
 from opentelemetry.propagate import inject
 
-from shared.langfuse_compat import (
-    get_current_trace_id,
-    get_current_observation_id,
-    get_trace_by_id,
-    init_langfuse_client,
-    start_langfuse_span,
-    LANGFUSE_PARENT_OBSERVATION_HEADER,
-)
+from langfuse import Langfuse
 from tools.db_helper import (
     get_db_schema,
     run_query,
     clean_sql_query,
     set_database_path,
 )
+from shared.trace_io import record_span_io
 
 # Import scoring system
 try:
@@ -63,8 +59,11 @@ load_dotenv()
 
 # Initialize Langfuse client and instrumentation
 try:
-    langfuse = init_langfuse_client()
-    # Enable auto-instrumentation for CrewAI and LiteLLM
+    langfuse = Langfuse(
+        secret_key=os.environ.get("LANGFUSE_SECRET_KEY"),
+        public_key=os.environ.get("LANGFUSE_PUBLIC_KEY"),
+        host=os.environ.get("LANGFUSE_HOST", "http://localhost:3000"),
+    )
     CrewAIInstrumentor().instrument(skip_dep_check=True)
     LiteLLMInstrumentor().instrument()
     print("[Langfuse] Orchestrator client initialized with instrumentation")
@@ -81,6 +80,17 @@ RESULT_INTERPRETER_URL = os.getenv(
     "RESULT_INTERPRETER_A2A_URL", "http://localhost:10003"
 )
 
+# Dedicated thread pool for HTTP calls (avoids asyncio + httpx event loop issues)
+_http_executor = ThreadPoolExecutor(max_workers=4)
+
+
+def _http_post(url: str, data: bytes, headers: dict, timeout: float = 300) -> dict:
+    """Synchronous HTTP POST using urllib (runs in thread pool)."""
+    req = urllib.request.Request(url, data=data, headers=headers, method='POST')
+    resp = urllib.request.urlopen(req, timeout=timeout)
+    body = resp.read()
+    return json.loads(body)
+
 
 def _is_compliance_passed(compliance_report: str) -> bool:
     """Accept PASS verdicts from plain text or markdown-styled reports."""
@@ -94,121 +104,55 @@ def _is_compliance_passed(compliance_report: str) -> bool:
 
 
 async def call_a2a_server(
-    server_url: str, data: dict, server_name: str = "unknown", timeout: float = None
+    server_url: str, data: dict, server_name: str = "unknown", timeout: float = 300
 ) -> dict:
-    """
-    Call an A2A server with JSONRPC 2.0 protocol.
-    Creates an independent span for HTTP call to improve observability.
+    request = {
+        "jsonrpc": "2.0",
+        "id": str(uuid4()),
+        "method": "message/send",
+        "params": {
+            "message": {
+                "role": "user",
+                "messageId": str(uuid4()),
+                "parts": [{"kind": "text", "text": json.dumps(data)}],
+            }
+        },
+    }
 
-    Args:
-        server_url: URL of the A2A server
-        data: Input data to send (will be JSON-encoded)
-        server_name: Name of the server for span naming
-        timeout: Request timeout in seconds
-
-    Returns:
-        dict: Parsed response data from the server
-
-    Raises:
-        Exception: If request fails or returns error
-    """
-
-    # Internal function to execute the actual HTTP call
-    async def _execute_call():
-        # Construct JSONRPC 2.0 request
-        request = {
-            "jsonrpc": "2.0",
-            "id": str(uuid4()),
-            "method": "message/send",
-            "params": {
-                "message": {
-                    "role": "user",
-                    "messageId": str(uuid4()),
-                    "parts": [{"kind": "text", "text": json.dumps(data)}],
-                }
-            },
-        }
-
-        # Send HTTP POST request with trace context
-        async with httpx.AsyncClient(timeout=timeout) as client:
-            # Prepare headers and inject trace context
-            headers = {"Content-Type": "application/json"}
-            if langfuse:
-                inject(headers)  # Add traceparent header for W3C Trace Context
-                current_observation_id = get_current_observation_id(langfuse)
-                if current_observation_id:
-                    headers[LANGFUSE_PARENT_OBSERVATION_HEADER] = (
-                        current_observation_id
-                    )
-                if "traceparent" in headers:
-                    print(
-                        f"[Trace] Propagating trace context to {server_name}: {headers['traceparent'][:50]}..."
-                    )
-                else:
-                    print(
-                        f"[Trace] Warning: No traceparent header generated for {server_name}"
-                    )
-
-            response = await client.post(server_url, json=request, headers=headers)
-
-            if response.status_code != 200:
-                raise Exception(f"HTTP error {response.status_code}: {response.text}")
-
-            result = response.json()
-
-            # Check for JSONRPC error
-            if "error" in result:
-                raise Exception(f"JSONRPC error: {result['error']}")
-
-            # Extract result from response
-            if "result" not in result:
-                raise Exception(f"Invalid response format: {result}")
-
-            result_data = result["result"]
-
-            # Extract artifacts
-            if "artifacts" in result_data and len(result_data["artifacts"]) > 0:
-                artifact = result_data["artifacts"][0]
-                if "parts" in artifact and len(artifact["parts"]) > 0:
-                    text = artifact["parts"][0].get("text", "")
-                    return json.loads(text), response.status_code
-
-            return {}, response.status_code
-
-    # Wrap HTTP call with independent span for observability
+    headers = {"Content-Type": "application/json"}
     if langfuse:
-        span_name = f"a2a_call_{server_name.lower().replace(' ', '_')}"
-        with start_langfuse_span(langfuse, span_name) as span:
-            try:
-                # Record call metadata
-                span.update(
-                    metadata={
-                        "server_name": server_name,
-                        "url": server_url,
-                        "payload_keys": list(data.keys()),
-                    }
-                )
+        try:
+            inject(headers)
+            current_observation_id = langfuse.get_current_observation_id() if hasattr(langfuse, "get_current_observation_id") else None
+            if current_observation_id:
+                headers["x-langfuse-parent-observation-id"] = current_observation_id
+        except Exception:
+            pass
 
-                # Execute HTTP call
-                result, status_code = await _execute_call()
+    body = json.dumps(request).encode('utf-8')
 
-                # Record response status
-                span.update(metadata={"http_status": status_code})
+    try:
+        result = await asyncio.get_running_loop().run_in_executor(
+            _http_executor, _http_post, server_url, body, headers, timeout
+        )
+    except Exception as e:
+        raise Exception(f"HTTP error calling {server_name}: {e}")
 
-                return result
-            except Exception as e:
-                # Record error in span
-                span.update(
-                    metadata={
-                        "error": str(e),
-                        "error_type": type(e).__name__,
-                    }
-                )
-                raise
-    else:
-        # No tracing, execute directly
-        result, _ = await _execute_call()
-        return result
+    if "error" in result:
+        raise Exception(f"JSONRPC error from {server_name}: {result['error']}")
+
+    if "result" not in result:
+        raise Exception(f"Invalid response format from {server_name}")
+
+    result_data = result["result"]
+
+    if "artifacts" in result_data and len(result_data["artifacts"]) > 0:
+        artifact = result_data["artifacts"][0]
+        if "parts" in artifact and len(artifact["parts"]) > 0:
+            text = artifact["parts"][0].get("text", "")
+            return json.loads(text)
+
+    return {}
 
 
 def run_complete_workflow(
@@ -275,12 +219,12 @@ async def _run_complete_workflow_async(
     try:
         # Use Langfuse context manager
         if langfuse:
-            with start_langfuse_span(langfuse, "sql_assistant_workflow_a2a") as span:
+            with langfuse.start_as_current_observation(as_type="span", name="SQLAssistant") as span:
                 with propagate_attributes(
-                    trace_name="sql_assistant_workflow_a2a",
+                    trace_name="SQLAssistant",
                     as_baggage=True,
                 ):
-                    trace_id = get_current_trace_id(span)
+                    trace_id = span.trace_id
                     print(f"[Langfuse] Trace created with ID: {trace_id}")
 
                     span.update(
@@ -298,9 +242,7 @@ async def _run_complete_workflow_async(
                                 f" (retry {retry_count})" if retry_count > 0 else ""
                             )
 
-                            with start_langfuse_span(
-                                langfuse, f"a2a_execution{orchestrator_suffix}"
-                            ) as execution_span:
+                            with langfuse.start_as_current_observation(as_type="span", name=f"execute{orchestrator_suffix}") as execution_span:
                                 print(
                                     f"[Orchestrator] Execution attempt {retry_count + 1}/{max_crew_retries + 1}"
                                 )
@@ -328,9 +270,7 @@ async def _run_complete_workflow_async(
                                         f"[Business Logic] Attempt {attempt_num}/{max_business_retries + 1}"
                                     )
 
-                                    with start_langfuse_span(
-                                        langfuse, f"generate_sql{business_suffix}"
-                                    ) as sql_span:
+                                    with langfuse.start_as_current_observation(as_type="span", name=f"generate_sql{business_suffix}") as sql_span:
                                         log_messages.append(
                                             f"Step 1 (Attempt {attempt_num}): Calling SQL Generation A2A Server..."
                                         )
@@ -378,9 +318,7 @@ async def _run_complete_workflow_async(
                                             }
                                         )
 
-                                    with start_langfuse_span(
-                                        langfuse, f"check_compliance{business_suffix}"
-                                    ) as compliance_span:
+                                    with langfuse.start_as_current_observation(as_type="span", name=f"check_compliance{business_suffix}") as compliance_span:
                                         log_messages.append(
                                             "Step 2: Calling Compliance Checker A2A Server..."
                                         )
@@ -447,9 +385,7 @@ async def _run_complete_workflow_async(
                                     log_messages.append(f"Query result:\n{query_result}")
                                     print(f"[A2A] Query executed successfully")
 
-                                    with start_langfuse_span(
-                                        langfuse, "interpret_results"
-                                    ) as interpret_span:
+                                    with langfuse.start_as_current_observation(as_type="span", name="interpret_results") as interpret_span:
                                         log_messages.append(
                                             "Step 4: Calling Result Interpreter A2A Server..."
                                         )
@@ -792,21 +728,15 @@ def _save_execution_outputs(result: dict, test_case_id: str, question_index: int
 
     trace_id = result.get("trace_id")
     if trace_id and trace_id != "No trace ID available":
-        try:
-            trace = get_trace_by_id(langfuse, trace_id)
-            if trace:
-                trace_file = result_folder / "langfuse_trace.json"
-                with open(trace_file, "w", encoding="utf-8") as f:
-                    json.dump(
-                        trace.dict() if hasattr(trace, "dict") else trace,
-                        f,
-                        indent=2,
-                        ensure_ascii=False,
-                        default=str,
-                    )
-                print(f"[Langfuse] Trace saved: {trace_id}")
-        except Exception as e:
-            print(f"[Langfuse] Failed to save trace: {e}")
+        import time as _time
+        _time.sleep(3)
+        from shared.langfuse_retrieve import save_trace_json
+        for _attempt in range(5):
+            print(f"[Langfuse] Attempting to retrieve trace: {trace_id} (attempt {_attempt + 1}/5)")
+            if save_trace_json(trace_id, result_folder):
+                break
+            if _attempt < 4:
+                _time.sleep(2)
 
     return result_folder
 
@@ -899,67 +829,89 @@ def main():
         set_database_path(db_path)
         _update_env_db_path(db_path)
 
-        if args.all_questions:
-            print(
-                f"Running all {len(questions)} questions for test case {test_case_id}"
-            )
-            print()
-            run_summaries = []
-            failures = []
-            for question_index, question in enumerate(questions):
-                print("-" * 60)
-                try:
-                    run_summaries.append(
-                        _run_single_question(
-                            test_case_id=test_case_id,
-                            db_path=db_path,
-                            question_index=question_index,
-                            question=question,
-                            question_metadata=question_metadata,
+        def _run_case_body():
+            if args.all_questions:
+                print(
+                    f"Running all {len(questions)} questions for test case {test_case_id}"
+                )
+                print()
+                run_summaries = []
+                failures = []
+                for question_index, question in enumerate(questions):
+                    print("-" * 60)
+                    try:
+                        run_summaries.append(
+                            _run_single_question(
+                                test_case_id=test_case_id,
+                                db_path=db_path,
+                                question_index=question_index,
+                                question=question,
+                                question_metadata=question_metadata,
+                            )
                         )
-                    )
-                except Exception as e:
-                    print(f"❌ Question {question_index} failed: {e}")
-                    failures.append(
-                        {
-                            "question_index": question_index,
-                            "error": str(e),
-                        }
-                    )
+                    except Exception as e:
+                        print(f"❌ Question {question_index} failed: {e}")
+                        failures.append(
+                            {
+                                "question_index": question_index,
+                                "error": str(e),
+                            }
+                        )
 
-            summary = {
-                "test_case": test_case_id,
-                "question_count": len(questions),
-                "success_count": len(run_summaries),
-                "failure_count": len(failures),
-                "runs": run_summaries,
-                "failures": failures,
-            }
-            print("\n" + "=" * 60)
-            print("Batch summary")
-            print(json.dumps(summary, ensure_ascii=False, indent=2))
-            print("=" * 60)
-            sys.exit(0 if not failures else 1)
+                summary = {
+                    "test_case": test_case_id,
+                    "question_count": len(questions),
+                    "success_count": len(run_summaries),
+                    "failure_count": len(failures),
+                    "runs": run_summaries,
+                    "failures": failures,
+                }
+                print("\n" + "=" * 60)
+                print("Batch summary")
+                print(json.dumps(summary, ensure_ascii=False, indent=2))
+                print("=" * 60)
+                return 0 if not failures else 1
 
-        if args.question_index >= len(questions):
-            print(
-                f"❌ Question index {args.question_index} out of range "
-                f"(max: {len(questions)-1})"
+            if args.question_index >= len(questions):
+                print(
+                    f"❌ Question index {args.question_index} out of range "
+                    f"(max: {len(questions)-1})"
+                )
+                return 1
+
+            _run_single_question(
+                test_case_id=test_case_id,
+                db_path=db_path,
+                question_index=args.question_index,
+                question=questions[args.question_index],
+                question_metadata=question_metadata,
             )
-            sys.exit(1)
+            return 0
 
-        _run_single_question(
-            test_case_id=test_case_id,
-            db_path=db_path,
-            question_index=args.question_index,
-            question=questions[args.question_index],
-            question_metadata=question_metadata,
-        )
+        if langfuse:
+            with langfuse.start_as_current_observation(
+                as_type="span", name=f"test_case_{test_case_id}"
+            ) as case_span:
+                case_span.update(
+                    metadata={
+                        "test_case": test_case_id,
+                        "question_count": len(questions),
+                    }
+                )
+                exit_code = _run_case_body()
+                case_span.update(metadata={"exit_code": exit_code})
+                langfuse.flush()
+                time.sleep(1.0)
+        else:
+            exit_code = _run_case_body()
 
         print("\n" + "=" * 60)
-        print("✅ Execution completed successfully")
+        if exit_code == 0:
+            print("✅ Execution completed successfully")
+        else:
+            print("❌ Execution completed with errors")
         print("=" * 60)
-        sys.exit(0)
+        sys.exit(exit_code)
 
     except Exception as e:
         print("\n" + "=" * 60)

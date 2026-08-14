@@ -1,0 +1,4 @@
+FROM book-writer-base:latest
+EXPOSE 8123
+HEALTHCHECK --interval=30s --timeout=10s --start-period=10s --retries=3     CMD python -c "import socket; s = socket.create_connection(('127.0.0.1', 8123), 5); s.close()"
+CMD ["mcp_server"]

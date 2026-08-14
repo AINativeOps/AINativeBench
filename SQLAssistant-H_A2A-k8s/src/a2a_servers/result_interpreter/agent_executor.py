@@ -28,14 +28,34 @@ from a2a.utils import completed_task, new_artifact
 from a2a.utils.errors import ServerError
 
 from .agent import ResultInterpreterAgent
-from shared.langfuse_compat import (
-    get_current_otel_trace_context,
-    init_langfuse_client,
-    init_openlit_for_langfuse,
-    start_langfuse_span,
-)
+from langfuse import Langfuse
+from shared.trace_io import record_span_io
 
 logger = logging.getLogger(__name__)
+
+def _get_otel_trace_context():
+    """Extract OpenTelemetry trace context for Langfuse."""
+    try:
+        from opentelemetry import trace
+        span = trace.get_current_span()
+        ctx = span.get_span_context()
+        if not ctx or not ctx.is_valid:
+            return None
+        return {"trace_id": format(ctx.trace_id, "032x"), "parent_span_id": format(ctx.span_id, "016x")}
+    except Exception:
+        return None
+
+def _get_otel_trace_context():
+    """Extract OpenTelemetry trace context for Langfuse."""
+    try:
+        from opentelemetry import trace
+        span = trace.get_current_span()
+        ctx = span.get_span_context()
+        if not ctx or not ctx.is_valid:
+            return None
+        return {"trace_id": format(ctx.trace_id, "032x"), "parent_span_id": format(ctx.span_id, "016x")}
+    except Exception:
+        return None
 
 # ═══════════════════════════════════════════════════════════════
 # Module-level initialization: Langfuse + OpenLit
@@ -43,22 +63,11 @@ logger = logging.getLogger(__name__)
 
 try:
     # Step 1: Initialize Langfuse client
-    langfuse = init_langfuse_client()
-
-    # Step 2: Initialize OpenLit instrumentation for AutoGen
-    try:
-        init_openlit_for_langfuse(
-            langfuse_client=langfuse,
-            disable_batch=True,
-            disabled_instrumentors=["crewai"],
-        )
-        logger.info("[Langfuse] OpenLit instrumentation initialized for AutoGen")
-    except ImportError:
-        logger.warning(
-            "[Langfuse] OpenLit not available, AutoGen tracing may be limited"
-        )
-    except Exception as e:
-        logger.warning(f"[Langfuse] Failed to initialize OpenLit: {e}")
+    langfuse = Langfuse(
+        secret_key=os.environ.get("LANGFUSE_SECRET_KEY"),
+        public_key=os.environ.get("LANGFUSE_PUBLIC_KEY"),
+        host=os.environ.get("LANGFUSE_HOST", "http://localhost:3000"),
+    )
 
     logger.info("[Langfuse] Result Interpreter Executor client initialized")
 
@@ -117,11 +126,7 @@ class ResultInterpreterExecutor(AgentExecutor):
         # ─────────────────────────────────────────────────
         try:
             if langfuse:
-                with start_langfuse_span(
-                    langfuse,
-                    "result_interpreter_server_execution",
-                    trace_context=get_current_otel_trace_context(),
-                ) as span:
+                with langfuse.start_as_current_observation(as_type="span", name="result_interpreter", trace_context=_get_otel_trace_context()) as span:
                     span.update(
                         metadata={
                             "task_id": context.task_id,
@@ -136,6 +141,7 @@ class ResultInterpreterExecutor(AgentExecutor):
                             "completed": True,
                         }
                     )
+                    record_span_io(span, input_data=request_data, output_data=result)
                     logger.info(f"[Langfuse] Result interpretation traced")
             else:
                 result = await self.agent.invoke(request_data, context.context_id)

@@ -1,4 +1,0 @@
-{
-  "topic": "Web Development, Cloud Services, Error Handling",
-  "description": "CloudFront + Apache + Wordpress - 502 Error OriginHeaderTooBigError - I'm trying to work out how to fix this issue I'm having with CF, it's giving me 502 errors in my Wordpress Admin pages, I bypass the cache for /wp-admin/ but I'm assuming that big headers will still be, big headers.. Does anyone have any suggestions on this? I've tried to search around but haven't had much luck, the issue seems to appear in the developer console of Chrome when accessing wp-admin"
-}

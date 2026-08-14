@@ -1,3 +1,0 @@
-## Inserted Text
-
-++Inserted text++

@@ -1,4 +1,0 @@
-{
-  "topic": "Cloud Storage, Financial Reporting",
-  "description": "S3 Budget Reports for Executives? - I have some Storage Lens dashboards setup as well as some rudimentary S3 budget reports. I'm wondering if there's a way I can email a regular budget report and Scope Lens dashboards to my Director and a few others that are interested in tracking our AWS spending. What sort of weekly or monthly budget reports do you find useful for yourself and higher ups? I'm fairly new to AWS so I am guessing this is all possible, I just don't know how."
-}

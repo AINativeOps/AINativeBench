@@ -1,0 +1,21 @@
+#!/bin/bash
+set -e
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$SCRIPT_DIR"
+
+NS=email-responder
+K8S_DIR="${SCRIPT_DIR}/k8s"
+
+echo "=== Deploying to ${NS} ==="
+
+[ -f "$K8S_DIR/secret.yaml" ] && kubectl apply -f "$K8S_DIR/secret.yaml" -n "$NS" && echo "  Applied secret.yaml"
+[ -f "$K8S_DIR/configmap.yaml" ] && kubectl apply -f "$K8S_DIR/configmap.yaml" -n "$NS" && echo "  Applied configmap.yaml"
+[ -f "$K8S_DIR/deployment.yaml" ] && kubectl apply -f "$K8S_DIR/deployment.yaml" -n "$NS" && echo "  Applied deployment.yaml"
+[ -f "$K8S_DIR/service.yaml" ] && kubectl apply -f "$K8S_DIR/service.yaml" -n "$NS" && echo "  Applied service.yaml"
+
+kubectl rollout restart deployment -n "$NS" 2>/dev/null || true
+
+echo ""
+echo "=== Waiting for pods ready ==="
+kubectl wait --for=condition=ready pod -l app=email-responder -n "$NS" --timeout=120s 2>/dev/null || true
+kubectl get pods -n "$NS"

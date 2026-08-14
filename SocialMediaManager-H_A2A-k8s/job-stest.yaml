@@ -1,0 +1,36 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: stest
+  namespace: social-media
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: stest
+        image: agenticops/social-media-orchestrator:latest
+        imagePullPolicy: Never
+        command: ["python3", "src/orchestrator/orchestrator.py", "001"]
+        env:
+        - name: HOME
+          value: /tmp
+        envFrom:
+        - configMapRef:
+            name: social-media-config
+        - secretRef:
+            name: social-media-secret
+        resources:
+          requests:
+            memory: "512Mi"
+            cpu: "500m"
+          limits:
+            memory: "2Gi"
+            cpu: "2000m"
+        volumeMounts:
+        - name: tmp-volume
+          mountPath: /tmp
+      volumes:
+      - name: tmp-volume
+        emptyDir: {}

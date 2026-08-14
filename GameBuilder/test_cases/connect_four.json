@@ -1,4 +1,0 @@
-{
-    "game_name": "Connect Four",
-    "description": "A two-player game with a 7-column by 6-row vertical grid. Players take turns dropping colored discs (red or yellow) from the top. Discs fall to the lowest available position in the chosen column. Click on a column to drop a disc. First player to get 4 discs in a row (horizontal, vertical, or diagonal) wins. If the grid fills up with no winner, it's a draw. Display current player's turn and a 'New Game' button after the game ends."
-}

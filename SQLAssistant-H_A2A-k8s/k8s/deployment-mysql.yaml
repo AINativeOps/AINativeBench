@@ -17,8 +17,8 @@ spec:
     spec:
       containers:
       - name: mysql
-        image: mysql:8.0
-        imagePullPolicy: Always
+        image: agenticops/sql-assistant-mysql:latest
+        imagePullPolicy: Never
         ports:
         - containerPort: 3306
           name: mysql

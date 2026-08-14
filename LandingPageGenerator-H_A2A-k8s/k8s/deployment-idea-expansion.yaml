@@ -1,0 +1,78 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: idea-expansion
+  namespace: landing-page
+  labels:
+    app: idea-expansion
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: idea-expansion
+  template:
+    metadata:
+      labels:
+        app: idea-expansion
+    spec:
+      containers:
+      - name: idea-expansion
+        image: agenticops/landing-page-idea-expansion:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 11002
+          name: http
+        envFrom:
+        - configMapRef:
+            name: landing-page-config
+        - secretRef:
+            name: landing-page-secret
+        env:
+        - name: A2A_HOST
+          value: "0.0.0.0"
+        - name: A2A_PORT
+          value: "11002"
+        - name: OTEL_SERVICE_NAME
+          value: "idea-expansion"
+        - name: POD_IP
+          valueFrom:
+            fieldRef:
+              fieldPath: status.podIP
+        - name: POD_NAME
+          valueFrom:
+            fieldRef:
+              fieldPath: metadata.name
+        - name: NODE_NAME
+          valueFrom:
+            fieldRef:
+              fieldPath: spec.nodeName
+        - name: OTEL_RESOURCE_ATTRIBUTES
+          value: "service.name=idea-expansion,service.namespace=landing-page,service.instance.id=$(POD_NAME),k8s.pod.name=$(POD_NAME),k8s.pod.ip=$(POD_IP),k8s.node.name=$(NODE_NAME)"
+        startupProbe:
+          tcpSocket:
+            port: 11002
+          failureThreshold: 30
+          periodSeconds: 5
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "200m"
+          limits:
+            memory: "1Gi"
+            cpu: "1000m"
+        livenessProbe:
+          tcpSocket:
+            port: 11002
+          initialDelaySeconds: 60
+          periodSeconds: 10
+        readinessProbe:
+          tcpSocket:
+            port: 11002
+          initialDelaySeconds: 30
+          periodSeconds: 5
+        volumeMounts:
+        - name: tmp
+          mountPath: /tmp
+      volumes:
+      - name: tmp
+        emptyDir: {}

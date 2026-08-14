@@ -1,4 +1,0 @@
-{
-    "game_name": "Doodle Jump",
-    "description": "An endless jumping game where a character continuously bounces upward. Platforms appear at various heights. Character automatically bounces when landing on platforms. Player uses left/right arrow keys to move horizontally (screen wraps around edges). The screen scrolls upward as character rises. If character falls off the bottom of screen, game over. Some platforms break when landed on, some move. Score increases the higher you climb. Display current score and high score."
-}

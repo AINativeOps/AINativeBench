@@ -1,4 +1,0 @@
-{
-  "topic": "Software Testing, Test Coverage",
-  "description": "How much are integration tests supposed to cover? - I already have unit tests covering every case, do I also need integration tests of potentially thousands of combinations on top of those to test every case too?"
-}

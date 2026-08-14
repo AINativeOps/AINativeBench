@@ -1,0 +1,42 @@
+# 轨迹评分配置 — Self-Eval Loop (Shakespeare X Post)
+task_name: "self_evaluation_loop_flow"
+matching:
+  name_match:
+    case_sensitive: false
+    whitespace_normalize: true
+    partial_match: true
+  parent_constraint:
+    enabled: false
+ground_truth:
+  steps:
+    # Stage 1: Analyze Topic
+    - type: "AGENT"
+      name_pattern: "Topic Analysis"
+    - type: "TOOL"
+      name_pattern: "keyword_extractor"
+    # Stage 2: Generate→Review loop (at least one iteration)
+    - type: "AGENT"
+      name_pattern: "Shakespearean Bard"
+    - type: "TOOL"
+      name_pattern: "keyword_extractor"
+    - type: "AGENT"
+      name_pattern: "X Post Verifier"
+    - type: "TOOL"
+      name_pattern: "character_counter"
+    - type: "TOOL"
+      name_pattern: "emoji_detector"
+    - type: "TOOL"
+      name_pattern: "post_structure_validator"
+focused_tools:
+  - name: "keyword_extractor"
+  - name: "character_counter"
+  - name: "emoji_detector"
+  - name: "post_structure_validator"
+  - name: "shakespearean_style_detector"
+weights:
+  in_order: 0.30
+  precision: 0.20
+  recall: 0.20
+  any_order: 0.10
+  exact: 0.10
+  single_tool: 0.10

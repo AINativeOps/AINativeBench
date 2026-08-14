@@ -1,5 +1,0 @@
-[console_scripts]
-a2a_compliance_checker = a2a_servers.compliance_checker.__main__:main
-a2a_result_interpreter = a2a_servers.result_interpreter.__main__:main
-a2a_sql_generation = a2a_servers.sql_generation.__main__:main
-mcp_server = tools.mcp_server:main

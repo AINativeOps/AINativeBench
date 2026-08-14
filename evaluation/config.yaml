@@ -1,0 +1,120 @@
+# AINativeBench Evaluation Config
+# All paths are relative to this file's directory unless absolute.
+
+results:
+  root: "~/RESULTS"              # RESULTS directory (or set RESULTS_ROOT env var)
+  models:                         # Models to evaluate
+    - DeepSeek-V3-1
+
+trajectory:
+  mode: v2                        # v1=exact LLM, v2=skip LLM, v3=loose LLM
+  weights:
+    in_order: 0.30
+    precision: 0.20
+    recall: 0.20
+    any_order: 0.10
+    exact: 0.10
+    single_tool: 0.10
+  matching:
+    name_match:
+      case_sensitive: false
+      whitespace_normalize: true
+      partial_match: true
+    parent_constraint:
+      enabled: false
+
+llm_judge:
+  enabled: true
+  model: gpt-4o                  # LLM used for judging
+  samples: 30                    # Max sessions to sample per model
+  apps:                          # Apps to judge (all 5 by default)
+    - email_auto_responder_flow
+    - intelligent_recruitment_platform
+    - write_a_book_with_flows
+    - game_builder
+    - self_evaluation_loop_flow
+  api:
+    base_url: null               # null = OpenAI default, or "https://api.deepseek.com"
+    key_env: OPENAI_API_KEY       # env var name for API key
+  output: "./llm_judge_results.json"
+
+# App registry: maps app key to scoring config and variants
+apps:
+  sql_assistant:
+    display: "SQL Assistant"
+    variants:
+      - SQL_assistant-A2A
+      - SQL_assistant-A2A_mix
+      - SQL_assistant-MCP
+    result_scoring:
+      source: execution_log       # embedded in execution_log.json
+      score_key: total_score
+
+  landing_page_generator:
+    display: "Landing Page"
+    variants:
+      - landing_page_generator-A2A
+      - landing_page_generator-A2A_mix
+      - landing_page_generator-MCP
+    result_scoring:
+      source: post_hoc
+      input_file: html_validation.json
+      scoring_module: scoring
+      scoring_func: calculate_comprehensive_score
+      score_key: total_score
+
+  markdown_validator:
+    display: "Markdown Validator"
+    variants:
+      - markdown_validator
+      - markdown_validator-MCP
+    result_scoring:
+      source: post_hoc
+      input_file: validation_result.json
+      scoring_module: scoring
+      scoring_func: calculate_score
+      score_key: score
+      needs_ground_truth: true
+
+  email_auto_responder_flow:
+    display: "Email Responder"
+    variants:
+      - email_auto_responder_flow
+      - email_auto_responder_flow-MCP
+    result_scoring:
+      source: llm_judge
+
+  intelligent_recruitment_platform:
+    display: "Recruitment"
+    variants:
+      - intelligent_recruitment_platform-A2A
+      - intelligent_recruitment_platform-A2A_mix
+      - intelligent_recruitment_platform-MCP
+    result_scoring:
+      source: llm_judge
+
+  write_a_book_with_flows:
+    display: "Book Writer"
+    variants:
+      - write_a_book_with_flows-A2A
+      - write_a_book_with_flows-A2A_mix
+      - write_a_book_with_flows-MCP
+    result_scoring:
+      source: llm_judge
+
+  game_builder:
+    display: "Game Builder"
+    variants:
+      - game_builder
+      - game_builder-MCP
+    result_scoring:
+      source: llm_judge
+
+  self_evaluation_loop_flow:
+    display: "Social Media"
+    variants:
+      - self_evaluation_loop_flow-A2A
+      - self_evaluation_loop_flow-A2A_mix
+      - self_evaluation_loop_flow-MCP
+    result_scoring:
+      source: llm_judge

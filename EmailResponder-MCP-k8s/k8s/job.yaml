@@ -1,0 +1,46 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: email-responder-job
+  namespace: email-responder
+spec:
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+      - name: email-responder
+        image: emailresponder:latest
+        imagePullPolicy: Never
+        
+        envFrom:
+        - configMapRef:
+            name: email-responder-config
+        - secretRef:
+            name: email-responder-secret
+        env:
+        - name: OTEL_EXPORTER_OTLP_ENDPOINT
+          value: "http://<langfuse-host>:3000/api/public/otel"
+        - name: OTEL_EXPORTER_OTLP_PROTOCOL
+          value: "http/json"
+        - name: CASE_SPEC
+          value: "001"
+        - name: XDG_DATA_HOME
+          value: "/tmp/xdg-data"
+        - name: HOME
+          value: "/tmp"
+        command: ["python", "scripts/run_single_case.py"]
+        resources:
+          requests: {memory: "256Mi", cpu: "200m"}
+          limits: {memory: "1Gi", cpu: "1000m"}
+        volumeMounts:
+        - name: traces
+          mountPath: /app/test_results
+        - name: tmp
+          mountPath: /tmp
+      volumes:
+      - name: traces
+        hostPath:
+          path: /<trace-path>/email-responder
+          type: DirectoryOrCreate
+      - name: tmp
+        emptyDir: {}

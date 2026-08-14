@@ -1,0 +1,78 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: candidate-evaluation
+  namespace: recruitment
+  labels:
+    app: candidate-evaluation
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: candidate-evaluation
+  template:
+    metadata:
+      labels:
+        app: candidate-evaluation
+    spec:
+      containers:
+      - name: candidate-evaluation
+        image: agenticops/recruitment-candidate-evaluation:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 11001
+          name: http
+        envFrom:
+        - configMapRef:
+            name: recruitment-config
+        - secretRef:
+            name: recruitment-secret
+        env:
+        - name: A2A_HOST
+          value: "0.0.0.0"
+        - name: A2A_PORT
+          value: "11001"
+        - name: OTEL_SERVICE_NAME
+          value: "candidate-evaluation"
+        - name: POD_IP
+          valueFrom:
+            fieldRef:
+              fieldPath: status.podIP
+        - name: POD_NAME
+          valueFrom:
+            fieldRef:
+              fieldPath: metadata.name
+        - name: NODE_NAME
+          valueFrom:
+            fieldRef:
+              fieldPath: spec.nodeName
+        - name: OTEL_RESOURCE_ATTRIBUTES
+          value: "service.name=candidate-evaluation,service.namespace=recruitment,service.instance.id=$(POD_NAME),k8s.pod.name=$(POD_NAME),k8s.pod.ip=$(POD_IP),k8s.node.name=$(NODE_NAME)"
+        startupProbe:
+          tcpSocket:
+            port: 11001
+          failureThreshold: 30
+          periodSeconds: 5
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "200m"
+          limits:
+            memory: "1Gi"
+            cpu: "1000m"
+        livenessProbe:
+          tcpSocket:
+            port: 11001
+          initialDelaySeconds: 60
+          periodSeconds: 10
+        readinessProbe:
+          tcpSocket:
+            port: 11001
+          initialDelaySeconds: 30
+          periodSeconds: 5
+        volumeMounts:
+        - name: tmp
+          mountPath: /tmp
+      volumes:
+      - name: tmp
+        emptyDir: {}

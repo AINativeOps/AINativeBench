@@ -1,4 +1,0 @@
-{
-    "game_name": "2048",
-    "description": "A sliding tile puzzle game on a 4x4 grid. Tiles with numbers (starting with 2s) appear randomly. Use arrow keys to slide all tiles in that direction. When two tiles with the same number touch, they merge into one tile with double the value. After each move, a new tile (2 or 4) appears in a random empty spot. Goal is to create a 2048 tile. Game over when no moves are possible. Display current score (sum of all merged tiles) and best score."
-}

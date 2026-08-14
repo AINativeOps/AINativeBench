@@ -1,0 +1,4 @@
+FROM book-writer-base:latest
+EXPOSE 11003
+HEALTHCHECK --interval=30s --timeout=10s --start-period=10s --retries=3     CMD python -c "import socket; s = socket.create_connection(('127.0.0.1', 11003), 5); s.close()"
+CMD ["outline_server"]

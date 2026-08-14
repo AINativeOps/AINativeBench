@@ -1,8 +1,0 @@
-{
-  "id": "email_091_6fd2370e",
-  "threadId": "thread_6fd2370e6068",
-  "sender": "john.doe@corporation.com",
-  "subject": "Discussion on ClearCurrent Function Changes in Exmh",
-  "date": "2024-10-09 09:37:00",
-  "snippet": "I have a version that's working now with an added argument to ClearCurrent and updated callers. I'll test it over the next few days and investigate an issue when marking many messages unread."
-}

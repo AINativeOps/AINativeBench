@@ -1,0 +1,39 @@
+# 轨迹评分配置 — Email Responder
+# 3 个 Task，8 步 Ground Truth（只含 Agent + Tool，LLM 自动跳过）
+task_name: "email_auto_responder_flow"
+
+matching:
+  name_match:
+    case_sensitive: false
+    whitespace_normalize: true
+    partial_match: true
+  parent_constraint:
+    enabled: false
+
+ground_truth:
+  steps:
+    # Task 1: fetch_emails
+    - type: "AGENT"
+      name_pattern: "Senior Email Analysis"
+
+    - type: "TOOL"
+      name_pattern: "Fetch New Emails"
+
+    # Task 2: filter_emails (same agent, different task)
+    - type: "AGENT"
+      name_pattern: "Senior Email Analysis"
+
+    # Task 3: generate_responses
+    - type: "AGENT"
+      name_pattern: "Expert Professional Email Response Composer"
+
+focused_tools:
+  - name: "Fetch New Emails"
+
+weights:
+  in_order: 0.30
+  precision: 0.20
+  recall: 0.20
+  any_order: 0.10
+  exact: 0.10
+  single_tool: 0.10

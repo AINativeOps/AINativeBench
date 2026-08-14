@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: topic-analyzer-service
+  namespace: social-media
+  labels:
+    app: topic-analyzer
+spec:
+  ports:
+  - port: 11003
+    targetPort: 11003
+    name: http
+  selector:
+    app: topic-analyzer
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

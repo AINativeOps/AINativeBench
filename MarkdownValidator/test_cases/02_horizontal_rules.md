@@ -1,7 +1,0 @@
-## Horizontal Rules
-
-___
-
----
-
-***

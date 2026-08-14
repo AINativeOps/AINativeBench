@@ -1,0 +1,47 @@
+# 轨迹评分配置 — SQL Assistant
+# 3 Stage 流水线，每个 Stage 的关键 Tool
+task_name: "SQL_assistant"
+
+matching:
+  name_match:
+    case_sensitive: false
+    whitespace_normalize: true
+    partial_match: true
+  parent_constraint:
+    enabled: false
+
+ground_truth:
+  steps:
+    # Stage 1: Generate SQL
+    - type: "AGENT"
+      name_pattern: "SQL Query Generator"
+
+    - type: "TOOL"
+      name_pattern: "get_database_schema"
+
+    - type: "TOOL"
+      name_pattern: "list_tables"
+
+    - type: "AGENT"
+      name_pattern: "SQL Code Reviewer"
+
+    # Stage 2: Compliance
+    - type: "AGENT"
+      name_pattern: "Compliance"
+
+    # Stage 3: Interpret
+    - type: "AGENT"
+      name_pattern: "Business Intelligence"
+
+focused_tools:
+  - name: "get_database_schema"
+  - name: "list_tables"
+  - name: "get_table_sample"
+
+weights:
+  in_order: 0.30
+  precision: 0.20
+  recall: 0.20
+  any_order: 0.10
+  exact: 0.10
+  single_tool: 0.10

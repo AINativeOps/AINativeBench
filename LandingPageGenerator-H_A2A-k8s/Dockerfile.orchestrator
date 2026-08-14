@@ -1,0 +1,4 @@
+FROM landing-page-base:latest
+COPY src/orchestrator/orchestrator.py /app/src/orchestrator/orchestrator.py
+COPY src/shared/langfuse_retrieve.py /app/src/shared/langfuse_retrieve.py
+CMD ["python", "src/orchestrator/orchestrator.py", "--test-case", "001", "--question-index", "0"]

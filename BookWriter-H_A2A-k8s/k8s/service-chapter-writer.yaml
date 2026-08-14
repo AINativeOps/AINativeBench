@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: chapter-writer-service
+  namespace: book-writer
+  labels:
+    app: chapter-writer
+spec:
+  ports:
+  - port: 11002
+    targetPort: 11002
+    name: http
+  selector:
+    app: chapter-writer
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

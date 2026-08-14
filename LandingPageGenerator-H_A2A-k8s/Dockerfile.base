@@ -1,0 +1,19 @@
+FROM python:3.11-slim
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends curl && rm -rf /var/lib/apt/lists/*
+RUN pip install --no-cache-dir uv
+COPY pyproject.toml uv.lock ./
+RUN uv export --frozen --no-dev --no-emit-project --format requirements-txt | uv pip install --system -r /dev/stdin
+COPY src/ ./src/
+COPY test_cases/ ./test_cases/
+COPY scoring.py ./
+RUN uv pip install --system --no-cache --no-deps -e .
+RUN pip install --no-cache-dir --force-reinstall --no-deps "openai==1.68.2"
+# Patch autogen-core to record tool/agent I/O in OTel spans for Langfuse
+COPY patch_autogen.py /tmp/patch_autogen.py
+RUN python3 /tmp/patch_autogen.py
+
+RUN mkdir -p /opt/chroma-cache/chroma/onnx_models/all-MiniLM-L6-v2 && python3 -c "import urllib.request; urllib.request.urlretrieve("https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz", "/opt/chroma-cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz"); print("ONNX model pre-downloaded")" 2>/dev/null || true
+ENV XDG_CACHE_HOME=/opt/chroma-cache
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 XDG_DATA_HOME=/tmp/xdg-data
+ENV PYTHONPATH=/app/src

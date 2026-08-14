@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: content-generator-service
+  namespace: social-media
+  labels:
+    app: content-generator
+spec:
+  ports:
+  - port: 11001
+    targetPort: 11001
+    name: http
+  selector:
+    app: content-generator
+  type: ClusterIP
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800

@@ -1,3 +1,0 @@
-## Marked Text
-
-==Marked text==
