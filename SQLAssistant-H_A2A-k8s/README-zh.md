@@ -5,7 +5,7 @@
 ## 环境要求
 
 - Docker 24+
-- Kubernetes 1.28+ (k3s 或 kubeadm)
+- Kubernetes 1.28+
 - `kubectl` 已配置（cluster-admin 或命名空间级别权限）
 - DeepSeek API key（或任意 OpenAI 兼容端点）
 - Langfuse 实例（自建或云服务），用于分布式链路追踪
@@ -21,7 +21,7 @@ cp k8s/secret.example.yaml k8s/secret.yaml
 ./build.sh && ./deploy.sh
 
 # 3. 运行测试用例
-./test.sh
+./test.sh [case]  # 默认 001
 ```
 
 测试用例 `001`：体育统计数据库，50+ 测试用例。
@@ -106,7 +106,7 @@ Job 执行完成后自动清理。
 
 ```bash
 for case in $(ls test_cases/ | head -5); do
-    ./test.sh
+    ./test.sh "$case"
 done
 ```
 

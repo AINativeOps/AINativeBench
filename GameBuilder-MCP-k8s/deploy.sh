@@ -6,6 +6,11 @@ cd "$SCRIPT_DIR"
 NS=game-builder
 K8S_DIR="${SCRIPT_DIR}/k8s"
 
+# Apply Namespace first
+if [ -f "$K8S_DIR/namespace.yaml" ]; then
+    kubectl apply -f "$K8S_DIR/namespace.yaml" && echo "  Applied namespace.yaml"
+fi
+
 echo "=== Deploying to ${NS} ==="
 
 [ -f "$K8S_DIR/secret.yaml" ] && kubectl apply -f "$K8S_DIR/secret.yaml" -n "$NS" && echo "  Applied secret.yaml"

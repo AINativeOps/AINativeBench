@@ -20,6 +20,6 @@
 
 ## 用法
 ```
-cd /<workspace-path>
+cd evaluation
 OPENAI_API_BASE="https://api.deepseek.com" OPENAI_API_KEY="sk-xxx" python3 scorer.py --output ./leaderboard.json
 ```

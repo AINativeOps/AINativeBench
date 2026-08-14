@@ -2,12 +2,18 @@
 set -e
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$SCRIPT_DIR"
+CASE_SPEC="${1:-001}"
+TRACE_BASE="${TRACE_BASE:-${HOME}/bench-traces}"
 APP=markdown-validator; NS=markdown-validator
 JOB_YAML="${SCRIPT_DIR}/k8s/job.yaml"
-TRACE_DIR="${HOME}/bench-traces/${APP}"
+TRACE_DIR="${TRACE_BASE}/${APP}"
 mkdir -p "$TRACE_DIR"
 kubectl delete job markdown-validator-job -n "$NS" --ignore-not-found 2>/dev/null || true
-kubectl create -f "$JOB_YAML" -n "$NS"
+JOB_TMP=$(mktemp)
+sed 's|/<trace-path>|${TRACE_BASE}|g' "$JOB_YAML" > "$JOB_TMP"
+sed -i 's/value: "001"/value: "'${CASE_SPEC}'"/' "$JOB_TMP"
+kubectl create -f "$JOB_TMP" -n "$NS"
+rm -f "$JOB_TMP"
 echo "Waiting for completion..."
 kubectl wait --for=condition=complete job/markdown-validator-job -n "$NS" --timeout=600s
 echo "=== Trace output ==="

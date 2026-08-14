@@ -5,7 +5,7 @@ Automated book writing: outline planning, chapter generation, and editorial revi
 ## Prerequisites
 
 - Docker 24+
-- Kubernetes 1.28+ (k3s or kubeadm)
+- Kubernetes 1.28+
 - `kubectl` configured with cluster-admin or namespace-level access
 - OpenAI-compatible API key
 - Langfuse instance (self-hosted or cloud) for distributed tracing
@@ -21,7 +21,7 @@ cp k8s/secret.example.yaml k8s/secret.yaml
 ./build.sh && ./deploy.sh
 
 # 3. Run test case
-./test.sh
+./test.sh [case]  # default: 001
 ```
 
 Test case `001`: Metaphysical Fantasy novel 'Veil of True Illusion'.
@@ -90,7 +90,7 @@ Batch execution:
 
 ```bash
 for case in $(ls test_cases/ | head -5); do
-    ./test.sh
+    ./test.sh "$case"
 done
 ```
 

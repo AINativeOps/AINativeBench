@@ -6,6 +6,11 @@ cd "$SCRIPT_DIR"
 NAMESPACE=book-writer
 K8S_DIR="${SCRIPT_DIR}/k8s"
 
+# Apply Namespace first
+if [ -f "$K8S_DIR/namespace.yaml" ]; then
+    kubectl apply -f "$K8S_DIR/namespace.yaml" && echo "  Applied namespace.yaml"
+fi
+
 echo "=== Deploying to ${NAMESPACE} ==="
 
 # Apply Secret first (copy from secret.example.yaml and fill in real values)
